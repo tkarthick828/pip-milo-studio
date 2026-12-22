@@ -1,30 +1,226 @@
 [
   {
     "id": 1,
-    "start": 3.73,
-    "end": 4.79,
-    "duration": 1.06,
-    "text": "Are you ready to dance?"
+    "start": 1.78,
+    "end": 4.78,
+    "duration": 3.0,
+    "text": "Hey everyone! Are you ready to dance?"
   },
   {
     "id": 2,
-    "start": 5.29,
-    "end": 6.59,
-    "duration": 1.3,
-    "text": "Get your dance and shoes on!"
+    "start": 5.28,
+    "end": 9.78,
+    "duration": 4.5,
+    "text": "Get your dance shoes on! It's time for the Freeze Dance!"
   },
   {
     "id": 3,
-    "start": 19.01,
-    "end": 21.25,
-    "duration": 2.24,
-    "text": "Wiggle, then we shake"
+    "start": 12.88,
+    "end": 14.06,
+    "duration": 1.18,
+    "text": "Let's go!"
   },
   {
     "id": 4,
-    "start": 21.25,
-    "end": 27.46,
-    "duration": 6.21,
-    "text": "See the funny shapes we make circles"
+    "start": 17.4,
+    "end": 24.6,
+    "duration": 7.2,
+    "text": "First we wiggle, then we shake, see the funny shapes we make."
+  },
+  {
+    "id": 5,
+    "start": 24.6,
+    "end": 32.64,
+    "duration": 8.04,
+    "text": "Spin in circles, round and round Keep your feet right on the ground"
+  },
+  {
+    "id": 6,
+    "start": 32.64,
+    "end": 40.68,
+    "duration": 8.04,
+    "text": "Tap your toes and count two four Let's go dancing on the floor"
+  },
+  {
+    "id": 7,
+    "start": 40.68,
+    "end": 48.46,
+    "duration": 7.78,
+    "text": "With your hands up in the sky Like a bird that's flying high"
+  },
+  {
+    "id": 8,
+    "start": 48.46,
+    "end": 51.3,
+    "duration": 2.84,
+    "text": "Freeze dance to the freeze dance"
+  },
+  {
+    "id": 9,
+    "start": 51.3,
+    "end": 55.38,
+    "duration": 4.08,
+    "text": "Everybody moving shake to a little glance"
+  },
+  {
+    "id": 10,
+    "start": 55.38,
+    "end": 59.7,
+    "duration": 4.32,
+    "text": "And when the music stops, you gotta stand still"
+  },
+  {
+    "id": 11,
+    "start": 59.7,
+    "end": 63.52,
+    "duration": 3.82,
+    "text": "Like a statue on a frozen hill"
+  },
+  {
+    "id": 12,
+    "start": 63.52,
+    "end": 67.54,
+    "duration": 4.02,
+    "text": "Freeze dance to the freeze dance"
+  },
+  {
+    "id": 13,
+    "start": 67.54,
+    "end": 71.46,
+    "duration": 3.92,
+    "text": "This is your fake movement chance"
+  },
+  {
+    "id": 14,
+    "start": 71.46,
+    "end": 75.52,
+    "duration": 4.06,
+    "text": "One, two, three and hold your pose"
+  },
+  {
+    "id": 15,
+    "start": 75.52,
+    "end": 79.56,
+    "duration": 4.04,
+    "text": "Touch your chin and touch your nose!"
+  },
+  {
+    "id": 16,
+    "start": 95.06,
+    "end": 99.5,
+    "duration": 4.44,
+    "text": "Now let's jump up high up to the moon"
+  },
+  {
+    "id": 17,
+    "start": 99.5,
+    "end": 103.52,
+    "duration": 4.02,
+    "text": "And dance along to this happy tune"
+  },
+  {
+    "id": 18,
+    "start": 103.52,
+    "end": 107.22,
+    "duration": 3.7,
+    "text": "March in place like the soldier on parade"
+  },
+  {
+    "id": 19,
+    "start": 107.22,
+    "end": 111.62,
+    "duration": 4.4,
+    "text": "This is the best game that we ever made"
+  },
+  {
+    "id": 20,
+    "start": 111.62,
+    "end": 115.46,
+    "duration": 3.84,
+    "text": "Clap your hands and stop your feet"
+  },
+  {
+    "id": 21,
+    "start": 115.46,
+    "end": 119.5,
+    "duration": 4.04,
+    "text": "Get on down to this funky beat"
+  },
+  {
+    "id": 22,
+    "start": 119.5,
+    "end": 121.32,
+    "duration": 1.82,
+    "text": "Shimmy to the left"
+  },
+  {
+    "id": 23,
+    "start": 121.32,
+    "end": 123.3,
+    "duration": 1.98,
+    "text": "Shimmy to the right"
+  },
+  {
+    "id": 24,
+    "start": 123.3,
+    "end": 127.92,
+    "duration": 4.62,
+    "text": "Let's keep dancing with all our minds"
+  },
+  {
+    "id": 25,
+    "start": 127.92,
+    "end": 129.46,
+    "duration": 1.54,
+    "text": "Freeze dance!"
+  },
+  {
+    "id": 26,
+    "start": 129.46,
+    "end": 134.02,
+    "duration": 4.56,
+    "text": "Super free, stand up, dance everybody Move and shake"
+  },
+  {
+    "id": 27,
+    "start": 134.02,
+    "end": 138.02,
+    "duration": 4.0,
+    "text": "Do a little glance, and when the music stops"
+  },
+  {
+    "id": 28,
+    "start": 138.02,
+    "end": 143.58,
+    "duration": 5.56,
+    "text": "You've got to stand still like a statue on a frozen hill"
+  },
+  {
+    "id": 29,
+    "start": 143.58,
+    "end": 147.84,
+    "duration": 4.26,
+    "text": "Freeze, stand up, do a freeze, stand up, stay"
+  },
+  {
+    "id": 30,
+    "start": 148.72,
+    "end": 152.3,
+    "duration": 3.58,
+    "text": "This is your freedom movement, dance, movement, keep"
+  },
+  {
+    "id": 31,
+    "start": 152.3,
+    "end": 159.38,
+    "duration": 7.08,
+    "text": "One, two, three, and hold your pose touch your chin and touch your nose"
+  },
+  {
+    "id": 32,
+    "start": 159.38,
+    "end": 162.34,
+    "duration": 2.96,
+    "text": "Thank you very much!"
   }
 ]
