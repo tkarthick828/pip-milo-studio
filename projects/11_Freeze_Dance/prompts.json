@@ -1,7 +1,536 @@
 {
   "project_id": "11_Freeze_Dance",
-  "total_duration_sec": 0.0,
-  "keyframes": [],
-  "clips": [],
-  "timeline_slots": []
+  "title": "Freeze Dance! Wiggle, Jump, March & Statue Pose | Pip & Milo",
+  "resolution": "1920x1080",
+  "fps": 30,
+  "total_duration_sec": 162.66,
+  "generation_mode": "Veo 3.1 - Fast (8s, 1080p Upscaled, 10 credits/clip)",
+  "estimated_total_credits": 200,
+  "audio_file": "projects/11_Freeze_Dance/audio/Statue_on_a_Frozen_Hill.mp3",
+  "keyframes": [
+    {
+      "id": "KF_01",
+      "filename": "kf_01_playroom_group.png",
+      "cast": [
+        "Teacher",
+        "Magi",
+        "Ini"
+      ],
+      "ingredients": [
+        "Teacher.png",
+        "Magi.png",
+        "Ini.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, warm natural morning sunlight pouring through giant windows, shot on 35mm cinema lens with shallow depth of field, rich cheerful pastel color palette, subtle film grain, expressive eyes with natural catchlights. Sunny pastel indoor playroom dance floor with colorful soft foam mats, hanging pastel bunting flags, tidy wooden toy shelves with building blocks, and potted plants. Group standing happily ready to dance with accurate relative heights, smiling warmly toward the camera. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Characters: smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied with a bright lavender scrunchie, wearing a cute pastel lavender crew-neck cotton t-shirt printed with cheerful rainbow stars and little fluffy clouds on the front, medium-wash blue denim jeans, and clean white sneakers; 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes. Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, warm natural morning sunlight pouring through giant windows, shot on 35mm cinema lens with shallow depth of field, rich cheerful pastel color palette, subtle film grain, expressive eyes with natural catchlights. Sunny pastel indoor playroom dance floor with colorful soft foam mats, hanging pastel bunting flags, tidy wooden toy shelves with building blocks, and potted plants. Group standing happily ready to dance with accurate relative heights, smiling warmly toward the camera. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "KF_02",
+      "filename": "kf_02_park_stage_friends.png",
+      "cast": [
+        "Teacher",
+        "Aarav",
+        "Zoe",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "Teacher.png",
+        "Aarav.png",
+        "Zoe.png",
+        "Milo.png",
+        "Pip.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft puppy fur and downy yellow feathers, warm golden-hour daylight, shot on 35mm cinema lens with shallow depth of field, rich vibrant organic color palette, subtle film grain, expressive eyes with natural catchlights. Sunny outdoor park wooden dance deck surrounded by lush green lawn, clusters of pastel floating balloons, rounded leafy trees, bright blue sky with fluffy white clouds, and a clean open upper-right sky area reserved for the ending card. Group smiling warmly toward the camera with accurate relative heights. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Characters: smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied with a bright lavender scrunchie, wearing a cute pastel lavender crew-neck cotton t-shirt printed with cheerful rainbow stars and little fluffy clouds on the front, medium-wash blue denim jeans, and clean white sneakers; 4-year-old boy Aarav (slightly shorter than Magi) with neat short black hair, round blue-framed glasses, wearing a blue-and-white striped cotton hoodie and dark blue pants; 4-year-old girl Zoe (same height as Aarav) with curly dark brown hair and a pastel mint headband, wearing a white t-shirt under mint-green denim shortalls; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft puppy fur and downy yellow feathers, warm golden-hour daylight, shot on 35mm cinema lens with shallow depth of field, rich vibrant organic color palette, subtle film grain, expressive eyes with natural catchlights. Sunny outdoor park wooden dance deck surrounded by lush green lawn, clusters of pastel floating balloons, rounded leafy trees, bright blue sky with fluffy white clouds, and a clean open upper-right sky area reserved for the ending card. Group smiling warmly toward the camera with accurate relative heights. No text, no labels, no logos, no watermarks."
+    }
+  ],
+  "clips": [
+    {
+      "id": "CLIP_01",
+      "filename": "01_000s_playroom_intro.mp4",
+      "type": "zone_intro",
+      "keyframe": "KF_01",
+      "cast": [
+        "Teacher",
+        "Magi",
+        "Ini"
+      ],
+      "ingredients": [
+        "kf_01_playroom_group.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Wide Establishing Push-In",
+      "prompt": "Feature-film 3D animation matching the exact sunny pastel indoor playroom from KF_01, warm morning sunlight, soft foam mats, bunting flags, wooden toy shelves. 0-4 seconds: Wide establishing push-in as Teacher waves both hands cheerfully inviting viewers to dance while Magi bounces excitedly and tiny Ini claps her little hands with a beaming grin. 4-8 seconds: Smooth closer framing as Magi eagerly points down at his sneakers and tiny Ini lifts one white Mary Jane shoe with a playful giggle, nearly wobbling before Teacher gently steadies her with a warm chuckle. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Characters: smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied with a bright lavender scrunchie, wearing a cute pastel lavender crew-neck cotton t-shirt printed with cheerful rainbow stars and little fluffy clouds on the front, medium-wash blue denim jeans, and clean white sneakers; 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes. Feature-film 3D animation matching the exact sunny pastel indoor playroom from KF_01, warm morning sunlight, soft foam mats, bunting flags, wooden toy shelves. 0-4 seconds: Wide establishing push-in as Teacher waves both hands cheerfully inviting viewers to dance while Magi bounces excitedly and tiny Ini claps her little hands with a beaming grin. 4-8 seconds: Smooth closer framing as Magi eagerly points down at his sneakers and tiny Ini lifts one white Mary Jane shoe with a playful giggle, nearly wobbling before Teacher gently steadies her with a warm chuckle. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_02",
+      "filename": "02_009s_lets_go_bounce.mp4",
+      "type": "zone_intro",
+      "keyframe": "KF_01",
+      "cast": [
+        "Teacher",
+        "Magi",
+        "Ini"
+      ],
+      "ingredients": [
+        "kf_01_playroom_group.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Low-Angle Rise",
+      "prompt": "Feature-film 3D animation in the sunny pastel indoor playroom dance floor from KF_01, warm daylight, soft shadows, colorful foam mats. 0-4 seconds: Low-angle rise starting near sneaker level as Magi, Ini, and Teacher do a lively countdown bounce together on the mats, counting cheerfully with big energetic smiles. 4-8 seconds: Camera rises to eye level as Magi does a silly exaggerated double-tap of his orange-and-white sneakers while tiny Ini copies him with a cute hop-stomp and bursts into laughter, all pumping their fists up in excitement. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Characters: smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied with a bright lavender scrunchie, wearing a cute pastel lavender crew-neck cotton t-shirt printed with cheerful rainbow stars and little fluffy clouds on the front, medium-wash blue denim jeans, and clean white sneakers; 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes. Feature-film 3D animation in the sunny pastel indoor playroom dance floor from KF_01, warm daylight, soft shadows, colorful foam mats. 0-4 seconds: Low-angle rise starting near sneaker level as Magi, Ini, and Teacher do a lively countdown bounce together on the mats, counting cheerfully with big energetic smiles. 4-8 seconds: Camera rises to eye level as Magi does a silly exaggerated double-tap of his orange-and-white sneakers while tiny Ini copies him with a cute hop-stomp and bursts into laughter, all pumping their fists up in excitement. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_03",
+      "filename": "03_017s_wiggle_shake.mp4",
+      "type": "routine",
+      "keyframe": "KF_01",
+      "cast": [
+        "Teacher",
+        "Magi",
+        "Ini"
+      ],
+      "ingredients": [
+        "kf_01_playroom_group.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Diagonal Left-to-Right Tracking",
+      "prompt": "Feature-film 3D animation in the sunny pastel indoor playroom from KF_01, vibrant foam mats and bunting flags swaying gently. 0-4 seconds: Diagonal left-to-right tracking shot as Teacher, Magi, and tiny Ini wiggle their hips and shoulders side to side to the upbeat rhythm with bright joyful expressions. 4-8 seconds: Tracking continues into a playful shake where each strikes a goofy funny shape\u2014Magi makes wide crab-hands, tiny Ini puffs out her cheeks with hands on her head, and Teacher laughs while striking a silly zigzag pose. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Characters: smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied with a bright lavender scrunchie, wearing a cute pastel lavender crew-neck cotton t-shirt printed with cheerful rainbow stars and little fluffy clouds on the front, medium-wash blue denim jeans, and clean white sneakers; 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes. Feature-film 3D animation in the sunny pastel indoor playroom from KF_01, vibrant foam mats and bunting flags swaying gently. 0-4 seconds: Diagonal left-to-right tracking shot as Teacher, Magi, and tiny Ini wiggle their hips and shoulders side to side to the upbeat rhythm with bright joyful expressions. 4-8 seconds: Tracking continues into a playful shake where each strikes a goofy funny shape\u2014Magi makes wide crab-hands, tiny Ini puffs out her cheeks with hands on her head, and Teacher laughs while striking a silly zigzag pose. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_04",
+      "filename": "04_024s_spin_circles.mp4",
+      "type": "routine",
+      "keyframe": "KF_01",
+      "cast": [
+        "Teacher",
+        "Magi",
+        "Ini"
+      ],
+      "ingredients": [
+        "kf_01_playroom_group.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Side 3/4 Glide",
+      "prompt": "Feature-film 3D animation in the sunny pastel indoor playroom from KF_01, warm sunlight streaming through giant windows. 0-4 seconds: Side 3/4 glide as Teacher leads Magi and tiny Ini spinning happily in gentle circles round and round, keeping their feet planted softly on the foam mats. 4-8 seconds: They stop spinning and do a cute playful dizzy wobble with wide surprised eyes before breaking into sweet giggles, Teacher playfully holding her hands out with a reassuring smile. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Characters: smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied with a bright lavender scrunchie, wearing a cute pastel lavender crew-neck cotton t-shirt printed with cheerful rainbow stars and little fluffy clouds on the front, medium-wash blue denim jeans, and clean white sneakers; 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes. Feature-film 3D animation in the sunny pastel indoor playroom from KF_01, warm sunlight streaming through giant windows. 0-4 seconds: Side 3/4 glide as Teacher leads Magi and tiny Ini spinning happily in gentle circles round and round, keeping their feet planted softly on the foam mats. 4-8 seconds: They stop spinning and do a cute playful dizzy wobble with wide surprised eyes before breaking into sweet giggles, Teacher playfully holding her hands out with a reassuring smile. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_05",
+      "filename": "05_032s_tap_toes_count.mp4",
+      "type": "routine",
+      "keyframe": "KF_01",
+      "cast": [
+        "Teacher",
+        "Magi",
+        "Ini"
+      ],
+      "ingredients": [
+        "kf_01_playroom_group.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Slow Arc Orbit",
+      "prompt": "Feature-film 3D animation in the sunny pastel indoor playroom from KF_01, warm bright studio-like daylight. 0-4 seconds: Slow arc orbit showing Teacher, Magi, and tiny Ini tapping their toes in sync on the colorful foam mats while holding up fingers to count one, two, three, four with cheerful focus. 4-8 seconds: Orbit completes as they slide and twirl lightly across the dance floor, Magi grinning proudly and tiny Ini tapping her foot one extra time late with a cheeky toddler giggle. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Characters: smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied with a bright lavender scrunchie, wearing a cute pastel lavender crew-neck cotton t-shirt printed with cheerful rainbow stars and little fluffy clouds on the front, medium-wash blue denim jeans, and clean white sneakers; 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes. Feature-film 3D animation in the sunny pastel indoor playroom from KF_01, warm bright studio-like daylight. 0-4 seconds: Slow arc orbit showing Teacher, Magi, and tiny Ini tapping their toes in sync on the colorful foam mats while holding up fingers to count one, two, three, four with cheerful focus. 4-8 seconds: Orbit completes as they slide and twirl lightly across the dance floor, Magi grinning proudly and tiny Ini tapping her foot one extra time late with a cheeky toddler giggle. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_06",
+      "filename": "06_040s_wave_hands_bird.mp4",
+      "type": "routine",
+      "keyframe": "KF_01",
+      "cast": [
+        "Teacher",
+        "Magi",
+        "Ini"
+      ],
+      "ingredients": [
+        "kf_01_playroom_group.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Tight Close-Up Pull-Back",
+      "prompt": "Feature-film 3D animation in the sunny pastel indoor playroom from KF_01, crisp warm window daylight with soft bokeh. 0-4 seconds: Tight close-up pull-back opening on Ini's sparkling happy face as she raises both arms high, pulling back to reveal Teacher and Magi waving their hands joyfully up toward the sky. 4-8 seconds: Wider shot as all three gently flap their arms like graceful smiling birds soaring high, Magi soaring dramatically left and right while Ini flaps tiny fast wings and giggles. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Characters: smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied with a bright lavender scrunchie, wearing a cute pastel lavender crew-neck cotton t-shirt printed with cheerful rainbow stars and little fluffy clouds on the front, medium-wash blue denim jeans, and clean white sneakers; 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes. Feature-film 3D animation in the sunny pastel indoor playroom from KF_01, crisp warm window daylight with soft bokeh. 0-4 seconds: Tight close-up pull-back opening on Ini's sparkling happy face as she raises both arms high, pulling back to reveal Teacher and Magi waving their hands joyfully up toward the sky. 4-8 seconds: Wider shot as all three gently flap their arms like graceful smiling birds soaring high, Magi soaring dramatically left and right while Ini flaps tiny fast wings and giggles. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_07",
+      "filename": "07_048s_chorus_playroom.mp4",
+      "type": "chorus_reusable",
+      "keyframe": "KF_01",
+      "cast": [
+        "Teacher",
+        "Magi",
+        "Ini"
+      ],
+      "ingredients": [
+        "kf_01_playroom_group.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Pet-Level Upward Tilt",
+      "prompt": "Feature-film 3D animation in the sunny pastel indoor playroom from KF_01, warm golden daylight. CLOSED-MOUTH WARM SMILES ONLY (NO singing, NO lip-syncing). 0-4 seconds: Pet-level upward tilt capturing Teacher, Magi, and tiny Ini doing a synchronized happy freeze-dance shoulder wiggle and gentle knee bounce toward the camera. 4-8 seconds: They add a playful little side glance over their shoulders with raised eyebrows and beaming closed-mouth smiles, holding warm cheerful eye contact with the camera. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Characters: smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied with a bright lavender scrunchie, wearing a cute pastel lavender crew-neck cotton t-shirt printed with cheerful rainbow stars and little fluffy clouds on the front, medium-wash blue denim jeans, and clean white sneakers; 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes. Feature-film 3D animation in the sunny pastel indoor playroom from KF_01, warm golden daylight. CLOSED-MOUTH WARM SMILES ONLY (NO singing, NO lip-syncing). 0-4 seconds: Pet-level upward tilt capturing Teacher, Magi, and tiny Ini doing a synchronized happy freeze-dance shoulder wiggle and gentle knee bounce toward the camera. 4-8 seconds: They add a playful little side glance over their shoulders with raised eyebrows and beaming closed-mouth smiles, holding warm cheerful eye contact with the camera. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_08",
+      "filename": "08_055s_statue_playroom.mp4",
+      "type": "routine",
+      "keyframe": "KF_01",
+      "cast": [
+        "Teacher",
+        "Magi",
+        "Ini"
+      ],
+      "ingredients": [
+        "kf_01_playroom_group.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Overhead High-Angle Swoop",
+      "prompt": "Feature-film 3D animation in the sunny pastel indoor playroom from KF_01, warm daylight casting soft shadows on the foam mats. 0-4 seconds: Overhead high-angle swoop downward as Teacher, Magi, and tiny Ini suddenly freeze completely still like funny statues on a frozen hill mid-dance\u2014Magi on one foot with arms wide, Teacher balancing gracefully, Ini holding both hands near her cheeks. 4-8 seconds: Camera glides gently closer while they hold perfectly still, only their eyes darting playfully toward each other in silent giggling suspense, then Ini slowly blinks with a tiny smirk. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Characters: smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied with a bright lavender scrunchie, wearing a cute pastel lavender crew-neck cotton t-shirt printed with cheerful rainbow stars and little fluffy clouds on the front, medium-wash blue denim jeans, and clean white sneakers; 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes. Feature-film 3D animation in the sunny pastel indoor playroom from KF_01, warm daylight casting soft shadows on the foam mats. 0-4 seconds: Overhead high-angle swoop downward as Teacher, Magi, and tiny Ini suddenly freeze completely still like funny statues on a frozen hill mid-dance\u2014Magi on one foot with arms wide, Teacher balancing gracefully, Ini holding both hands near her cheeks. 4-8 seconds: Camera glides gently closer while they hold perfectly still, only their eyes darting playfully toward each other in silent giggling suspense, then Ini slowly blinks with a tiny smirk. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_09",
+      "filename": "09_063s_chorus_park_stage.mp4",
+      "type": "chorus_reusable",
+      "keyframe": "KF_02",
+      "cast": [
+        "Teacher",
+        "Aarav",
+        "Zoe",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "kf_02_park_stage_friends.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Wide Establishing Push-In",
+      "prompt": "Feature-film 3D animation on the sunny outdoor park wooden dance deck from KF_02, green lawn, pastel balloons, rounded trees, blue sky. CLOSED-MOUTH WARM SMILES ONLY (NO singing, NO lip-syncing). 0-4 seconds: Wide establishing push-in as Teacher, Aarav, Zoe, spotted puppy Milo, and tiny duckling Pip bounce happily in rhythm on the wooden deck, all wearing bright closed-mouth warm smiles. 4-8 seconds: Closer joyful framing as everyone gives a cute synchronized wiggle and playful sideways hand gesture, Milo wagging his tail cheerfully and Pip flapping tiny yellow wings with closed-mouth smiles. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Characters: smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied with a bright lavender scrunchie, wearing a cute pastel lavender crew-neck cotton t-shirt printed with cheerful rainbow stars and little fluffy clouds on the front, medium-wash blue denim jeans, and clean white sneakers; 4-year-old boy Aarav (slightly shorter than Magi) with neat short black hair, round blue-framed glasses, wearing a blue-and-white striped cotton hoodie and dark blue pants; 4-year-old girl Zoe (same height as Aarav) with curly dark brown hair and a pastel mint headband, wearing a white t-shirt under mint-green denim shortalls; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. Feature-film 3D animation on the sunny outdoor park wooden dance deck from KF_02, green lawn, pastel balloons, rounded trees, blue sky. CLOSED-MOUTH WARM SMILES ONLY (NO singing, NO lip-syncing). 0-4 seconds: Wide establishing push-in as Teacher, Aarav, Zoe, spotted puppy Milo, and tiny duckling Pip bounce happily in rhythm on the wooden deck, all wearing bright closed-mouth warm smiles. 4-8 seconds: Closer joyful framing as everyone gives a cute synchronized wiggle and playful sideways hand gesture, Milo wagging his tail cheerfully and Pip flapping tiny yellow wings with closed-mouth smiles. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_10",
+      "filename": "10_071s_hold_pose_chin_nose.mp4",
+      "type": "routine",
+      "keyframe": "KF_02",
+      "cast": [
+        "Teacher",
+        "Aarav",
+        "Zoe",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "kf_02_park_stage_friends.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Tight Close-Up Pull-Back",
+      "prompt": "Feature-film 3D animation on the sunny outdoor park wooden dance deck from KF_02, warm golden daylight. 0-4 seconds: Tight close-up pull-back starting on Aarav adjusting his round blue glasses while holding a silly statue pose, pulling back to show Zoe, Teacher, Milo, and Pip holding funny frozen poses together. 4-8 seconds: All gently touch their chin and then boop their own nose together\u2014cute comic moment as Milo lifts one paw toward his nose and tiny Pip taps his orange beak with a wingtip while everyone giggles warmly. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Characters: smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied with a bright lavender scrunchie, wearing a cute pastel lavender crew-neck cotton t-shirt printed with cheerful rainbow stars and little fluffy clouds on the front, medium-wash blue denim jeans, and clean white sneakers; 4-year-old boy Aarav (slightly shorter than Magi) with neat short black hair, round blue-framed glasses, wearing a blue-and-white striped cotton hoodie and dark blue pants; 4-year-old girl Zoe (same height as Aarav) with curly dark brown hair and a pastel mint headband, wearing a white t-shirt under mint-green denim shortalls; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. Feature-film 3D animation on the sunny outdoor park wooden dance deck from KF_02, warm golden daylight. 0-4 seconds: Tight close-up pull-back starting on Aarav adjusting his round blue glasses while holding a silly statue pose, pulling back to show Zoe, Teacher, Milo, and Pip holding funny frozen poses together. 4-8 seconds: All gently touch their chin and then boop their own nose together\u2014cute comic moment as Milo lifts one paw toward his nose and tiny Pip taps his orange beak with a wingtip while everyone giggles warmly. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_11",
+      "filename": "11_079s_dance_break_pt1.mp4",
+      "type": "routine",
+      "keyframe": "KF_02",
+      "cast": [
+        "Teacher",
+        "Aarav",
+        "Zoe",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "kf_02_park_stage_friends.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Pet-Level Upward Tilt",
+      "prompt": "Feature-film 3D animation on the sunny outdoor park wooden dance deck from KF_02, pastel balloons gently bobbing in a breeze. 0-4 seconds: Pet-level upward tilt focusing on spotted puppy Milo bouncing joyfully on all four paws and tiny duckling Pip doing a fast silly waddle-hop across the sunlit deck boards. 4-8 seconds: Tilts up smoothly to reveal Aarav and Zoe laughing heartily as they try silly freestyle disco arms and bouncy side-steps while Teacher claps cheerfully in the background. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Characters: smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied with a bright lavender scrunchie, wearing a cute pastel lavender crew-neck cotton t-shirt printed with cheerful rainbow stars and little fluffy clouds on the front, medium-wash blue denim jeans, and clean white sneakers; 4-year-old boy Aarav (slightly shorter than Magi) with neat short black hair, round blue-framed glasses, wearing a blue-and-white striped cotton hoodie and dark blue pants; 4-year-old girl Zoe (same height as Aarav) with curly dark brown hair and a pastel mint headband, wearing a white t-shirt under mint-green denim shortalls; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. Feature-film 3D animation on the sunny outdoor park wooden dance deck from KF_02, pastel balloons gently bobbing in a breeze. 0-4 seconds: Pet-level upward tilt focusing on spotted puppy Milo bouncing joyfully on all four paws and tiny duckling Pip doing a fast silly waddle-hop across the sunlit deck boards. 4-8 seconds: Tilts up smoothly to reveal Aarav and Zoe laughing heartily as they try silly freestyle disco arms and bouncy side-steps while Teacher claps cheerfully in the background. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_12",
+      "filename": "12_087s_dance_break_pt2.mp4",
+      "type": "routine",
+      "keyframe": "KF_02",
+      "cast": [
+        "Teacher",
+        "Aarav",
+        "Zoe",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "kf_02_park_stage_friends.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Slow Arc Orbit",
+      "prompt": "Feature-film 3D animation on the sunny outdoor park wooden dance deck from KF_02, bright warm golden light and soft background bokeh. 0-4 seconds: Slow arc orbit as Aarav, Zoe, Milo, and Pip form a playful giggling conga-line hop moving smoothly around smiling Teacher in the center of the deck. 4-8 seconds: Orbit keeps gliding as tiny duckling Pip does an energetic hop right onto puppy Milo's soft spotted back for a funny brief ride, Milo looking surprised then happily grinning as Zoe and Aarav cheer and laugh. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Characters: smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied with a bright lavender scrunchie, wearing a cute pastel lavender crew-neck cotton t-shirt printed with cheerful rainbow stars and little fluffy clouds on the front, medium-wash blue denim jeans, and clean white sneakers; 4-year-old boy Aarav (slightly shorter than Magi) with neat short black hair, round blue-framed glasses, wearing a blue-and-white striped cotton hoodie and dark blue pants; 4-year-old girl Zoe (same height as Aarav) with curly dark brown hair and a pastel mint headband, wearing a white t-shirt under mint-green denim shortalls; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. Feature-film 3D animation on the sunny outdoor park wooden dance deck from KF_02, bright warm golden light and soft background bokeh. 0-4 seconds: Slow arc orbit as Aarav, Zoe, Milo, and Pip form a playful giggling conga-line hop moving smoothly around smiling Teacher in the center of the deck. 4-8 seconds: Orbit keeps gliding as tiny duckling Pip does an energetic hop right onto puppy Milo's soft spotted back for a funny brief ride, Milo looking surprised then happily grinning as Zoe and Aarav cheer and laugh. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_13",
+      "filename": "13_095s_jump_to_moon.mp4",
+      "type": "routine",
+      "keyframe": "KF_02",
+      "cast": [
+        "Teacher",
+        "Aarav",
+        "Zoe",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "kf_02_park_stage_friends.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Low-Angle Rise",
+      "prompt": "Feature-film 3D animation on the sunny outdoor park wooden dance deck from KF_02, bright blue sky with soft fluffy white clouds. 0-4 seconds: Low-angle rise as Teacher, Aarav, and Zoe bend their knees low and spring joyfully high into the air reaching upward toward the sky as if jumping to the moon. 4-8 seconds: Milo leaps eagerly alongside them with floppy ears bouncing high, and tiny Pip flutters playfully upward with both wings spread wide, landing softly on the deck with big delighted grins. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Characters: smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied with a bright lavender scrunchie, wearing a cute pastel lavender crew-neck cotton t-shirt printed with cheerful rainbow stars and little fluffy clouds on the front, medium-wash blue denim jeans, and clean white sneakers; 4-year-old boy Aarav (slightly shorter than Magi) with neat short black hair, round blue-framed glasses, wearing a blue-and-white striped cotton hoodie and dark blue pants; 4-year-old girl Zoe (same height as Aarav) with curly dark brown hair and a pastel mint headband, wearing a white t-shirt under mint-green denim shortalls; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. Feature-film 3D animation on the sunny outdoor park wooden dance deck from KF_02, bright blue sky with soft fluffy white clouds. 0-4 seconds: Low-angle rise as Teacher, Aarav, and Zoe bend their knees low and spring joyfully high into the air reaching upward toward the sky as if jumping to the moon. 4-8 seconds: Milo leaps eagerly alongside them with floppy ears bouncing high, and tiny Pip flutters playfully upward with both wings spread wide, landing softly on the deck with big delighted grins. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_14",
+      "filename": "14_103s_march_parade.mp4",
+      "type": "routine",
+      "keyframe": "KF_02",
+      "cast": [
+        "Teacher",
+        "Aarav",
+        "Zoe",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "kf_02_park_stage_friends.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Diagonal Left-to-Right Tracking",
+      "prompt": "Feature-film 3D animation on the sunny outdoor park wooden dance deck from KF_02, cheerful sunlit trees and balloons behind them. 0-4 seconds: Diagonal left-to-right tracking shot as Teacher, Aarav, and Zoe march briskly in place with high knees and swinging arms like happy soldiers on parade. 4-8 seconds: Tracking closes slightly for a cute humor beat\u2014Milo lifts his front paws proudly in a bouncy march while tiny duckling Pip stands tall puffing out his chest and giving a crisp adorable wing-salute, making Zoe giggle. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Characters: smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied with a bright lavender scrunchie, wearing a cute pastel lavender crew-neck cotton t-shirt printed with cheerful rainbow stars and little fluffy clouds on the front, medium-wash blue denim jeans, and clean white sneakers; 4-year-old boy Aarav (slightly shorter than Magi) with neat short black hair, round blue-framed glasses, wearing a blue-and-white striped cotton hoodie and dark blue pants; 4-year-old girl Zoe (same height as Aarav) with curly dark brown hair and a pastel mint headband, wearing a white t-shirt under mint-green denim shortalls; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. Feature-film 3D animation on the sunny outdoor park wooden dance deck from KF_02, cheerful sunlit trees and balloons behind them. 0-4 seconds: Diagonal left-to-right tracking shot as Teacher, Aarav, and Zoe march briskly in place with high knees and swinging arms like happy soldiers on parade. 4-8 seconds: Tracking closes slightly for a cute humor beat\u2014Milo lifts his front paws proudly in a bouncy march while tiny duckling Pip stands tall puffing out his chest and giving a crisp adorable wing-salute, making Zoe giggle. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_15",
+      "filename": "15_111s_clap_stomp_beat.mp4",
+      "type": "routine",
+      "keyframe": "KF_02",
+      "cast": [
+        "Teacher",
+        "Aarav",
+        "Zoe",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "kf_02_park_stage_friends.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Side 3/4 Glide",
+      "prompt": "Feature-film 3D animation on the sunny outdoor park wooden dance deck from KF_02, warm afternoon sunlight. 0-4 seconds: Side 3/4 glide as Teacher, Aarav, and Zoe rhythmically clap their hands twice and stomp their feet cheerfully on the wooden deck planks to a funky bounce. 4-8 seconds: Glide shifts smoothly to catch everyone grooving down low with swinging arms and smiling head nods, Milo playfully thumping his paws in rhythm while Pip stamps both orange webbed feet enthusiastically. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Characters: smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied with a bright lavender scrunchie, wearing a cute pastel lavender crew-neck cotton t-shirt printed with cheerful rainbow stars and little fluffy clouds on the front, medium-wash blue denim jeans, and clean white sneakers; 4-year-old boy Aarav (slightly shorter than Magi) with neat short black hair, round blue-framed glasses, wearing a blue-and-white striped cotton hoodie and dark blue pants; 4-year-old girl Zoe (same height as Aarav) with curly dark brown hair and a pastel mint headband, wearing a white t-shirt under mint-green denim shortalls; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. Feature-film 3D animation on the sunny outdoor park wooden dance deck from KF_02, warm afternoon sunlight. 0-4 seconds: Side 3/4 glide as Teacher, Aarav, and Zoe rhythmically clap their hands twice and stomp their feet cheerfully on the wooden deck planks to a funky bounce. 4-8 seconds: Glide shifts smoothly to catch everyone grooving down low with swinging arms and smiling head nods, Milo playfully thumping his paws in rhythm while Pip stamps both orange webbed feet enthusiastically. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_16",
+      "filename": "16_119s_shimmy_left_right.mp4",
+      "type": "routine",
+      "keyframe": "KF_02",
+      "cast": [
+        "Teacher",
+        "Aarav",
+        "Zoe",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "kf_02_park_stage_friends.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Overhead High-Angle Swoop",
+      "prompt": "Feature-film 3D animation on the sunny outdoor park wooden dance deck from KF_02, pastel balloons and green park lawn framing the stage. 0-4 seconds: Overhead high-angle swoop downward as Teacher, Aarav, Zoe, Milo, and Pip shimmy joyfully to the left in unison, shoulders shaking with lively energy. 4-8 seconds: Smooth sweeping angle as the whole group shimmies energetically back to the right and throws their hands up dancing with all their might, Aarav laughing as his blue glasses bounce slightly on his nose. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Characters: smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied with a bright lavender scrunchie, wearing a cute pastel lavender crew-neck cotton t-shirt printed with cheerful rainbow stars and little fluffy clouds on the front, medium-wash blue denim jeans, and clean white sneakers; 4-year-old boy Aarav (slightly shorter than Magi) with neat short black hair, round blue-framed glasses, wearing a blue-and-white striped cotton hoodie and dark blue pants; 4-year-old girl Zoe (same height as Aarav) with curly dark brown hair and a pastel mint headband, wearing a white t-shirt under mint-green denim shortalls; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. Feature-film 3D animation on the sunny outdoor park wooden dance deck from KF_02, pastel balloons and green park lawn framing the stage. 0-4 seconds: Overhead high-angle swoop downward as Teacher, Aarav, Zoe, Milo, and Pip shimmy joyfully to the left in unison, shoulders shaking with lively energy. 4-8 seconds: Smooth sweeping angle as the whole group shimmies energetically back to the right and throws their hands up dancing with all their might, Aarav laughing as his blue glasses bounce slightly on his nose. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_17",
+      "filename": "17_127s_final_chorus_park.mp4",
+      "type": "chorus_reusable",
+      "keyframe": "KF_02",
+      "cast": [
+        "Teacher",
+        "Aarav",
+        "Zoe",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "kf_02_park_stage_friends.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Wide Establishing Push-In",
+      "prompt": "Feature-film 3D animation on the sunny outdoor park wooden dance deck from KF_02, golden-hour light illuminating the pastel balloons. CLOSED-MOUTH WARM SMILES ONLY (NO singing, NO lip-syncing). 0-4 seconds: Wide establishing push-in as Teacher, Aarav, and Zoe perform a joyful synchronized freeze-dance bounce and shoulder shimmy with warm closed-mouth smiles. 4-8 seconds: Push-in centers on the full happy group with puppy Milo and tiny duckling Pip bouncing cheerfully in sync right in front, every character keeping sweet closed-mouth warm smiles toward the camera. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Characters: smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied with a bright lavender scrunchie, wearing a cute pastel lavender crew-neck cotton t-shirt printed with cheerful rainbow stars and little fluffy clouds on the front, medium-wash blue denim jeans, and clean white sneakers; 4-year-old boy Aarav (slightly shorter than Magi) with neat short black hair, round blue-framed glasses, wearing a blue-and-white striped cotton hoodie and dark blue pants; 4-year-old girl Zoe (same height as Aarav) with curly dark brown hair and a pastel mint headband, wearing a white t-shirt under mint-green denim shortalls; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. Feature-film 3D animation on the sunny outdoor park wooden dance deck from KF_02, golden-hour light illuminating the pastel balloons. CLOSED-MOUTH WARM SMILES ONLY (NO singing, NO lip-syncing). 0-4 seconds: Wide establishing push-in as Teacher, Aarav, and Zoe perform a joyful synchronized freeze-dance bounce and shoulder shimmy with warm closed-mouth smiles. 4-8 seconds: Push-in centers on the full happy group with puppy Milo and tiny duckling Pip bouncing cheerfully in sync right in front, every character keeping sweet closed-mouth warm smiles toward the camera. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_18",
+      "filename": "18_136s_statue_milo_pip.mp4",
+      "type": "routine",
+      "keyframe": "KF_02",
+      "cast": [
+        "Teacher",
+        "Aarav",
+        "Zoe",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "kf_02_park_stage_friends.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Tight Close-Up Pull-Back",
+      "prompt": "Feature-film 3D animation on the sunny outdoor park wooden dance deck from KF_02, warm golden sunlight. 0-4 seconds: Tight close-up pull-back opening on the adorable comic focal point\u2014spotted puppy Milo hilariously frozen balancing on one paw while tiny yellow duckling Pip peeks out from behind Milo's fluffy ear with a cheeky smile. 4-8 seconds: Pulls back smoothly to reveal Teacher, Aarav, and Zoe holding equally funny statue-on-a-frozen-hill poses around them, staying completely still except for twinkling eyes and tiny suppressed giggles. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Characters: smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied with a bright lavender scrunchie, wearing a cute pastel lavender crew-neck cotton t-shirt printed with cheerful rainbow stars and little fluffy clouds on the front, medium-wash blue denim jeans, and clean white sneakers; 4-year-old boy Aarav (slightly shorter than Magi) with neat short black hair, round blue-framed glasses, wearing a blue-and-white striped cotton hoodie and dark blue pants; 4-year-old girl Zoe (same height as Aarav) with curly dark brown hair and a pastel mint headband, wearing a white t-shirt under mint-green denim shortalls; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. Feature-film 3D animation on the sunny outdoor park wooden dance deck from KF_02, warm golden sunlight. 0-4 seconds: Tight close-up pull-back opening on the adorable comic focal point\u2014spotted puppy Milo hilariously frozen balancing on one paw while tiny yellow duckling Pip peeks out from behind Milo's fluffy ear with a cheeky smile. 4-8 seconds: Pulls back smoothly to reveal Teacher, Aarav, and Zoe holding equally funny statue-on-a-frozen-hill poses around them, staying completely still except for twinkling eyes and tiny suppressed giggles. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_19",
+      "filename": "19_145s_finale_confetti.mp4",
+      "type": "finale",
+      "keyframe": "KF_02",
+      "cast": [
+        "Teacher",
+        "Aarav",
+        "Zoe",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "kf_02_park_stage_friends.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Slow Arc Orbit",
+      "prompt": "Feature-film 3D animation on the sunny outdoor park wooden dance deck from KF_02, glowing golden sunlight with soft falling pastel paper confetti drifting gently through the air. 0-4 seconds: Slow arc orbit as Teacher, Aarav, Zoe, Milo, and Pip burst out of their statues into a joyful celebration dance, throwing their hands up cheerfully amidst floating pastel confetti. 4-8 seconds: Orbit completes showing huge warm laughter, Milo giving a happy tail-wag spin, tiny Pip hopping joyfully as one tiny pastel confetti petal lands gently on his head tuft while Zoe points and giggles. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Characters: smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied with a bright lavender scrunchie, wearing a cute pastel lavender crew-neck cotton t-shirt printed with cheerful rainbow stars and little fluffy clouds on the front, medium-wash blue denim jeans, and clean white sneakers; 4-year-old boy Aarav (slightly shorter than Magi) with neat short black hair, round blue-framed glasses, wearing a blue-and-white striped cotton hoodie and dark blue pants; 4-year-old girl Zoe (same height as Aarav) with curly dark brown hair and a pastel mint headband, wearing a white t-shirt under mint-green denim shortalls; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. Feature-film 3D animation on the sunny outdoor park wooden dance deck from KF_02, glowing golden sunlight with soft falling pastel paper confetti drifting gently through the air. 0-4 seconds: Slow arc orbit as Teacher, Aarav, Zoe, Milo, and Pip burst out of their statues into a joyful celebration dance, throwing their hands up cheerfully amidst floating pastel confetti. 4-8 seconds: Orbit completes showing huge warm laughter, Milo giving a happy tail-wag spin, tiny Pip hopping joyfully as one tiny pastel confetti petal lands gently on his head tuft while Zoe points and giggles. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_20",
+      "filename": "20_153s_outro_goodbye_wave.mp4",
+      "type": "outro",
+      "keyframe": "KF_02",
+      "cast": [
+        "Teacher",
+        "Aarav",
+        "Zoe",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "kf_02_park_stage_friends.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Serene Outro Pull-Back",
+      "prompt": "Feature-film 3D animation on the sunny outdoor park wooden dance deck from KF_02, soft golden sunset glow, gentle lingering pastel confetti, and a clean open upper-right blue sky space for an end-screen card. 0-4 seconds: Serene outro pull-back as Teacher, Aarav, Zoe, Milo, and Pip cheerfully count one-two-three, briefly hold a sweet pose, and gently touch their chin then tap their nose together with warm giggles. 4-8 seconds: Slow gentle pull-back framing the group grouped slightly left-of-center beneath the wide open upper-right sky as everyone waves a warm, loving goodbye toward the camera, Milo giving one soft paw wave and Pip waving his little yellow wing. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Characters: smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied with a bright lavender scrunchie, wearing a cute pastel lavender crew-neck cotton t-shirt printed with cheerful rainbow stars and little fluffy clouds on the front, medium-wash blue denim jeans, and clean white sneakers; 4-year-old boy Aarav (slightly shorter than Magi) with neat short black hair, round blue-framed glasses, wearing a blue-and-white striped cotton hoodie and dark blue pants; 4-year-old girl Zoe (same height as Aarav) with curly dark brown hair and a pastel mint headband, wearing a white t-shirt under mint-green denim shortalls; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. Feature-film 3D animation on the sunny outdoor park wooden dance deck from KF_02, soft golden sunset glow, gentle lingering pastel confetti, and a clean open upper-right blue sky space for an end-screen card. 0-4 seconds: Serene outro pull-back as Teacher, Aarav, Zoe, Milo, and Pip cheerfully count one-two-three, briefly hold a sweet pose, and gently touch their chin then tap their nose together with warm giggles. 4-8 seconds: Slow gentle pull-back framing the group grouped slightly left-of-center beneath the wide open upper-right sky as everyone waves a warm, loving goodbye toward the camera, Milo giving one soft paw wave and Pip waving his little yellow wing. No text, no labels, no logos, no watermarks."
+    }
+  ],
+  "timeline_slots": [
+    {
+      "clip_id": "CLIP_01",
+      "start": 0.0,
+      "end": 9.78
+    },
+    {
+      "clip_id": "CLIP_02",
+      "start": 9.78,
+      "end": 17.4
+    },
+    {
+      "clip_id": "CLIP_03",
+      "start": 17.4,
+      "end": 24.6
+    },
+    {
+      "clip_id": "CLIP_04",
+      "start": 24.6,
+      "end": 32.64
+    },
+    {
+      "clip_id": "CLIP_05",
+      "start": 32.64,
+      "end": 40.68
+    },
+    {
+      "clip_id": "CLIP_06",
+      "start": 40.68,
+      "end": 48.46
+    },
+    {
+      "clip_id": "CLIP_07",
+      "start": 48.46,
+      "end": 55.38
+    },
+    {
+      "clip_id": "CLIP_08",
+      "start": 55.38,
+      "end": 63.52
+    },
+    {
+      "clip_id": "CLIP_09",
+      "start": 63.52,
+      "end": 71.46
+    },
+    {
+      "clip_id": "CLIP_10",
+      "start": 71.46,
+      "end": 79.56
+    },
+    {
+      "clip_id": "CLIP_11",
+      "start": 79.56,
+      "end": 87.3
+    },
+    {
+      "clip_id": "CLIP_12",
+      "start": 87.3,
+      "end": 95.06
+    },
+    {
+      "clip_id": "CLIP_13",
+      "start": 95.06,
+      "end": 103.52
+    },
+    {
+      "clip_id": "CLIP_14",
+      "start": 103.52,
+      "end": 111.62
+    },
+    {
+      "clip_id": "CLIP_15",
+      "start": 111.62,
+      "end": 119.5
+    },
+    {
+      "clip_id": "CLIP_16",
+      "start": 119.5,
+      "end": 127.92
+    },
+    {
+      "clip_id": "CLIP_17",
+      "start": 127.92,
+      "end": 136.5
+    },
+    {
+      "clip_id": "CLIP_18",
+      "start": 136.5,
+      "end": 145.0
+    },
+    {
+      "clip_id": "CLIP_19",
+      "start": 145.0,
+      "end": 153.5
+    },
+    {
+      "clip_id": "CLIP_20",
+      "start": 153.5,
+      "end": 162.66
+    }
+  ]
 }

@@ -39,28 +39,28 @@
     "start": 32.64,
     "end": 40.68,
     "duration": 8.04,
-    "text": "Tap your toes and count two four Let's go dancing on the floor"
+    "text": "Tap your toes and count to four Let's go dancing on the floor"
   },
   {
     "id": 7,
     "start": 40.68,
     "end": 48.46,
     "duration": 7.78,
-    "text": "With your hands up in the sky Like a bird that's flying high"
+    "text": "Wave your hands up in the sky Like a bird that's flying high"
   },
   {
     "id": 8,
     "start": 48.46,
     "end": 51.3,
     "duration": 2.84,
-    "text": "Freeze dance to the freeze dance"
+    "text": "Freeze dance, do the freeze dance!"
   },
   {
     "id": 9,
     "start": 51.3,
     "end": 55.38,
     "duration": 4.08,
-    "text": "Everybody moving shake to a little glance"
+    "text": "Everybody move and shake, do a little glance!"
   },
   {
     "id": 10,
@@ -81,14 +81,14 @@
     "start": 63.52,
     "end": 67.54,
     "duration": 4.02,
-    "text": "Freeze dance to the freeze dance"
+    "text": "Freeze dance, do the freeze dance!"
   },
   {
     "id": 13,
     "start": 67.54,
     "end": 71.46,
     "duration": 3.92,
-    "text": "This is your fake movement chance"
+    "text": "This is your big movement chance!"
   },
   {
     "id": 14,
@@ -123,7 +123,7 @@
     "start": 103.52,
     "end": 107.22,
     "duration": 3.7,
-    "text": "March in place like the soldier on parade"
+    "text": "March in place like a soldier on parade"
   },
   {
     "id": 19,
@@ -137,7 +137,7 @@
     "start": 111.62,
     "end": 115.46,
     "duration": 3.84,
-    "text": "Clap your hands and stop your feet"
+    "text": "Clap your hands and stomp your feet"
   },
   {
     "id": 21,
@@ -165,7 +165,7 @@
     "start": 123.3,
     "end": 127.92,
     "duration": 4.62,
-    "text": "Let's keep dancing with all our minds"
+    "text": "Let's keep dancing with all our might!"
   },
   {
     "id": 25,
@@ -179,7 +179,7 @@
     "start": 129.46,
     "end": 134.02,
     "duration": 4.56,
-    "text": "Super free, stand up, dance everybody Move and shake"
+    "text": "Do the freeze dance! Everybody move and shake"
   },
   {
     "id": 27,
@@ -200,14 +200,14 @@
     "start": 143.58,
     "end": 147.84,
     "duration": 4.26,
-    "text": "Freeze, stand up, do a freeze, stand up, stay"
+    "text": "Freeze dance, do the freeze dance!"
   },
   {
     "id": 30,
     "start": 148.72,
     "end": 152.3,
     "duration": 3.58,
-    "text": "This is your freedom movement, dance, movement, keep"
+    "text": "This is your big movement chance!"
   },
   {
     "id": 31,
@@ -215,12 +215,5 @@
     "end": 159.38,
     "duration": 7.08,
     "text": "One, two, three, and hold your pose touch your chin and touch your nose"
-  },
-  {
-    "id": 32,
-    "start": 159.38,
-    "end": 162.34,
-    "duration": 2.96,
-    "text": "Thank you very much!"
   }
 ]
