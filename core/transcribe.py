@@ -64,6 +64,31 @@ def find_project_audio(project_dir: Path) -> Path:
     return mp3s[0]
 
 
+def _decode_audio_ffmpeg(audio_path: Path, sample_rate: int = 16000):
+    """Decode audio to mono float32 PCM via ffmpeg to avoid PyAV metadata_errors bugs."""
+    import numpy as np
+
+    cmd = [
+        "ffmpeg",
+        "-nostdin",
+        "-threads",
+        "0",
+        "-i",
+        str(audio_path),
+        "-f",
+        "s16le",
+        "-ac",
+        "1",
+        "-acodec",
+        "pcm_s16le",
+        "-ar",
+        str(sample_rate),
+        "-",
+    ]
+    res = subprocess.run(cmd, capture_output=True, check=True)
+    return np.frombuffer(res.stdout, np.int16).flatten().astype(np.float32) / 32768.0
+
+
 def transcribe_project(
     project_id: str,
     model_size: str = "base",
@@ -84,9 +109,13 @@ def transcribe_project(
     print(f"[transcribe] Loading faster-whisper model '{model_size}'...")
     model = WhisperModel(model_size, device="auto", compute_type="int8")
 
+    audio_input: object = str(audio_path)
+    if shutil.which("ffmpeg"):
+        audio_input = _decode_audio_ffmpeg(audio_path)
+
     print(f"[transcribe] Transcribing {audio_path.name}...")
     segments_iter, info = model.transcribe(
-        str(audio_path),
+        audio_input,
         language=language,
         word_timestamps=True,
         vad_filter=True,
