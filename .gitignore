@@ -1,0 +1,18 @@
+# Media & generated binaries
+*.mp4
+*.mp3
+*.wav
+
+# Per-project generated media folders
+projects/*/raw_clips/
+projects/*/clips/
+projects/*/output/
+
+# Python environments & caches
+__pycache__/
+.venv/
+*.pyc
+
+# OS artifacts
+.DS_Store
+Thumbs.db

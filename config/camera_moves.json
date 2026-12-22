@@ -1,0 +1,49 @@
+{
+  "camera_moves": [
+    {
+      "id": "wide_establishing_push_in",
+      "label": "Wide Establishing Push-In",
+      "description": "Starts wide to showcase the full environment and smoothly pushes inward toward the characters."
+    },
+    {
+      "id": "low_angle_rise",
+      "label": "Low-Angle Rise",
+      "description": "Begins low near ground level and gently rises upward to make the subject feel playful and grand."
+    },
+    {
+      "id": "diagonal_ltr_tracking",
+      "label": "Diagonal Left-to-Right Tracking",
+      "description": "Glides diagonally from left to right alongside the action with soft parallax depth."
+    },
+    {
+      "id": "side_three_quarter_glide",
+      "label": "Side 3/4 Glide",
+      "description": "Moves smoothly at a side three-quarter angle to capture expressive faces and motion together."
+    },
+    {
+      "id": "slow_arc_orbit",
+      "label": "Slow Arc Orbit",
+      "description": "Orbits gently in a shallow arc around the group for lively 3D depth and energy."
+    },
+    {
+      "id": "tight_closeup_pull_back",
+      "label": "Tight Close-Up Pull-Back",
+      "description": "Opens on a charming close-up reaction and smoothly pulls back to reveal the scene."
+    },
+    {
+      "id": "pet_level_upward_tilt",
+      "label": "Pet-Level Upward Tilt",
+      "description": "Starts at Milo/Pip eye height and tilts gently upward toward the smiling kids."
+    },
+    {
+      "id": "overhead_high_angle_swoop",
+      "label": "Overhead High-Angle Swoop",
+      "description": "Sweeps gracefully downward from an elevated angle to establish layout and movement."
+    },
+    {
+      "id": "serene_outro_pull_back",
+      "label": "Serene Outro Pull-Back",
+      "description": "Pulls back slowly and gently as characters wave goodbye in warm golden light."
+    }
+  ]
+}

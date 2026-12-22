@@ -1,0 +1,2 @@
+# System prerequisite: ffmpeg (and ffprobe) must be installed and available on PATH.
+faster-whisper>=1.0.0
