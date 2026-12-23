@@ -39,3 +39,13 @@ All projects in `pip-milo-studio` are orchestrated by `core/pipeline.py` and mus
 ### 13.6 Character Consistency & Brand Safety
 - **Locked Cast:** Always list character IDs from `config/characters.json` in each clip's `"cast"` array. `core/validate_prompts.py` automatically injects the verbatim locked descriptions (outfits, hairstyles, colors, and relative heights).
 - **No Brand Logos or Text:** Never include trademarked brand names or text labels inside image or video prompts (e.g., use `"backhoe loader digger"` instead of `"JCB"`).
+
+### 13.7 Anti-Hallucination Credit-Saver Rules (Mandatory for ALL Video Prompts)
+To avoid wasting Veo 3.1 credits on regenerated clips, EVERY clip prompt (especially 3- to 5-character keyframe animations) MUST include all three guardrails:
+1. **Exact Headcount + Left-to-Right Position Lock:**
+   - Explicitly declare the exact total count and placement: e.g., `EXACTLY 3 characters in the entire frame from start to finish: Teacher on the left, Magi in the center, and single toddler Ini on the right — no duplicate toddlers, no extra children, no cloned characters anywhere.`
+   - For 5-character groups, explicitly name the exact single count of every kid and animal (`one Teacher, one Aarav, one Zoe, one spotted puppy Milo, and one tiny yellow duckling Pip — no duplicate puppies, no duplicate ducklings, no extra children`).
+2. **Empty Corner / Background Floor Anchor:**
+   - Explicitly describe empty corners and floor/deck zones around the cast (especially bottom-right corners where image watermarks can sit): e.g., `Empty colorful foam mat in the bottom-right corner — no extra children, no extra babies, no extra pets, no dolls on the floor.`
+3. **Air-Clarity Guardrail:**
+   - Avoid ambiguous lighting phrases like `"studio-like"` that trigger volumetric haze. Always specify: `crystal-clear air with zero smoke, zero steam, zero mist, zero dust, and no floating particles` *(only omit "no floating particles" on deliberate confetti/snow scenes)*.
