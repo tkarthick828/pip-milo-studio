@@ -488,9 +488,11 @@
       "end": 87.3
     },
     {
-      "clip_id": "CLIP_12",
+      "clip_id": "CLIP_09",
       "start": 87.3,
-      "end": 95.06
+      "end": 95.06,
+      "zoom": 1.08,
+      "hflip": true
     },
     {
       "clip_id": "CLIP_13",
