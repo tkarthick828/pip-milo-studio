@@ -41,11 +41,16 @@ All projects in `pip-milo-studio` are orchestrated by `core/pipeline.py` and mus
 - **No Brand Logos or Text:** Never include trademarked brand names or text labels inside image or video prompts (e.g., use `"backhoe loader digger"` instead of `"JCB"`).
 
 ### 13.7 Anti-Hallucination Credit-Saver Rules (Mandatory for ALL Video Prompts)
-To avoid wasting Veo 3.1 credits on regenerated clips, EVERY clip prompt (especially 3- to 5-character keyframe animations) MUST include all three guardrails:
-1. **Exact Headcount + Left-to-Right Position Lock:**
-   - Explicitly declare the exact total count and placement: e.g., `EXACTLY 3 characters in the entire frame from start to finish: Teacher on the left, Magi in the center, and single toddler Ini on the right — no duplicate toddlers, no extra children, no cloned characters anywhere.`
-   - For 5-character groups, explicitly name the exact single count of every kid and animal (`one Teacher, one Aarav, one Zoe, one spotted puppy Milo, and one tiny yellow duckling Pip — no duplicate puppies, no duplicate ducklings, no extra children`).
-2. **Empty Corner / Background Floor Anchor:**
-   - Explicitly describe empty corners and floor/deck zones around the cast (especially bottom-right corners where image watermarks can sit): e.g., `Empty colorful foam mat in the bottom-right corner — no extra children, no extra babies, no extra pets, no dolls on the floor.`
-3. **Air-Clarity Guardrail:**
+To avoid wasting Veo 3.1 credits on regenerated clips, EVERY clip prompt (especially 3- to 5-character keyframe animations) MUST follow all five guardrails proven in `11_Freeze_Dance`:
+1. **Exact Positive Headcount + Home-Spot Lock (NO Negative Character Nouns):**
+   - Explicitly declare the exact count and pixel-matched placement from the keyframe: e.g., `Teacher standing on the left, Aarav standing in the middle, Zoe standing on the right, small knee-high spotted puppy Milo directly in front of Aarav, and tiny ankle-high yellow duckling Pip near Zoe's feet.`
+   - **CRITICAL — NEVER write negative phrases naming characters/clones** (e.g., do NOT write `"no duplicate Aarav"`, `"no duplicate ducklings"`, `"no duplicate puppies"`). Veo 3.1 often inverts negative nouns and spawns the exact duplicate/extra character you named! Use positive home-spot anchors only.
+2. **Steady Medium-Wide Framing for 4–5 Character Groups:**
+   - When 4–5 characters share a keyframe, **AVOID** `Tight Close-Up Pull-Back`, `Overhead High-Angle Swoop`, and aggressive `Slow Arc Orbit` moves — leaving the wide framing causes Veo to lose the cast layout and clone heads/teachers on pull-back.
+   - Use gentle, anchored moves (`Wide Establishing Push-In`, subtle `Side 3/4 Glide`, gentle `Diagonal Left-to-Right Tracking`) keeping all characters continuously visible in their home spots (no conga lines, no hopping onto another animal's back).
+3. **Explicit Tiny Scale Lock for Small Animals (Pip / Milo):**
+   - Whenever Pip appears in a group shot, always state exact color + size relative to a human limb: `tiny ankle-high bright-yellow duckling Pip (smaller than Milo, reaching only up to Zoe's ankles)` so Veo never inflates Pip into a giant white bird.
+4. **Empty Corner / Background Floor Anchor:**
+   - Explicitly describe empty corners and deck/floor zones around the cast (especially bottom-right watermark corners): e.g., `Clear empty wooden deck around them` or `Empty colorful foam mat in the bottom-right corner.`
+5. **Air-Clarity Guardrail:**
    - Avoid ambiguous lighting phrases like `"studio-like"` that trigger volumetric haze. Always specify: `crystal-clear air with zero smoke, zero steam, zero mist, zero dust, and no floating particles` *(only omit "no floating particles" on deliberate confetti/snow scenes)*.
