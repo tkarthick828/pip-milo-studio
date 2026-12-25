@@ -6,8 +6,13 @@ All projects in `pip-milo-studio` are orchestrated by `core/pipeline.py` and mus
 
 ### 13.1 Output Format & Mastering
 - **Resolution & Frame Rate:** `1920x1080`, `30 fps`, H.264 (`libx264`), `yuv420p`.
-- **Watermark Clearance:** Apply a subtle 2–3% zoom/crop (`scale=1978:1112,crop=1920:1080`) on every clip to remove bottom-right keyframe/generation watermarks.
+- **Watermark Clearance:** Apply `scale=2080:1170:flags=lanczos,crop=1920:1080` on every clip to clear 100% of the bottom-right `Veo` text watermark with zero blur patch.
+- **Burned-In Subtitles:** Auto-burn `projects/<project_id>/subtitles/*.srt` onto every final render using bold rounded white text with dark outline (`FontName=Arial Rounded MT Bold`, `Outline=3`, `MarginV=34`).
 - **Ending Fade:** Apply a smooth `2.0s` fade-out to black on the ending of every rendered master video.
+- **Automated Post-Render Release Gate:** Immediately after rendering `output/<project_id>_final.mp4`, `core/render_ffmpeg.py` automatically generates and verifies:
+  1. `output/<project_id>_thumbnail.png` (`1280x720`, clean watermark-free frame + bold title + brand badge)
+  2. `output/<project_id>_metadata.txt` (SEO title, description + cleaned sing-along lyrics, tags, `Yes, it's made for kids`)
+  3. `output/<project_id>_short.mp4` (`1080x1920`, 30s vertical chorus highlight)
 
 ### 13.2 Clip Format & Director's-Cut Pacing
 - **Standard Duration:** Every clip is generated as an `8s` **Veo 3.1 - Fast** clip (`target_duration_sec: 8`, 1080p upscaled).
