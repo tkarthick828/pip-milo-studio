@@ -220,10 +220,23 @@ def finalize_release_package(project_id: str, final_video: Path) -> None:
     title = prompts_data.get("title") or config_data.get("title") or project_id
     total_dur = _probe_duration(final_video)
 
-    # 1. Auto-generate clean 1280x720 thumbnail (no Veo watermark)
+    # 1. Auto-generate clean 1280x720 thumbnail from un-subtitled outro/finale clip (no Veo watermark, no subtitles)
     thumb_path = output_dir / f"{project_id}_thumbnail.png"
     base_frame = output_dir / "_thumb_base_tmp.png"
+    thumb_src = final_video
     thumb_time = max(1.0, total_dur - 4.0)
+    clips_dir = project_dir / "clips"
+    for preferred_type in ("outro", "finale", "chorus_reusable"):
+        match = next(
+            (c for c in prompts_data.get("clips", []) if c.get("type") == preferred_type),
+            None,
+        )
+        if match:
+            candidate = clips_dir / (match.get("filename") or f"{match['id']}.mp4")
+            if candidate.is_file():
+                thumb_src = candidate
+                thumb_time = 6.2 if preferred_type == "outro" else 3.0
+                break
     subprocess.run(
         [
             "ffmpeg",
@@ -231,11 +244,11 @@ def finalize_release_package(project_id: str, final_video: Path) -> None:
             "-ss",
             f"{thumb_time:.2f}",
             "-i",
-            str(final_video),
+            str(thumb_src),
             "-frames:v",
             "1",
             "-vf",
-            "scale=1280:720:flags=lanczos,eq=saturation=1.12:contrast=1.04:brightness=0.02",
+            f"{WATERMARK_CROP},scale=1280:720:flags=lanczos,eq=saturation=1.12:contrast=1.04:brightness=0.02",
             str(base_frame),
         ],
         check=True,
