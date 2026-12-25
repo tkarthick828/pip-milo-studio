@@ -11,6 +11,7 @@ if str(STUDIO_ROOT) not in sys.path:
     sys.path.insert(0, str(STUDIO_ROOT))
 
 from core.build_launcher import build_launcher
+from core.build_metadata import build_metadata
 from core.init_project import PROJECTS_DIR, init_project
 from core.render_ffmpeg import render_project
 from core.transcribe import transcribe_project
@@ -28,7 +29,7 @@ def cmd_prep(args: argparse.Namespace) -> int:
 
 
 def cmd_build_prompts(args: argparse.Namespace) -> int:
-    ok = validate_project_prompts(args.project_id)
+    ok = validate_project_prompts(args.project_id, warn_only=args.warn_only)
     if not ok:
         print("[pipeline] Skipping launcher generation because validation failed.")
         return 1
@@ -37,7 +38,12 @@ def cmd_build_prompts(args: argparse.Namespace) -> int:
 
 
 def cmd_render(args: argparse.Namespace) -> int:
-    render_project(args.project_id)
+    render_project(args.project_id, burn_subs=not args.no_subs)
+    return 0
+
+
+def cmd_package(args: argparse.Namespace) -> int:
+    build_metadata(args.project_id)
     return 0
 
 
@@ -106,11 +112,28 @@ def build_parser() -> argparse.ArgumentParser:
         help="Validate prompts.json and generate promptlauncher.html on pass",
     )
     p_bp.add_argument("project_id")
+    p_bp.add_argument(
+        "--warn-only",
+        action="store_true",
+        help="Downgrade keyframe-variety checks to warnings (for legacy projects)",
+    )
     p_bp.set_defaults(func=cmd_build_prompts)
 
     p_render = sub.add_parser("render", help="Render final 1080p MP4 via FFmpeg")
     p_render.add_argument("project_id")
+    p_render.add_argument(
+        "--no-subs",
+        action="store_true",
+        help="Skip burning subtitles into the rendered video",
+    )
     p_render.set_defaults(func=cmd_render)
+
+    p_pkg = sub.add_parser(
+        "package",
+        help="Generate projects/<id>/output/youtube_metadata.md",
+    )
+    p_pkg.add_argument("project_id")
+    p_pkg.set_defaults(func=cmd_package)
 
     p_run = sub.add_parser("run", help="Check existing files and run missing steps in order")
     p_run.add_argument("project_id")

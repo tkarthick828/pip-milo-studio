@@ -106,12 +106,17 @@ def validate_project_prompts(
         raw_prompt = str(clip.get("prompt", "")).strip()
         cast_ids = clip.get("cast", [])
 
-        # Inject locked character descriptions
+        # Inject locked character descriptions ONLY when clip has no keyframe image in ingredients
+        has_keyframe_ingredient = bool(clip.get("ingredients"))
         if cast_ids:
-            expanded, missing_cast = _expand_cast_prompt(raw_prompt, cast_ids, characters)
-            clip["expanded_prompt"] = expanded
-            if missing_cast:
-                errors.append(f"[Clip {cid}] Unknown cast ID(s): {', '.join(missing_cast)}")
+            for char_id in cast_ids:
+                if char_id not in characters:
+                    errors.append(f"[Clip {cid}] Unknown cast ID: {char_id}")
+            if has_keyframe_ingredient:
+                clip["expanded_prompt"] = raw_prompt
+            else:
+                expanded, _ = _expand_cast_prompt(raw_prompt, cast_ids, characters)
+                clip["expanded_prompt"] = expanded
         else:
             clip["expanded_prompt"] = raw_prompt
 

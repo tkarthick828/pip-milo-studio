@@ -25,15 +25,14 @@ BRAND_WATERMARK_CANDIDATES = [
 TARGET_W = 1920
 TARGET_H = 1080
 TARGET_FPS = 30
-# 2080x1170 -> 1920x1080 center crop removes 80px right / 45px bottom,
-# clearing 100% of the bottom-right Veo text watermark with zero blur patch.
-WATERMARK_CROP = "scale=2080:1170:flags=lanczos,crop=1920:1080"
+# Top-left anchored 93% crop preserves headroom while cutting the bottom-right Veo watermark.
+WATERMARK_CROP = "crop=iw*0.93:ih*0.93:0:0,scale=1920:1080:flags=lanczos"
 PING_PONG_ALLOWED_TYPES = {"chorus_reusable", "outro"}
 END_FADE_SEC = 2.0
 SUBTITLE_STYLE = (
     "FontName=Arial Rounded MT Bold,FontSize=18,"
     "PrimaryColour=&H00FFFFFF,OutlineColour=&H001A1A1A,"
-    "BorderStyle=1,Outline=3,Shadow=1,MarginV=34"
+    "BorderStyle=1,Outline=3,Shadow=1,Alignment=2,MarginV=45"
 )
 
 
@@ -290,25 +289,10 @@ def finalize_release_package(project_id: str, final_video: Path) -> None:
         base_frame.unlink(missing_ok=True)
     print(f"[release] Thumbnail -> {thumb_path}")
 
-    # 2. Auto-generate YouTube metadata with cleaned lyrics
-    meta_path = output_dir / f"{project_id}_metadata.txt"
-    seg_path = project_dir / "subtitles" / "segments.json"
-    lyrics_block = ""
-    if seg_path.is_file():
-        segs = json.loads(seg_path.read_text(encoding="utf-8"))
-        lyrics_block = "\n".join(s.get("text", "").strip() for s in segs if s.get("text", "").strip())
+    # 2. Auto-generate youtube_metadata.md (title, chaptered description, tags, 16:9 thumbnail prompt)
+    from core.build_metadata import build_metadata
 
-    metadata = (
-        f"TITLE:\n{title}\n\n"
-        f"DESCRIPTION:\nSing and dance along with Pip & Milo! Safe, joyful 3D animated kids music video.\n\n"
-        f"Sing-Along Lyrics:\n{lyrics_block}\n\n"
-        f"Made for Kids (COPPA Compliant)\n"
-        f"#KidsSongs #NurseryRhymes #PipAndMilo #ToddlerDance #PreschoolMusic\n\n"
-        f"TAGS:\nkids songs, nursery rhymes, toddler dance, preschool music, action song for kids, pip and milo, 3d animation kids\n\n"
-        f"AUDIENCE:\nYes, it's made for kids\n"
-    )
-    meta_path.write_text(metadata, encoding="utf-8")
-    print(f"[release] Metadata  -> {meta_path}")
+    meta_path = build_metadata(project_id)
 
     # 3. Auto-generate 30s 9:16 vertical Short from chorus window
     short_path = output_dir / f"{project_id}_short.mp4"
@@ -358,7 +342,7 @@ def finalize_release_package(project_id: str, final_video: Path) -> None:
     print("[release] RELEASE PACKAGE COMPLETE (all 4 artifacts verified).")
 
 
-def render_project(project_id: str) -> Path:
+def render_project(project_id: str, burn_subs: bool = True) -> Path:
     _require_tool("ffmpeg")
     _require_tool("ffprobe")
 
@@ -448,10 +432,12 @@ def render_project(project_id: str) -> Path:
         fade_start = max(0.0, total_dur - END_FADE_SEC)
 
         vf_parts: list[str] = []
-        if srt_path:
+        if burn_subs and srt_path:
             escaped_srt = _ffmpeg_escape_path(srt_path)
             vf_parts.append(f"subtitles='{escaped_srt}':force_style='{SUBTITLE_STYLE}'")
             print(f"[render] Burning subtitles: {srt_path.name}")
+        elif not burn_subs:
+            print("[render] Subtitles skipped (--no-subs).")
         else:
             print("[render] Warning: No .srt found in subtitles/; rendering without subtitles.")
         vf_parts.append(f"fade=t=out:st={fade_start:.3f}:d={END_FADE_SEC:.3f}")
@@ -494,10 +480,12 @@ def render_project(project_id: str) -> Path:
 
 
 def main() -> int:
-    if len(sys.argv) < 2:
-        print("Usage: python core/render_ffmpeg.py <project_id>")
+    args = [a for a in sys.argv[1:] if a != "--no-subs"]
+    burn_subs = "--no-subs" not in sys.argv[1:]
+    if not args:
+        print("Usage: py core/render_ffmpeg.py <project_id> [--no-subs]")
         return 1
-    render_project(sys.argv[1])
+    render_project(args[0], burn_subs=burn_subs)
     return 0
 
 
