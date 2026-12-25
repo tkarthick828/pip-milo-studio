@@ -19,6 +19,9 @@ BEAT_0_4_RE = re.compile(r"\b0\s*[-–—]\s*4\s*(?:s|sec|seconds)?\b", re.IGNOR
 BEAT_4_8_RE = re.compile(r"\b4\s*[-–—]\s*8\s*(?:s|sec|seconds)?\b", re.IGNORECASE)
 CLOSED_MOUTH_RE = re.compile(r"closed[- ]mouth", re.IGNORECASE)
 TIMELINE_TOLERANCE = 0.05
+MAX_CLIPS_PER_KEYFRAME = 4
+MIN_KEYFRAMES_LONG_VIDEO = 4
+LONG_VIDEO_THRESHOLD_SEC = 120.0
 
 
 def _load_json(path: Path) -> dict:
@@ -45,7 +48,11 @@ def _expand_cast_prompt(base_prompt: str, cast_ids: list[str], characters: dict[
     return expanded, missing
 
 
-def validate_project_prompts(project_id: str, write_back: bool = True) -> bool:
+def validate_project_prompts(
+    project_id: str,
+    write_back: bool = True,
+    warn_only: bool = False,
+) -> bool:
     characters = _load_json(CONFIG_DIR / "characters.json")
     camera_cfg = _load_json(CONFIG_DIR / "camera_moves.json")
     approved_moves = {
@@ -87,10 +94,14 @@ def validate_project_prompts(project_id: str, write_back: bool = True) -> bool:
     prev_camera_move: str | None = None
     prev_clip_id: str | None = None
     clip_ids: set[str] = set()
+    keyframe_usage: dict[str, int] = {}
 
     for clip in clips:
         cid = clip.get("id", "<missing-id>")
         clip_ids.add(cid)
+        kf_ref = str(clip.get("keyframe", "")).strip()
+        if kf_ref:
+            keyframe_usage[kf_ref] = keyframe_usage.get(kf_ref, 0) + 1
         ctype = str(clip.get("type", "")).strip().lower()
         raw_prompt = str(clip.get("prompt", "")).strip()
         cast_ids = clip.get("cast", [])
@@ -179,11 +190,28 @@ def validate_project_prompts(project_id: str, write_back: bool = True) -> bool:
     elif clips:
         warnings.append("timeline_slots is empty; continuity check skipped.")
 
+    # Section 13.8 Visual Retention & Keyframe Variety checks
+    variety_sink = warnings if warn_only else errors
+    if total_duration_sec > LONG_VIDEO_THRESHOLD_SEC and len(keyframes) < MIN_KEYFRAMES_LONG_VIDEO:
+        variety_sink.append(
+            f"[Keyframe Variety] Project duration is {total_duration_sec:.2f}s (> {LONG_VIDEO_THRESHOLD_SEC:.0f}s) "
+            f"but has only {len(keyframes)} keyframe(s); minimum required is {MIN_KEYFRAMES_LONG_VIDEO}."
+        )
+    for kf_id, count in sorted(keyframe_usage.items()):
+        if count > MAX_CLIPS_PER_KEYFRAME:
+            variety_sink.append(
+                f"[Keyframe Variety] Keyframe '{kf_id}' is assigned to {count} clips "
+                f"(max allowed is {MAX_CLIPS_PER_KEYFRAME} clips per keyframe)."
+            )
+
     if write_back:
         prompts_path.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
 
     # Summary output
     print(f"[validate] Project: {project_id} | Keyframes: {len(keyframes)} | Clips: {len(clips)} | Slots: {len(timeline_slots)}")
+    if keyframe_usage:
+        usage_str = ", ".join(f"{k}:{v}" for k, v in sorted(keyframe_usage.items()))
+        print(f"[validate] Keyframe usage: {usage_str}")
     for w in warnings:
         print(f"  [WARN] {w}")
     if errors:
@@ -197,10 +225,12 @@ def validate_project_prompts(project_id: str, write_back: bool = True) -> bool:
 
 
 def main() -> int:
-    if len(sys.argv) < 2:
-        print("Usage: python core/validate_prompts.py <project_id>")
+    args = [a for a in sys.argv[1:] if a != "--warn-only"]
+    warn_only = "--warn-only" in sys.argv[1:]
+    if not args:
+        print("Usage: py core/validate_prompts.py <project_id> [--warn-only]")
         return 1
-    ok = validate_project_prompts(sys.argv[1])
+    ok = validate_project_prompts(args[0], warn_only=warn_only)
     return 0 if ok else 1
 
 

@@ -59,3 +59,17 @@ Never mark a project complete until both the final MP4 (watermark cropped + subt
 3. **Explicit Tiny Scale Lock for Small Animals (Pip / Milo):** Always state exact color + size relative to a human limb: `tiny ankle-high bright-yellow duckling Pip (smaller than Milo, reaching only up to Zoe's ankles)` so Pip never inflates into a giant white bird.
 4. **Empty Corner / Background Floor Anchor:** Explicitly describe empty deck/floor corners around the cast so Veo doesn't fill empty space with hallucinated extras.
 5. **Air-Clarity Guardrail:** Avoid vague lighting phrases like `"studio-like"` that trigger volumetric haze. Specify `crystal-clear air with zero smoke, zero steam, zero mist, zero dust` (omit `"no floating particles"` only on deliberate confetti/snow scenes).
+
+### 13.8 Visual Retention & Keyframe Variety (Mandatory for ALL Future Projects)
+1. **Max 3–4 Clips per Keyframe (Hard Rule):**
+   - Every `2:30–3:00` video MUST use **at least 4–6 distinct keyframes**.
+   - Never assign more than **4 clips** to a single keyframe (aim for a visual reset every **16–24 seconds**, or every 2–3 clips).
+   - Never split a video into two disconnected mini-casts (e.g., half with one pair, half with another) without a clear story link—keep core characters moving together across scenes.
+2. **Vary Framing *Inside* the Keyframes:**
+   - Do NOT make all keyframes wide front-facing group shots.
+   - Mix framing across keyframes: wide establishing, side/3-4 angle, low-angle heroic shot, tight pet close-up (Milo & Pip), and dynamic lighting/location shifts (e.g., sunny playroom → bubble garden → sunset disco stage).
+3. **One Visual Hook / Surprise Per Section:**
+   - Each 3–4 clip block MUST introduce a visible change or surprise prop/gag (giant balloons, bubbles, confetti, freeze-ice sparkle, silly animal guest, or prop mishap) so toddlers stay hooked instead of watching identical dancing-in-place poses.
+4. **Automated Enforcement (`core/validate_prompts.py`):**
+   - Fails validation if any keyframe is referenced by more than **4 clips**, or if total keyframes `< 4` on a project longer than **120 seconds**.
+   - Use `--warn-only` for legacy projects (such as `11_Freeze_Dance`).

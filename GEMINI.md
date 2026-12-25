@@ -28,3 +28,8 @@ Follow these mandatory rules strictly for ALL future projects in this repository
    - Every render **MUST** automatically generate `projects/<id>/output/youtube_metadata.md` (SEO YouTube Title, chaptered Description auto-built from `timeline_slots`, comma-separated Tags, and a ready-to-use 16:9 Thumbnail Prompt with open space for title text and no text/logos/watermarks).
    - Never mark a project complete until the final MP4 (watermark cropped + subtitles burned in) and `youtube_metadata.md` are both verified.
    - After verified changes in `pip-milo-studio`, commit and push to `origin/main` (keeping `.gitignore`-excluded media files untracked).
+
+6. **Visual Retention & Keyframe Variety (MANDATORY — Section 13.8)**
+   - **Max 4 Clips per Keyframe:** Every 2:30–3:00 video must use **at least 4–6 distinct keyframes** (visual reset every 16–24s / every 2–3 clips). Never assign more than **4 clips** to a single keyframe, and never split into disconnected mini-casts without a clear story link.
+   - **Vary Framing Inside Keyframes:** Mix wide establishing, side/3-4 angle, low-angle heroic, tight pet close-up (Milo & Pip), and dynamic lighting/location shifts.
+   - **One Visual Hook / Surprise Per Section:** Every 3–4 clip block must introduce a visible change or surprise prop/gag (balloons, bubbles, confetti, freeze-ice sparkle, silly animal guest, or prop mishap).
