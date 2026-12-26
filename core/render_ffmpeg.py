@@ -225,33 +225,36 @@ def finalize_release_package(project_id: str, final_video: Path) -> None:
     thumb_src = final_video
     thumb_time = max(1.0, total_dur - 4.0)
     clips_dir = project_dir / "clips"
-    for preferred_type in ("outro", "finale", "chorus_reusable"):
-        match = next(
-            (c for c in prompts_data.get("clips", []) if c.get("type") == preferred_type),
-            None,
-        )
-        if match:
-            candidate = clips_dir / (match.get("filename") or f"{match['id']}.mp4")
-            if candidate.is_file():
-                thumb_src = candidate
-                thumb_time = 6.2 if preferred_type == "outro" else 3.0
-                break
-    subprocess.run(
-        [
-            "ffmpeg",
-            "-y",
-            "-ss",
-            f"{thumb_time:.2f}",
-            "-i",
-            str(thumb_src),
-            "-frames:v",
-            "1",
-            "-vf",
-            f"{WATERMARK_CROP},scale=1280:720:flags=lanczos,eq=saturation=1.12:contrast=1.04:brightness=0.02",
-            str(base_frame),
-        ],
-        check=True,
-    )
+    # Prefer kf6.png (all characters + rainbow veggie cart + open upper-right sky) when present
+    kf6 = project_dir / "keyframes" / "kf6.png"
+    if kf6.is_file():
+        thumb_src = kf6
+        thumb_time = 0.0
+    else:
+        for preferred_type in ("outro", "finale", "chorus_reusable"):
+            match = next(
+                (c for c in prompts_data.get("clips", []) if c.get("type") == preferred_type),
+                None,
+            )
+            if match:
+                candidate = clips_dir / (match.get("filename") or f"{match['id']}.mp4")
+                if candidate.is_file():
+                    thumb_src = candidate
+                    thumb_time = 6.2 if preferred_type == "outro" else 3.0
+                    break
+    ffmpeg_thumb_cmd = ["ffmpeg", "-y"]
+    if thumb_src.suffix.lower() != ".png":
+        ffmpeg_thumb_cmd += ["-ss", f"{thumb_time:.2f}"]
+    ffmpeg_thumb_cmd += [
+        "-i",
+        str(thumb_src),
+        "-frames:v",
+        "1",
+        "-vf",
+        f"{WATERMARK_CROP},scale=1280:720:flags=lanczos,eq=saturation=1.14:contrast=1.05:brightness=0.02",
+        str(base_frame),
+    ]
+    subprocess.run(ffmpeg_thumb_cmd, check=True)
     try:
         from PIL import Image, ImageDraw, ImageFont
 
@@ -263,20 +266,28 @@ def finalize_release_package(project_id: str, final_video: Path) -> None:
             r"C:\Windows\Fonts\arialbd.ttf",
         ]
         font_file = next((f for f in font_candidates if Path(f).exists()), None)
-        font_big = ImageFont.truetype(font_file, 94) if font_file else ImageFont.load_default()
+        font_big = ImageFont.truetype(font_file, 88) if font_file else ImageFont.load_default()
+        font_sub = ImageFont.truetype(font_file, 44) if font_file else ImageFont.load_default()
         short_headline = title.split("|")[0].split("!")[0].strip().upper()
         words = short_headline.split()
-        line1 = words[0] if words else project_id.upper()
-        line2 = (" ".join(words[1:2]) + "!") if len(words) > 1 else ""
+        if len(words) >= 3:
+            line1 = " ".join(words[:2])
+            line2 = " ".join(words[2:]) + "!"
+        else:
+            line1 = words[0] if words else project_id.upper()
+            line2 = (" ".join(words[1:]) + "!") if len(words) > 1 else ""
 
-        def _outlined(xy, txt, fill):
+        def _outlined(xy, txt, fill, fnt, stroke=10):
             x, y = xy
-            draw.text((x + 5, y + 6), txt, font=font_big, fill=(0, 0, 0, 175), stroke_width=10, stroke_fill=(0, 0, 0, 175), anchor="ra")
-            draw.text((x, y), txt, font=font_big, fill=fill, stroke_width=10, stroke_fill="#1E293B", anchor="ra")
+            draw.text((x + 5, y + 6), txt, font=fnt, fill=(0, 0, 0, 175), stroke_width=stroke, stroke_fill=(0, 0, 0, 175), anchor="ra")
+            draw.text((x, y), txt, font=fnt, fill=fill, stroke_width=stroke, stroke_fill="#1E293B", anchor="ra")
 
-        _outlined((1238, 36), line1, "#FFE033")
+        _outlined((1242, 34), line1, "#FFE033", font_big, stroke=10)
         if line2:
-            _outlined((1238, 136), line2, "#FF5C8A")
+            _outlined((1242, 128), line2, "#FF5C8A", font_big, stroke=10)
+        sub_part = title.split("!")[1].split("|")[0].strip() if "!" in title else ""
+        if sub_part:
+            _outlined((1242, 232), sub_part, "#FFFFFF", font_sub, stroke=7)
 
         wm_path = _find_brand_watermark()
         if wm_path:
@@ -431,7 +442,7 @@ def render_project(project_id: str, burn_subs: bool = True) -> Path:
             total_dur = float(timeline_slots[-1]["end"])
         fade_start = max(0.0, total_dur - END_FADE_SEC)
 
-        vf_parts: list[str] = []
+        vf_parts: list[str] = ["eq=saturation=1.10:contrast=1.03:brightness=0.01"]
         if burn_subs and srt_path:
             escaped_srt = _ffmpeg_escape_path(srt_path)
             vf_parts.append(f"subtitles='{escaped_srt}':force_style='{SUBTITLE_STYLE}'")
@@ -440,18 +451,32 @@ def render_project(project_id: str, burn_subs: bool = True) -> Path:
             print("[render] Subtitles skipped (--no-subs).")
         else:
             print("[render] Warning: No .srt found in subtitles/; rendering without subtitles.")
-        vf_parts.append(f"fade=t=out:st={fade_start:.3f}:d={END_FADE_SEC:.3f}")
 
-        subprocess.run(
-            [
+        wm_path = _find_brand_watermark()
+        if wm_path:
+            print(f"[render] Overlaying brand watermark: {wm_path.name}")
+            fc = (
+                f"[0:v]{','.join(vf_parts)}[vsub];"
+                f"[2:v]scale=145:-1,format=rgba,colorchannelmixer=aa=0.88[wm];"
+                f"[vsub][wm]overlay=W-w-28:26,fade=t=out:st={fade_start:.3f}:d={END_FADE_SEC:.3f}[vout]"
+            )
+            cmd_final = [
                 "ffmpeg",
                 "-y",
                 "-i",
                 str(merged_video),
                 "-i",
                 str(audio_path),
-                "-vf",
-                ",".join(vf_parts),
+                "-i",
+                str(wm_path),
+                "-filter_complex",
+                fc,
+                "-map",
+                "[vout]",
+                "-map",
+                "1:a:0",
+                "-af",
+                "loudnorm=I=-14:TP=-1.5:LRA=11",
                 "-c:v",
                 "libx264",
                 "-preset",
@@ -467,12 +492,43 @@ def render_project(project_id: str, burn_subs: bool = True) -> Path:
                 "-c:a",
                 "aac",
                 "-b:a",
-                "192k",
+                "256k",
                 "-shortest",
                 str(final_output),
-            ],
-            check=True,
-        )
+            ]
+        else:
+            vf_parts.append(f"fade=t=out:st={fade_start:.3f}:d={END_FADE_SEC:.3f}")
+            cmd_final = [
+                "ffmpeg",
+                "-y",
+                "-i",
+                str(merged_video),
+                "-i",
+                str(audio_path),
+                "-vf",
+                ",".join(vf_parts),
+                "-af",
+                "loudnorm=I=-14:TP=-1.5:LRA=11",
+                "-c:v",
+                "libx264",
+                "-preset",
+                "medium",
+                "-crf",
+                "18",
+                "-r",
+                str(TARGET_FPS),
+                "-s",
+                f"{TARGET_W}x{TARGET_H}",
+                "-pix_fmt",
+                "yuv420p",
+                "-c:a",
+                "aac",
+                "-b:a",
+                "256k",
+                "-shortest",
+                str(final_output),
+            ]
+        subprocess.run(cmd_final, check=True)
 
     print(f"[render] DONE -> {final_output}")
     finalize_release_package(project_id, final_output)

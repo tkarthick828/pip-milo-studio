@@ -61,10 +61,18 @@ def build_metadata(project_id: str) -> Path:
 
     chapters = _build_chapters(timeline_slots, clips_by_id)
 
-    seg_path = project_dir / "subtitles" / "segments.json"
     lyrics_block = ""
-    if seg_path.is_file():
-        segs = json.loads(seg_path.read_text(encoding="utf-8"))
+    srt_files = sorted((project_dir / "subtitles").glob("*.srt")) if (project_dir / "subtitles").is_dir() else []
+    if srt_files:
+        raw_lines = srt_files[0].read_text(encoding="utf-8").splitlines()
+        cleaned = [
+            ln.strip()
+            for ln in raw_lines
+            if ln.strip() and not ln.strip().isdigit() and "-->" not in ln
+        ]
+        lyrics_block = "\n".join(cleaned)
+    elif (project_dir / "subtitles" / "segments.json").is_file():
+        segs = json.loads((project_dir / "subtitles" / "segments.json").read_text(encoding="utf-8"))
         lyrics_block = "\n".join(
             s.get("text", "").strip() for s in segs if s.get("text", "").strip()
         )
