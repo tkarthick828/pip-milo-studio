@@ -43,35 +43,57 @@ def build_launcher(project_id: str) -> Path:
             slot_map.setdefault(cid, []).append(label)
 
     items: list[dict] = []
+    keyframes_dir = project_dir / "keyframes"
+    clips_dir = project_dir / "clips"
+    passed_count = 0
+    remaining_kf = 0
+    remaining_clips = 0
+
     for kf in keyframes:
         kf_id = kf.get("id", "KF")
+        fname = kf.get("filename", "")
+        raw_prompt = kf.get("expanded_prompt") or kf.get("prompt", "")
+        is_passed = (bool(fname) and (keyframes_dir / fname).is_file()) or raw_prompt.strip().upper().startswith("DONE")
+        if is_passed:
+            passed_count += 1
+        else:
+            remaining_kf += 1
         items.append(
             {
                 "storage_id": f"kf_{kf_id}",
                 "id": kf_id,
                 "kind": "keyframe",
                 "type": "keyframe",
-                "filename": kf.get("filename", ""),
+                "filename": fname,
                 "slot_label": "",
                 "camera_move": "",
                 "ingredients": kf.get("ingredients", kf.get("cast", [])),
-                "prompt": kf.get("expanded_prompt") or kf.get("prompt", ""),
+                "prompt": raw_prompt,
+                "passed": is_passed,
             }
         )
 
     for clip in clips:
         cid = clip.get("id", "CLIP")
+        fname = clip.get("filename", "")
+        raw_prompt = clip.get("expanded_prompt") or clip.get("prompt", "")
+        is_passed = (bool(fname) and (clips_dir / fname).is_file()) or raw_prompt.strip().upper().startswith("DONE")
+        if is_passed:
+            passed_count += 1
+        else:
+            remaining_clips += 1
         items.append(
             {
                 "storage_id": f"clip_{cid}",
                 "id": cid,
                 "kind": "clip",
                 "type": clip.get("type", "routine"),
-                "filename": clip.get("filename", ""),
+                "filename": fname,
                 "slot_label": ", ".join(slot_map.get(cid, [])),
                 "camera_move": clip.get("camera_move", ""),
                 "ingredients": clip.get("ingredients", clip.get("cast", [])),
-                "prompt": clip.get("expanded_prompt") or clip.get("prompt", ""),
+                "prompt": raw_prompt,
+                "passed": is_passed,
             }
         )
 
@@ -80,6 +102,9 @@ def build_launcher(project_id: str) -> Path:
         "title": title,
         "clip_count": len(clips),
         "keyframe_count": len(keyframes),
+        "passed_count": passed_count,
+        "remaining_kf_count": remaining_kf,
+        "remaining_clip_count": remaining_clips,
         "estimated_credits": len(clips) * CREDITS_PER_CLIP,
         "total_duration_sec": total_duration_sec,
         "items": items,

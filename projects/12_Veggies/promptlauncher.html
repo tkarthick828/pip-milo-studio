@@ -15,7 +15,9 @@
       --accent: #6c8cff;
       --accent-soft: rgba(108, 140, 255, 0.16);
       --done: #22c55e;
-      --done-bg: rgba(34, 197, 94, 0.10);
+      --done-bg: rgba(34, 197, 94, 0.12);
+      --todo: #f59e0b;
+      --todo-bg: rgba(245, 158, 11, 0.10);
       --badge-kf: #a855f7;
       --badge-intro: #38bdf8;
       --badge-chorus: #f59e0b;
@@ -112,8 +114,14 @@
       transition: border-color 0.15s, background 0.15s;
     }
     .card.done {
-      border-color: var(--done);
+      border: 2px solid var(--done);
       background: var(--done-bg);
+      opacity: 0.88;
+    }
+    .card.todo {
+      border: 2px solid var(--todo);
+      background: var(--todo-bg);
+      box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.25);
     }
     .card-head {
       display: flex;
@@ -147,14 +155,31 @@
     .badge-egg_reveal { background: var(--badge-reveal); }
     .badge-finale, .badge-outro { background: var(--badge-finale); color: #032116; }
     .badge-routine, .badge-default { background: #475569; }
-    .done-tag {
+    .status-tag {
       margin-left: auto;
-      font-size: 0.8rem;
-      color: var(--done);
-      font-weight: 700;
-      display: none;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      padding: 3px 10px;
+      border-radius: 999px;
+      text-transform: uppercase;
     }
-    .card.done .done-tag { display: inline; }
+    .status-tag.passed {
+      background: rgba(34, 197, 94, 0.22);
+      color: #4ade80;
+      border: 1px solid var(--done);
+    }
+    .status-tag.todo {
+      background: rgba(245, 158, 11, 0.22);
+      color: #fbbf24;
+      border: 1px solid var(--todo);
+    }
+    .remaining-pill {
+      color: #fbbf24 !important;
+      border-color: var(--todo) !important;
+      background: rgba(245, 158, 11, 0.12) !important;
+      font-weight: 600;
+    }
     .ingredients {
       font-size: 0.84rem;
       color: var(--muted);
@@ -222,16 +247,19 @@
           <span id="kfCount">0 keyframes</span>
           <span id="creditEst">~0 credits</span>
           <span id="audioDur">0.00s audio</span>
+          <span id="remainingSummary" class="remaining-pill">Remaining: 0</span>
         </div>
       </div>
       <div class="progress-box">
-        <div>Completed</div>
+        <div>Passed / Completed</div>
         <strong id="progressText">0 / 0</strong>
       </div>
     </header>
 
     <div class="toolbar">
       <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="todo">Remaining (TODO)</button>
+      <button class="filter-btn" data-filter="passed">Passed</button>
       <button class="filter-btn" data-filter="keyframe">Keyframes</button>
       <button class="filter-btn" data-filter="zone_intro">Zone Intros</button>
       <button class="filter-btn" data-filter="chorus">Choruses</button>
@@ -248,6 +276,9 @@
   "title": "Eating a Rainbow - Veggie Market Song",
   "clip_count": 19,
   "keyframe_count": 9,
+  "passed_count": 12,
+  "remaining_kf_count": 3,
+  "remaining_clip_count": 13,
   "estimated_credits": 190,
   "total_duration_sec": 171.31,
   "items": [
@@ -267,7 +298,8 @@
         "Milo.png",
         "Pip.png"
       ],
-      "prompt": "Characters: warm friendly South Asian mother (adult height, slightly shorter than Dad) with warm brown eyes, wavy shoulder-length dark brown hair, small gold hoop earrings, wearing a sage-green short-sleeve wrap dress with small white daisy flowers and tan flat sandals; warm friendly South Asian father (tallest adult in the family) with warm brown eyes, short wavy black hair, neat light trimmed beard, gentle cheerful smile, wearing a navy-blue crew-neck t-shirt with a coral-teal-yellow wavy stripe graphic on the chest, khaki shorts, a dark wristwatch on his left wrist, and white-and-navy sneakers; 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. DONE (kf1.png already generated and verified). Sunny rainbow market entrance with Mom, Dad, Magi, Ini, Milo, and Pip."
+      "prompt": "Characters: warm friendly South Asian mother (adult height, slightly shorter than Dad) with warm brown eyes, wavy shoulder-length dark brown hair, small gold hoop earrings, wearing a sage-green short-sleeve wrap dress with small white daisy flowers and tan flat sandals; warm friendly South Asian father (tallest adult in the family) with warm brown eyes, short wavy black hair, neat light trimmed beard, gentle cheerful smile, wearing a navy-blue crew-neck t-shirt with a coral-teal-yellow wavy stripe graphic on the chest, khaki shorts, a dark wristwatch on his left wrist, and white-and-navy sneakers; 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. DONE (kf1.png already generated and verified). Sunny rainbow market entrance with Mom, Dad, Magi, Ini, Milo, and Pip.",
+      "passed": true
     },
     {
       "storage_id": "kf_KF_02",
@@ -285,7 +317,8 @@
         "Milo.png",
         "Pip.png"
       ],
-      "prompt": "Characters: warm friendly South Asian mother (adult height, slightly shorter than Dad) with warm brown eyes, wavy shoulder-length dark brown hair, small gold hoop earrings, wearing a sage-green short-sleeve wrap dress with small white daisy flowers and tan flat sandals; warm friendly South Asian father (tallest adult in the family) with warm brown eyes, short wavy black hair, neat light trimmed beard, gentle cheerful smile, wearing a navy-blue crew-neck t-shirt with a coral-teal-yellow wavy stripe graphic on the chest, khaki shorts, a dark wristwatch on his left wrist, and white-and-navy sneakers; 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. DONE (kf2.png already generated and verified). Bright red tomato and bell pepper aisle with Mom, Dad, Magi, Ini, Milo, and Pip."
+      "prompt": "Characters: warm friendly South Asian mother (adult height, slightly shorter than Dad) with warm brown eyes, wavy shoulder-length dark brown hair, small gold hoop earrings, wearing a sage-green short-sleeve wrap dress with small white daisy flowers and tan flat sandals; warm friendly South Asian father (tallest adult in the family) with warm brown eyes, short wavy black hair, neat light trimmed beard, gentle cheerful smile, wearing a navy-blue crew-neck t-shirt with a coral-teal-yellow wavy stripe graphic on the chest, khaki shorts, a dark wristwatch on his left wrist, and white-and-navy sneakers; 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. DONE (kf2.png already generated and verified). Bright red tomato and bell pepper aisle with Mom, Dad, Magi, Ini, Milo, and Pip.",
+      "passed": true
     },
     {
       "storage_id": "kf_KF_03",
@@ -303,7 +336,8 @@
         "Milo.png",
         "Pip.png"
       ],
-      "prompt": "Characters: warm friendly South Asian mother (adult height, slightly shorter than Dad) with warm brown eyes, wavy shoulder-length dark brown hair, small gold hoop earrings, wearing a sage-green short-sleeve wrap dress with small white daisy flowers and tan flat sandals; warm friendly South Asian father (tallest adult in the family) with warm brown eyes, short wavy black hair, neat light trimmed beard, gentle cheerful smile, wearing a navy-blue crew-neck t-shirt with a coral-teal-yellow wavy stripe graphic on the chest, khaki shorts, a dark wristwatch on his left wrist, and white-and-navy sneakers; 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. DONE (kf3.png already generated and verified). Orange carrots and yellow corn aisle with Mom, Dad, Magi, Ini, Milo, and Pip."
+      "prompt": "Characters: warm friendly South Asian mother (adult height, slightly shorter than Dad) with warm brown eyes, wavy shoulder-length dark brown hair, small gold hoop earrings, wearing a sage-green short-sleeve wrap dress with small white daisy flowers and tan flat sandals; warm friendly South Asian father (tallest adult in the family) with warm brown eyes, short wavy black hair, neat light trimmed beard, gentle cheerful smile, wearing a navy-blue crew-neck t-shirt with a coral-teal-yellow wavy stripe graphic on the chest, khaki shorts, a dark wristwatch on his left wrist, and white-and-navy sneakers; 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. DONE (kf3.png already generated and verified). Orange carrots and yellow corn aisle with Mom, Dad, Magi, Ini, Milo, and Pip.",
+      "passed": true
     },
     {
       "storage_id": "kf_KF_04",
@@ -321,7 +355,8 @@
         "Milo.png",
         "Pip.png"
       ],
-      "prompt": "Characters: warm friendly South Asian mother (adult height, slightly shorter than Dad) with warm brown eyes, wavy shoulder-length dark brown hair, small gold hoop earrings, wearing a sage-green short-sleeve wrap dress with small white daisy flowers and tan flat sandals; warm friendly South Asian father (tallest adult in the family) with warm brown eyes, short wavy black hair, neat light trimmed beard, gentle cheerful smile, wearing a navy-blue crew-neck t-shirt with a coral-teal-yellow wavy stripe graphic on the chest, khaki shorts, a dark wristwatch on his left wrist, and white-and-navy sneakers; 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. DONE (kf4.png already generated and verified). Green broccoli and purple eggplant aisle with Mom, Dad, Magi, Ini, Milo, and Pip."
+      "prompt": "Characters: warm friendly South Asian mother (adult height, slightly shorter than Dad) with warm brown eyes, wavy shoulder-length dark brown hair, small gold hoop earrings, wearing a sage-green short-sleeve wrap dress with small white daisy flowers and tan flat sandals; warm friendly South Asian father (tallest adult in the family) with warm brown eyes, short wavy black hair, neat light trimmed beard, gentle cheerful smile, wearing a navy-blue crew-neck t-shirt with a coral-teal-yellow wavy stripe graphic on the chest, khaki shorts, a dark wristwatch on his left wrist, and white-and-navy sneakers; 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. DONE (kf4.png already generated and verified). Green broccoli and purple eggplant aisle with Mom, Dad, Magi, Ini, Milo, and Pip.",
+      "passed": true
     },
     {
       "storage_id": "kf_KF_05",
@@ -335,7 +370,8 @@
         "Milo.png",
         "Pip.png"
       ],
-      "prompt": "Characters: knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. DONE (kf5.png already generated and verified). Tight close-up of Milo and Pip in the rainbow veggie shopping cart."
+      "prompt": "Characters: knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. DONE (kf5.png already generated and verified). Tight close-up of Milo and Pip in the rainbow veggie shopping cart.",
+      "passed": true
     },
     {
       "storage_id": "kf_KF_06",
@@ -353,7 +389,8 @@
         "Milo.png",
         "Pip.png"
       ],
-      "prompt": "Characters: warm friendly South Asian mother (adult height, slightly shorter than Dad) with warm brown eyes, wavy shoulder-length dark brown hair, small gold hoop earrings, wearing a sage-green short-sleeve wrap dress with small white daisy flowers and tan flat sandals; warm friendly South Asian father (tallest adult in the family) with warm brown eyes, short wavy black hair, neat light trimmed beard, gentle cheerful smile, wearing a navy-blue crew-neck t-shirt with a coral-teal-yellow wavy stripe graphic on the chest, khaki shorts, a dark wristwatch on his left wrist, and white-and-navy sneakers; 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. DONE (kf6.png already generated and verified). Sunlit market exit with full rainbow cart and open upper-right sky."
+      "prompt": "Characters: warm friendly South Asian mother (adult height, slightly shorter than Dad) with warm brown eyes, wavy shoulder-length dark brown hair, small gold hoop earrings, wearing a sage-green short-sleeve wrap dress with small white daisy flowers and tan flat sandals; warm friendly South Asian father (tallest adult in the family) with warm brown eyes, short wavy black hair, neat light trimmed beard, gentle cheerful smile, wearing a navy-blue crew-neck t-shirt with a coral-teal-yellow wavy stripe graphic on the chest, khaki shorts, a dark wristwatch on his left wrist, and white-and-navy sneakers; 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. DONE (kf6.png already generated and verified). Sunlit market exit with full rainbow cart and open upper-right sky.",
+      "passed": true
     },
     {
       "storage_id": "kf_KF_07",
@@ -367,7 +404,8 @@
         "Magi.png",
         "Ini.png"
       ],
-      "prompt": "Characters: 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes. Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, bright warm golden sunlight streaming through high glass market roof windows, vibrant sunny orange and yellow palette, expressive big eyes with natural catchlights. Medium-wide eye-level shot inside the glowing orange and yellow produce aisle stacked with leafy bright orange carrots and golden yellow corn-on-the-cob in clean wicker crates beside a shiny silver shopping cart (already holding a few red tomatoes and peppers inside). 5-year-old boy Magi (tangerine-orange crew-neck t-shirt, teal-blue shorts, orange-and-white sneakers) stands on the left next to the orange carrot crate smiling happily, and tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest, sunshine-yellow pinafore dress over white puff-sleeve t-shirt, yellow pigtail bows, white Mary Jane shoes) stands on the right next to the yellow corn basket holding a small bright orange baby carrot. Clean empty tiled floor corners, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. No text, no labels, no logos, no watermarks."
+      "prompt": "Characters: 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes. Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, bright warm golden sunlight streaming through high glass market roof windows, vibrant sunny orange and yellow palette, expressive big eyes with natural catchlights. Medium-wide eye-level shot inside the glowing orange and yellow produce aisle stacked with leafy bright orange carrots and golden yellow corn-on-the-cob in clean wicker crates beside a shiny silver shopping cart (already holding a few red tomatoes and peppers inside). 5-year-old boy Magi (tangerine-orange crew-neck t-shirt, teal-blue shorts, orange-and-white sneakers) stands on the left next to the orange carrot crate smiling happily, and tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest, sunshine-yellow pinafore dress over white puff-sleeve t-shirt, yellow pigtail bows, white Mary Jane shoes) stands on the right next to the yellow corn basket holding a small bright orange baby carrot. Clean empty tiled floor corners, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. No text, no labels, no logos, no watermarks.",
+      "passed": false
     },
     {
       "storage_id": "kf_KF_08",
@@ -381,7 +419,8 @@
         "Magi.png",
         "Ini.png"
       ],
-      "prompt": "Characters: 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes. Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm cheerful natural daylight, lush bright emerald-green and royal-purple palette, expressive big eyes with natural catchlights. Medium-wide slightly low-angle shot inside the green and purple veggie aisle displaying big leafy green broccoli florets arranged like cute mini trees beside shiny glossy purple eggplants in rustic wooden crates next to a shiny silver shopping cart. 5-year-old boy Magi (tangerine-orange crew-neck t-shirt, teal-blue shorts, orange-and-white sneakers) stands on the left beside the big green broccoli crate smiling proudly, and tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest, sunshine-yellow pinafore dress over white puff-sleeve t-shirt, yellow pigtail bows, white Mary Jane shoes) stands on the right beside the glossy purple eggplants crate reaching happily toward one shiny eggplant. Clean empty tiled floor corners, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. No text, no labels, no logos, no watermarks."
+      "prompt": "Characters: 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes. Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm cheerful natural daylight, lush bright emerald-green and royal-purple palette, expressive big eyes with natural catchlights. Medium-wide slightly low-angle shot inside the green and purple veggie aisle displaying big leafy green broccoli florets arranged like cute mini trees beside shiny glossy purple eggplants in rustic wooden crates next to a shiny silver shopping cart. 5-year-old boy Magi (tangerine-orange crew-neck t-shirt, teal-blue shorts, orange-and-white sneakers) stands on the left beside the big green broccoli crate smiling proudly, and tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest, sunshine-yellow pinafore dress over white puff-sleeve t-shirt, yellow pigtail bows, white Mary Jane shoes) stands on the right beside the glossy purple eggplants crate reaching happily toward one shiny eggplant. Clean empty tiled floor corners, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. No text, no labels, no logos, no watermarks.",
+      "passed": false
     },
     {
       "storage_id": "kf_KF_09",
@@ -395,7 +434,8 @@
         "Mom.png",
         "Dad.png"
       ],
-      "prompt": "Characters: warm friendly South Asian mother (adult height, slightly shorter than Dad) with warm brown eyes, wavy shoulder-length dark brown hair, small gold hoop earrings, wearing a sage-green short-sleeve wrap dress with small white daisy flowers and tan flat sandals; warm friendly South Asian father (tallest adult in the family) with warm brown eyes, short wavy black hair, neat light trimmed beard, gentle cheerful smile, wearing a navy-blue crew-neck t-shirt with a coral-teal-yellow wavy stripe graphic on the chest, khaki shorts, a dark wristwatch on his left wrist, and white-and-navy sneakers. Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm glowing golden-hour sunlight streaming through arched market windows behind them, cheerful organic color palette, expressive eyes with natural catchlights. Medium-wide front three-quarter shot at a cozy sunlit wooden farmers-market checkout counter with a small sleek contactless card reader (blank dark screen, zero text, zero numbers, zero logos) and a bright woven basket overflowing with colorful rainbow vegetables (red tomatoes, orange carrots, yellow corn, green broccoli, purple eggplants) sitting on the counter beside a cream canvas tote bag. Attach Mom and Dad outfits matching kf1.png\u2013kf6.png: warm friendly South Asian Mom (low dark-brown ponytail, pastel coral-pink short-sleeve v-neck t-shirt, light-blue jeans, white sneakers) stands on the left holding the cream canvas tote bag open smiling warmly, and tall friendly South Asian Dad (short wavy black hair, neat light beard, sky-blue collared polo shirt, khaki pants, dark wristwatch) stands on the right holding a plain teal contactless payment card ready to tap the reader. Crystal-clear air with zero smoke, zero steam, zero mist, zero dust. No text, no labels, no logos, no watermarks."
+      "prompt": "Characters: warm friendly South Asian mother (adult height, slightly shorter than Dad) with warm brown eyes, wavy shoulder-length dark brown hair, small gold hoop earrings, wearing a sage-green short-sleeve wrap dress with small white daisy flowers and tan flat sandals; warm friendly South Asian father (tallest adult in the family) with warm brown eyes, short wavy black hair, neat light trimmed beard, gentle cheerful smile, wearing a navy-blue crew-neck t-shirt with a coral-teal-yellow wavy stripe graphic on the chest, khaki shorts, a dark wristwatch on his left wrist, and white-and-navy sneakers. Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm glowing golden-hour sunlight streaming through arched market windows behind them, cheerful organic color palette, expressive eyes with natural catchlights. Medium-wide front three-quarter shot at a cozy sunlit wooden farmers-market checkout counter with a small sleek contactless card reader (blank dark screen, zero text, zero numbers, zero logos) and a bright woven basket overflowing with colorful rainbow vegetables (red tomatoes, orange carrots, yellow corn, green broccoli, purple eggplants) sitting on the counter beside a cream canvas tote bag. Attach Mom and Dad outfits matching kf1.png\u2013kf6.png: warm friendly South Asian Mom (low dark-brown ponytail, pastel coral-pink short-sleeve v-neck t-shirt, light-blue jeans, white sneakers) stands on the left holding the cream canvas tote bag open smiling warmly, and tall friendly South Asian Dad (short wavy black hair, neat light beard, sky-blue collared polo shirt, khaki pants, dark wristwatch) stands on the right holding a plain teal contactless payment card ready to tap the reader. Crystal-clear air with zero smoke, zero steam, zero mist, zero dust. No text, no labels, no logos, no watermarks.",
+      "passed": false
     },
     {
       "storage_id": "clip_CLIP_01",
@@ -408,7 +448,8 @@
       "ingredients": [
         "kf1.png"
       ],
-      "prompt": "DONE (verified keeper 9.5/10 \u2014 01_000s_market_intro.mp4). [0-4s / 4-8s rendered]"
+      "prompt": "DONE (verified keeper 9.5/10 \u2014 01_000s_market_intro.mp4). [0-4s / 4-8s rendered]",
+      "passed": true
     },
     {
       "storage_id": "clip_CLIP_02",
@@ -421,7 +462,8 @@
       "ingredients": [
         "kf1.png"
       ],
-      "prompt": "DONE (verified keeper 8.5/10 \u2014 02_008s_shopping_cart_go.mp4). [0-4s / 4-8s rendered]"
+      "prompt": "DONE (verified keeper 8.5/10 \u2014 02_008s_shopping_cart_go.mp4). [0-4s / 4-8s rendered]",
+      "passed": true
     },
     {
       "storage_id": "clip_CLIP_03",
@@ -434,7 +476,8 @@
       "ingredients": [
         "kf2.png"
       ],
-      "prompt": "DONE (approved keeper \u2014 03_016s_red_tomatoes_peppers.mp4). [0-4s / 4-8s rendered]"
+      "prompt": "DONE (approved keeper \u2014 03_016s_red_tomatoes_peppers.mp4). [0-4s / 4-8s rendered]",
+      "passed": true
     },
     {
       "storage_id": "clip_CLIP_04",
@@ -447,7 +490,8 @@
       "ingredients": [
         "kf2.png"
       ],
-      "prompt": "DONE (verified keeper 10/10 \u2014 04_024s_red_pepper_crunch.mp4). [0-4s / 4-8s rendered]"
+      "prompt": "DONE (verified keeper 10/10 \u2014 04_024s_red_pepper_crunch.mp4). [0-4s / 4-8s rendered]",
+      "passed": true
     },
     {
       "storage_id": "clip_CLIP_05",
@@ -460,7 +504,8 @@
       "ingredients": [
         "kf2.png"
       ],
-      "prompt": "DONE (verified keeper 10/10 \u2014 05_032s_red_aisle_bounce.mp4). [0-4s / 4-8s rendered]"
+      "prompt": "DONE (verified keeper 10/10 \u2014 05_032s_red_aisle_bounce.mp4). [0-4s / 4-8s rendered]",
+      "passed": true
     },
     {
       "storage_id": "clip_CLIP_06",
@@ -473,7 +518,8 @@
       "ingredients": [
         "kf3.png"
       ],
-      "prompt": "DONE (salvaged clean 4s loop 00:04-00:08 \u2014 06_040s_chorus_orange_dance.mp4). CLOSED-MOUTH WARM SMILES ONLY (NO singing, NO lip-syncing). [0-4s / 4-8s rendered]"
+      "prompt": "DONE (salvaged clean 4s loop 00:04-00:08 \u2014 06_040s_chorus_orange_dance.mp4). CLOSED-MOUTH WARM SMILES ONLY (NO singing, NO lip-syncing). [0-4s / 4-8s rendered]",
+      "passed": true
     },
     {
       "storage_id": "clip_CLIP_07",
@@ -486,7 +532,8 @@
       "ingredients": [
         "kf7_kids_orange_yellow.png"
       ],
-      "prompt": "Stylized 3D Pixar-style CGI cartoon animation matching the exact characters, outfits, scale, and sunny orange-and-yellow aisle from KF_07 (Use Frames to Video with kf7_kids_orange_yellow.png as Start Frame), crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Magi stays on the left beside the carrot crate, tiny Ini stays on the right holding a baby carrot. 0-4 seconds: Gentle push-in as Magi picks a crisp bunch of orange carrots from the crate on the left and places them happily into the shopping cart while tiny Ini takes a cute crunchy bite of her baby carrot grinning wide. 4-8 seconds: Push-in settles as both kids smile brightly at each other and bounce joyfully beside the cart. No text, no labels, no logos, no watermarks."
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation matching the exact characters, outfits, scale, and sunny orange-and-yellow aisle from KF_07 (Use Frames to Video with kf7_kids_orange_yellow.png as Start Frame), crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Magi stays on the left beside the carrot crate, tiny Ini stays on the right holding a baby carrot. 0-4 seconds: Gentle push-in as Magi picks a crisp bunch of orange carrots from the crate on the left and places them happily into the shopping cart while tiny Ini takes a cute crunchy bite of her baby carrot grinning wide. 4-8 seconds: Push-in settles as both kids smile brightly at each other and bounce joyfully beside the cart. No text, no labels, no logos, no watermarks.",
+      "passed": false
     },
     {
       "storage_id": "clip_CLIP_08",
@@ -499,7 +546,8 @@
       "ingredients": [
         "kf7_kids_orange_yellow.png"
       ],
-      "prompt": "Stylized 3D Pixar-style CGI cartoon animation matching the exact characters, outfits, scale, and sunny orange-and-yellow aisle from KF_07 (Use Frames to Video with kf7_kids_orange_yellow.png as Start Frame), crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Magi stays on the left, tiny Ini stays on the right. 0-4 seconds: Gentle low-angle rise as Magi playfully holds up a bright golden yellow corn cob near his eye like a pretend telescope looking cheerfully toward the camera while tiny Ini giggles with wide sparkling eyes. 4-8 seconds: Camera rises gently as Magi places the corn cob softly into the shopping cart and tiny Ini claps her hands excitedly. No text, no labels, no logos, no watermarks."
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation matching the exact characters, outfits, scale, and sunny orange-and-yellow aisle from KF_07 (Use Frames to Video with kf7_kids_orange_yellow.png as Start Frame), crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Magi stays on the left, tiny Ini stays on the right. 0-4 seconds: Gentle low-angle rise as Magi playfully holds up a bright golden yellow corn cob near his eye like a pretend telescope looking cheerfully toward the camera while tiny Ini giggles with wide sparkling eyes. 4-8 seconds: Camera rises gently as Magi places the corn cob softly into the shopping cart and tiny Ini claps her hands excitedly. No text, no labels, no logos, no watermarks.",
+      "passed": false
     },
     {
       "storage_id": "clip_CLIP_09",
@@ -512,7 +560,8 @@
       "ingredients": [
         "kf7_kids_orange_yellow.png"
       ],
-      "prompt": "Stylized 3D Pixar-style CGI cartoon animation matching the exact characters, outfits, scale, and sunny orange-and-yellow aisle from KF_07 (Use Frames to Video with kf7_kids_orange_yellow.png as Start Frame), crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Magi stays on the left, tiny Ini stays on the right. 0-4 seconds: Gentle diagonal tracking as tiny Ini reaches into the yellow corn basket on the right and places one small sweet corn cob neatly into the shopping cart while Magi watches proudly grinning. 4-8 seconds: Tracking holds smoothly as both Magi and Ini give big joyful thumbs-ups and sway happily beside the colorful cart. No text, no labels, no logos, no watermarks."
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation matching the exact characters, outfits, scale, and sunny orange-and-yellow aisle from KF_07 (Use Frames to Video with kf7_kids_orange_yellow.png as Start Frame), crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Magi stays on the left, tiny Ini stays on the right. 0-4 seconds: Gentle diagonal tracking as tiny Ini reaches into the yellow corn basket on the right and places one small sweet corn cob neatly into the shopping cart while Magi watches proudly grinning. 4-8 seconds: Tracking holds smoothly as both Magi and Ini give big joyful thumbs-ups and sway happily beside the colorful cart. No text, no labels, no logos, no watermarks.",
+      "passed": false
     },
     {
       "storage_id": "clip_CLIP_10",
@@ -525,7 +574,8 @@
       "ingredients": [
         "kf5.png"
       ],
-      "prompt": "Stylized 3D Pixar-style CGI cartoon animation matching the exact puppy Milo, tiny yellow duckling Pip, rainbow veggies, and warm golden bokeh background from KF_05 (Use Frames to Video with kf5.png as Start Frame), crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Puppy Milo stays on the left behind the cart rim, and tiny yellow duckling Pip stays on the right sitting on the cart rim. 0-4 seconds: Pet-level upward tilt as Milo bounces playfully on his front paws resting on the rim, bobbing his floppy ears to the rhythm while Pip flaps both tiny wings joyfully. 4-8 seconds: Tilt settles straight-on as Pip gives a cute playful tap to the leafy orange carrot top beside him and Milo tilts his head with a big happy grin. No text, no labels, no logos, no watermarks."
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation matching the exact puppy Milo, tiny yellow duckling Pip, rainbow veggies, and warm golden bokeh background from KF_05 (Use Frames to Video with kf5.png as Start Frame), crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Puppy Milo stays on the left behind the cart rim, and tiny yellow duckling Pip stays on the right sitting on the cart rim. 0-4 seconds: Pet-level upward tilt as Milo bounces playfully on his front paws resting on the rim, bobbing his floppy ears to the rhythm while Pip flaps both tiny wings joyfully. 4-8 seconds: Tilt settles straight-on as Pip gives a cute playful tap to the leafy orange carrot top beside him and Milo tilts his head with a big happy grin. No text, no labels, no logos, no watermarks.",
+      "passed": false
     },
     {
       "storage_id": "clip_CLIP_11",
@@ -538,7 +588,8 @@
       "ingredients": [
         "kf8_kids_green_purple.png"
       ],
-      "prompt": "Stylized 3D Pixar-style CGI cartoon animation matching the exact characters, outfits, scale, and green-and-purple veggie aisle from KF_08 (Use Frames to Video with kf8_kids_green_purple.png as Start Frame), crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Magi stays on the left beside the broccoli crate, tiny Ini stays on the right beside the eggplants. 0-4 seconds: Gentle push-in as Magi holds up one leafy green broccoli floret like a cute mini tree and playfully flexes his little arm with a proud grin while tiny Ini watches delightedly. 4-8 seconds: Push-in settles as Magi places the broccoli into the shopping cart and tiny Ini copies him flexing both tiny arms with a sweet bright giggle. No text, no labels, no logos, no watermarks."
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation matching the exact characters, outfits, scale, and green-and-purple veggie aisle from KF_08 (Use Frames to Video with kf8_kids_green_purple.png as Start Frame), crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Magi stays on the left beside the broccoli crate, tiny Ini stays on the right beside the eggplants. 0-4 seconds: Gentle push-in as Magi holds up one leafy green broccoli floret like a cute mini tree and playfully flexes his little arm with a proud grin while tiny Ini watches delightedly. 4-8 seconds: Push-in settles as Magi places the broccoli into the shopping cart and tiny Ini copies him flexing both tiny arms with a sweet bright giggle. No text, no labels, no logos, no watermarks.",
+      "passed": false
     },
     {
       "storage_id": "clip_CLIP_12",
@@ -551,7 +602,8 @@
       "ingredients": [
         "kf8_kids_green_purple.png"
       ],
-      "prompt": "Stylized 3D Pixar-style CGI cartoon animation matching the exact characters, outfits, scale, and green-and-purple veggie aisle from KF_08 (Use Frames to Video with kf8_kids_green_purple.png as Start Frame), crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Magi stays on the left, tiny Ini stays on the right. 0-4 seconds: Smooth side 3/4 glide as tiny Ini carefully picks up one shiny glossy purple eggplant from the basket on the right with both hands and places it gently into the shopping cart. 4-8 seconds: Glide holds steady as Magi claps excitedly cheering her on while tiny Ini beams proudly raising both hands in celebration. No text, no labels, no logos, no watermarks."
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation matching the exact characters, outfits, scale, and green-and-purple veggie aisle from KF_08 (Use Frames to Video with kf8_kids_green_purple.png as Start Frame), crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Magi stays on the left, tiny Ini stays on the right. 0-4 seconds: Smooth side 3/4 glide as tiny Ini carefully picks up one shiny glossy purple eggplant from the basket on the right with both hands and places it gently into the shopping cart. 4-8 seconds: Glide holds steady as Magi claps excitedly cheering her on while tiny Ini beams proudly raising both hands in celebration. No text, no labels, no logos, no watermarks.",
+      "passed": false
     },
     {
       "storage_id": "clip_CLIP_13",
@@ -564,7 +616,8 @@
       "ingredients": [
         "kf8_kids_green_purple.png"
       ],
-      "prompt": "Stylized 3D Pixar-style CGI cartoon animation matching the exact characters, outfits, scale, and green-and-purple veggie aisle from KF_08 (Use Frames to Video with kf8_kids_green_purple.png as Start Frame), crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Magi stays on the left, tiny Ini stays on the right. 0-4 seconds: Gentle diagonal tracking as Magi and tiny Ini happily pat their tummies in unison smiling warmly straight at the camera beside the broccoli and purple eggplant crates. 4-8 seconds: Tracking settles smoothly as both kids sway playfully side to side clapping twice and beaming joyfully. No text, no labels, no logos, no watermarks."
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation matching the exact characters, outfits, scale, and green-and-purple veggie aisle from KF_08 (Use Frames to Video with kf8_kids_green_purple.png as Start Frame), crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Magi stays on the left, tiny Ini stays on the right. 0-4 seconds: Gentle diagonal tracking as Magi and tiny Ini happily pat their tummies in unison smiling warmly straight at the camera beside the broccoli and purple eggplant crates. 4-8 seconds: Tracking settles smoothly as both kids sway playfully side to side clapping twice and beaming joyfully. No text, no labels, no logos, no watermarks.",
+      "passed": false
     },
     {
       "storage_id": "clip_CLIP_14",
@@ -577,7 +630,8 @@
       "ingredients": [
         "kf4.png"
       ],
-      "prompt": "Stylized 3D Pixar-style CGI cartoon animation matching the exact characters, outfits, scale, and green-and-purple veggie aisle from KF_04 (Use Frames to Video with kf4.png as Start Frame), crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Exact positions matching KF_04: Magi stands far left beside the broccoli crate, puppy Milo stays front-left-center on the floor, tiny Ini stands center, Dad stands center behind Ini, tiny ankle-high yellow duckling Pip stays front-center-right on the floor, and Mom stands right holding the woven basket. CLOSED-MOUTH WARM SMILES ONLY (NO singing, NO lip-syncing). 0-4 seconds: Very gentle low-angle rise as everyone stays in place bouncing softly in rhythm with warm closed-mouth smiles. 4-8 seconds: Camera settles smoothly as everyone sways happily side to side with closed-mouth smiles. No text, no labels, no logos, no watermarks."
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation matching the exact characters, outfits, scale, and green-and-purple veggie aisle from KF_04 (Use Frames to Video with kf4.png as Start Frame), crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Exact positions matching KF_04: Magi stands far left beside the broccoli crate, puppy Milo stays front-left-center on the floor, tiny Ini stands center, Dad stands center behind Ini, tiny ankle-high yellow duckling Pip stays front-center-right on the floor, and Mom stands right holding the woven basket. CLOSED-MOUTH WARM SMILES ONLY (NO singing, NO lip-syncing). 0-4 seconds: Very gentle low-angle rise as everyone stays in place bouncing softly in rhythm with warm closed-mouth smiles. 4-8 seconds: Camera settles smoothly as everyone sways happily side to side with closed-mouth smiles. No text, no labels, no logos, no watermarks.",
+      "passed": false
     },
     {
       "storage_id": "clip_CLIP_15",
@@ -590,7 +644,8 @@
       "ingredients": [
         "kf5.png"
       ],
-      "prompt": "Stylized 3D Pixar-style CGI cartoon animation matching the exact puppy Milo, tiny yellow duckling Pip, rainbow veggies, and warm golden bokeh background from KF_05 (Use Frames to Video with kf5.png as Start Frame), crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Puppy Milo stays on the left behind the cart rim, and tiny yellow duckling Pip stays on the right sitting on the cart rim. 0-4 seconds: Gentle tight close-up pull-back starting on the sparkling rainbow row of veggies inside the cart as Pip bounces once cheerfully on the rim. 4-8 seconds: Pull-back reveals Milo beaming proudly with paws on the rim bobbing his ears side to side while Pip spreads both tiny yellow wings in a happy little cheer. No text, no labels, no logos, no watermarks."
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation matching the exact puppy Milo, tiny yellow duckling Pip, rainbow veggies, and warm golden bokeh background from KF_05 (Use Frames to Video with kf5.png as Start Frame), crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Puppy Milo stays on the left behind the cart rim, and tiny yellow duckling Pip stays on the right sitting on the cart rim. 0-4 seconds: Gentle tight close-up pull-back starting on the sparkling rainbow row of veggies inside the cart as Pip bounces once cheerfully on the rim. 4-8 seconds: Pull-back reveals Milo beaming proudly with paws on the rim bobbing his ears side to side while Pip spreads both tiny yellow wings in a happy little cheer. No text, no labels, no logos, no watermarks.",
+      "passed": false
     },
     {
       "storage_id": "clip_CLIP_16",
@@ -603,7 +658,8 @@
       "ingredients": [
         "kf6.png"
       ],
-      "prompt": "Stylized 3D Pixar-style CGI cartoon animation matching the exact characters, outfits, scale, packed rainbow veggie cart, and sunlit exit doors from KF_06 (Use Frames to Video with kf6.png as Start Frame) with clean open golden sky on the upper-right, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Exact positions matching KF_06: Mom stands far left, Dad stands behind the cart center-left, puppy Milo stays front-left on the floor, tiny ankle-high yellow duckling Pip stays front-center beside Milo, Magi stands center-right, and tiny Ini stands far right. 0-4 seconds: Gentle side 3/4 glide as Dad rolls the packed rainbow cart smoothly slightly forward while Mom smiles warmly beside him and Magi and tiny Ini walk hand-in-hand. 4-8 seconds: Glide holds calm and bright as everyone beams with proud happy smiles. No text, no labels, no logos, no watermarks."
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation matching the exact characters, outfits, scale, packed rainbow veggie cart, and sunlit exit doors from KF_06 (Use Frames to Video with kf6.png as Start Frame) with clean open golden sky on the upper-right, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Exact positions matching KF_06: Mom stands far left, Dad stands behind the cart center-left, puppy Milo stays front-left on the floor, tiny ankle-high yellow duckling Pip stays front-center beside Milo, Magi stands center-right, and tiny Ini stands far right. 0-4 seconds: Gentle side 3/4 glide as Dad rolls the packed rainbow cart smoothly slightly forward while Mom smiles warmly beside him and Magi and tiny Ini walk hand-in-hand. 4-8 seconds: Glide holds calm and bright as everyone beams with proud happy smiles. No text, no labels, no logos, no watermarks.",
+      "passed": false
     },
     {
       "storage_id": "clip_CLIP_17",
@@ -616,7 +672,8 @@
       "ingredients": [
         "kf9_mom_dad_checkout.png"
       ],
-      "prompt": "Stylized 3D Pixar-style CGI cartoon animation matching the exact Mom, Dad, outfits, checkout counter, rainbow veggie basket, and warm golden sunlight from KF_09 (Use Frames to Video with kf9_mom_dad_checkout.png as Start Frame), crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Mom stays on the left holding the cream canvas tote bag, Dad stays on the right holding the plain teal payment card. 0-4 seconds: Gentle push-in as Dad smoothly taps his teal contactless card onto the blank card reader paying for the veggies while Mom watches smiling warmly. 4-8 seconds: Push-in settles as Dad lifts the card with a satisfied cheerful nod and both Mom and Dad share a warm happy smile together behind the colorful rainbow veggie basket. No text, no labels, no logos, no watermarks."
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation matching the exact Mom, Dad, outfits, checkout counter, rainbow veggie basket, and warm golden sunlight from KF_09 (Use Frames to Video with kf9_mom_dad_checkout.png as Start Frame), crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Mom stays on the left holding the cream canvas tote bag, Dad stays on the right holding the plain teal payment card. 0-4 seconds: Gentle push-in as Dad smoothly taps his teal contactless card onto the blank card reader paying for the veggies while Mom watches smiling warmly. 4-8 seconds: Push-in settles as Dad lifts the card with a satisfied cheerful nod and both Mom and Dad share a warm happy smile together behind the colorful rainbow veggie basket. No text, no labels, no logos, no watermarks.",
+      "passed": false
     },
     {
       "storage_id": "clip_CLIP_18",
@@ -629,7 +686,8 @@
       "ingredients": [
         "kf9_mom_dad_checkout.png"
       ],
-      "prompt": "Stylized 3D Pixar-style CGI cartoon animation matching the exact Mom, Dad, outfits, checkout counter, rainbow veggie basket, and warm golden sunlight from KF_09 (Use Frames to Video with kf9_mom_dad_checkout.png as Start Frame), crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Mom stays on the left holding the cream canvas tote bag, Dad stays on the right beside the rainbow basket. 0-4 seconds: Gentle diagonal tracking as Dad gently places a bunch of bright orange carrots and green broccoli from the basket into the canvas tote bag Mom holds open smiling. 4-8 seconds: Tracking settles warmly as Mom and Dad share a happy cheerful high-five ready to head home with their fresh rainbow veggies. No text, no labels, no logos, no watermarks."
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation matching the exact Mom, Dad, outfits, checkout counter, rainbow veggie basket, and warm golden sunlight from KF_09 (Use Frames to Video with kf9_mom_dad_checkout.png as Start Frame), crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Mom stays on the left holding the cream canvas tote bag, Dad stays on the right beside the rainbow basket. 0-4 seconds: Gentle diagonal tracking as Dad gently places a bunch of bright orange carrots and green broccoli from the basket into the canvas tote bag Mom holds open smiling. 4-8 seconds: Tracking settles warmly as Mom and Dad share a happy cheerful high-five ready to head home with their fresh rainbow veggies. No text, no labels, no logos, no watermarks.",
+      "passed": false
     },
     {
       "storage_id": "clip_CLIP_19",
@@ -642,7 +700,8 @@
       "ingredients": [
         "kf6.png"
       ],
-      "prompt": "Stylized 3D Pixar-style CGI cartoon animation matching the exact characters, outfits, scale, packed rainbow veggie cart, and sunlit exit doors from KF_06 (Use Frames to Video with kf6.png as Start Frame) with clean open sunlit golden sky reserved on the upper-right for the ending card, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Exact positions matching KF_06: Mom stands far left, Dad stands behind the cart center-left, puppy Milo stays front-left on the floor, tiny ankle-high yellow duckling Pip stays front-center beside Milo, Magi stands center-right, and tiny Ini stands far right. 0-4 seconds: Serene slow outro pull-back as Mom, Dad, Magi, and tiny Ini gently wave warm friendly goodbyes toward the camera. 4-8 seconds: Pull-back continues slowly in warm golden light as everyone keeps smiling and waving peacefully while Milo wags happily and Pip waves one tiny yellow wing. No text, no labels, no logos, no watermarks."
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation matching the exact characters, outfits, scale, packed rainbow veggie cart, and sunlit exit doors from KF_06 (Use Frames to Video with kf6.png as Start Frame) with clean open sunlit golden sky reserved on the upper-right for the ending card, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Exact positions matching KF_06: Mom stands far left, Dad stands behind the cart center-left, puppy Milo stays front-left on the floor, tiny ankle-high yellow duckling Pip stays front-center beside Milo, Magi stands center-right, and tiny Ini stands far right. 0-4 seconds: Serene slow outro pull-back as Mom, Dad, Magi, and tiny Ini gently wave warm friendly goodbyes toward the camera. 4-8 seconds: Pull-back continues slowly in warm golden light as everyone keeps smiling and waving peacefully while Milo wags happily and Pip waves one tiny yellow wing. No text, no labels, no logos, no watermarks.",
+      "passed": false
     }
   ]
 }</script>
@@ -663,14 +722,26 @@
       updateProgress();
     }
 
+    function isItemDone(item) {
+      return Boolean(item.passed || doneMap[item.storage_id]);
+    }
+
     function updateProgress() {
       const total = DATA.items.length;
-      const done = DATA.items.filter(item => doneMap[item.storage_id]).length;
+      const done = DATA.items.filter(item => isItemDone(item)).length;
+      const remKf = DATA.items.filter(i => i.kind === "keyframe" && !isItemDone(i)).length;
+      const remClips = DATA.items.filter(i => i.kind === "clip" && !isItemDone(i)).length;
       document.getElementById("progressText").textContent = `${done} / ${total}`;
+      const remEl = document.getElementById("remainingSummary");
+      if (remEl) {
+        remEl.textContent = `Remaining: ${remKf} KF, ${remClips} Clips`;
+      }
     }
 
     function matchesFilter(item, filter) {
       if (filter === "all") return true;
+      if (filter === "todo") return !isItemDone(item);
+      if (filter === "passed") return isItemDone(item);
       const t = (item.type || "").toLowerCase();
       if (filter === "keyframe") return item.kind === "keyframe";
       if (filter === "zone_intro") return t === "zone_intro";
@@ -706,7 +777,9 @@
         return;
       }
       grid.innerHTML = visible.map(item => {
-        const isDone = Boolean(doneMap[item.storage_id]);
+        const isDone = isItemDone(item);
+        const statusLabel = item.passed ? "✓ PASSED" : (isDone ? "✓ DONE" : "⚡ GENERATE NOW");
+        const statusClass = isDone ? "passed" : "todo";
         const ing = (item.ingredients || []).length
           ? `<div class="ingredients">Ingredients: ${item.ingredients.map(x => `<code>${escapeHtml(x)}</code>`).join("")}</div>`
           : "";
@@ -720,14 +793,14 @@
           ? `<span class="slot-pill">${escapeHtml(item.camera_move)}</span>`
           : "";
         return `
-          <article class="card ${isDone ? "done" : ""}" data-id="${escapeHtml(item.storage_id)}">
+          <article class="card ${isDone ? "done" : "todo"}" data-id="${escapeHtml(item.storage_id)}">
             <div class="card-head">
               <span class="card-id">${escapeHtml(item.id)}</span>
               <span class="badge ${badgeClass(item)}">${escapeHtml(item.kind === "keyframe" ? "Keyframe" : (item.type || "clip"))}</span>
               ${filePill}
               ${slot}
               ${cam}
-              <span class="done-tag">✓ DONE</span>
+              <span class="status-tag ${statusClass}">${statusLabel}</span>
             </div>
             ${ing}
             <pre class="prompt-text">${escapeHtml(item.prompt)}</pre>
