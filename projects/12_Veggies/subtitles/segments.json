@@ -1,0 +1,527 @@
+[
+  {
+    "id": 1,
+    "start": 1.7,
+    "end": 2.18,
+    "duration": 0.48,
+    "text": "music plays"
+  },
+  {
+    "id": 2,
+    "start": 2.18,
+    "end": 4.02,
+    "duration": 1.84,
+    "text": "B-B-B-B-B-S-K-L-Cards"
+  },
+  {
+    "id": 3,
+    "start": 5.66,
+    "end": 7.82,
+    "duration": 2.16,
+    "text": "Get ready to go to the market now"
+  },
+  {
+    "id": 4,
+    "start": 7.82,
+    "end": 8.74,
+    "duration": 0.92,
+    "text": "Up on your feet"
+  },
+  {
+    "id": 5,
+    "start": 8.74,
+    "end": 9.76,
+    "duration": 1.02,
+    "text": "Let's see how"
+  },
+  {
+    "id": 6,
+    "start": 9.76,
+    "end": 11.7,
+    "duration": 1.94,
+    "text": "We are going shopping with Mom and Dad"
+  },
+  {
+    "id": 7,
+    "start": 11.7,
+    "end": 13.88,
+    "duration": 2.18,
+    "text": "For the most fun trip we have ever had"
+  },
+  {
+    "id": 8,
+    "start": 13.88,
+    "end": 15.18,
+    "duration": 1.3,
+    "text": "Let's find the rainbow veggies"
+  },
+  {
+    "id": 9,
+    "start": 15.18,
+    "end": 17.82,
+    "duration": 2.64,
+    "text": "Let's go! Push that cart right down the aisle"
+  },
+  {
+    "id": 10,
+    "start": 17.82,
+    "end": 19.82,
+    "duration": 2.0,
+    "text": "See the big rainbow that makes us smile"
+  },
+  {
+    "id": 11,
+    "start": 19.82,
+    "end": 21.72,
+    "duration": 1.9,
+    "text": "Red to me to so juicy and round"
+  },
+  {
+    "id": 12,
+    "start": 21.72,
+    "end": 23.88,
+    "duration": 2.16,
+    "text": "Look at these bright crunchy peppers we found"
+  },
+  {
+    "id": 13,
+    "start": 23.88,
+    "end": 24.74,
+    "duration": 0.86,
+    "text": "Crunch crunch young"
+  },
+  {
+    "id": 14,
+    "start": 24.74,
+    "end": 25.72,
+    "duration": 0.98,
+    "text": "May help us do fly"
+  },
+  {
+    "id": 15,
+    "start": 25.72,
+    "end": 27.2,
+    "duration": 1.48,
+    "text": "And give us big power to run"
+  },
+  {
+    "id": 16,
+    "start": 27.2,
+    "end": 27.74,
+    "duration": 0.54,
+    "text": "OK"
+  },
+  {
+    "id": 17,
+    "start": 27.74,
+    "end": 28.88,
+    "duration": 1.14,
+    "text": "Red is for energy"
+  },
+  {
+    "id": 18,
+    "start": 28.88,
+    "end": 30.44,
+    "duration": 1.56,
+    "text": "Jumpin' so high, like a bright rock,"
+  },
+  {
+    "id": 19,
+    "start": 30.62,
+    "end": 31.82,
+    "duration": 1.2,
+    "text": "Get back shoots to the sky!"
+  },
+  {
+    "id": 20,
+    "start": 32.1,
+    "end": 33.72,
+    "duration": 1.62,
+    "text": "We said she's realy, that she's a bright"
+  },
+  {
+    "id": 21,
+    "start": 33.72,
+    "end": 35.7,
+    "duration": 1.98,
+    "text": "We love her after one morning tonight"
+  },
+  {
+    "id": 22,
+    "start": 35.7,
+    "end": 38.32,
+    "duration": 2.62,
+    "text": "Mom and dad, look at what we can do!"
+  },
+  {
+    "id": 23,
+    "start": 39.76,
+    "end": 41.72,
+    "duration": 1.96,
+    "text": "It ain't the rainbow, it's good for you too"
+  },
+  {
+    "id": 24,
+    "start": 41.72,
+    "end": 43.76,
+    "duration": 2.04,
+    "text": "So jump up and down, let's dance to the beat"
+  },
+  {
+    "id": 25,
+    "start": 43.76,
+    "end": 47.76,
+    "duration": 4.0,
+    "text": "Help me and help me from head to heart beat"
+  },
+  {
+    "id": 26,
+    "start": 47.76,
+    "end": 49.76,
+    "duration": 2.0,
+    "text": "Now into orange and yellow we go"
+  },
+  {
+    "id": 27,
+    "start": 49.76,
+    "end": 51.64,
+    "duration": 1.88,
+    "text": "Look at the carrots that help us to grow"
+  },
+  {
+    "id": 28,
+    "start": 51.64,
+    "end": 53.76,
+    "duration": 2.12,
+    "text": "They help our bright eyes, so far and so wide"
+  },
+  {
+    "id": 29,
+    "start": 53.76,
+    "end": 55.8,
+    "duration": 2.04,
+    "text": "Like a bright telescope, with nothing to hide"
+  },
+  {
+    "id": 30,
+    "start": 55.8,
+    "end": 57.8,
+    "duration": 2.0,
+    "text": "And big yellow corn, like a sweet summer sun"
+  },
+  {
+    "id": 31,
+    "start": 57.8,
+    "end": 59.7,
+    "duration": 1.9,
+    "text": "Eating our veggies has only begun"
+  },
+  {
+    "id": 32,
+    "start": 59.7,
+    "end": 61.9,
+    "duration": 2.2,
+    "text": "We get super energy, we can run fast"
+  },
+  {
+    "id": 33,
+    "start": 61.9,
+    "end": 63.98,
+    "duration": 2.08,
+    "text": "We will be the champions of time at one line"
+  },
+  {
+    "id": 34,
+    "start": 63.98,
+    "end": 65.76,
+    "duration": 1.78,
+    "text": "The chains are yummy, that chains are ripe"
+  },
+  {
+    "id": 35,
+    "start": 65.76,
+    "end": 67.7,
+    "duration": 1.94,
+    "text": "We love our hearts, good morning tonight"
+  },
+  {
+    "id": 36,
+    "start": 67.7,
+    "end": 71.02,
+    "duration": 3.32,
+    "text": "Mom and dad, what do we get to do?"
+  },
+  {
+    "id": 37,
+    "start": 71.96,
+    "end": 73.72,
+    "duration": 1.76,
+    "text": "Eating the rainbow is good for you too"
+  },
+  {
+    "id": 38,
+    "start": 73.72,
+    "end": 75.72,
+    "duration": 2.0,
+    "text": "So jump on the down left, dance to beat"
+  },
+  {
+    "id": 39,
+    "start": 75.72,
+    "end": 79.78,
+    "duration": 4.06,
+    "text": "Healthy and healthy, from hands to our feet"
+  },
+  {
+    "id": 40,
+    "start": 87.8,
+    "end": 89.68,
+    "duration": 1.88,
+    "text": "Green and purple veggies aren't next on our list"
+  },
+  {
+    "id": 41,
+    "start": 89.68,
+    "end": 91.72,
+    "duration": 2.04,
+    "text": "We've color so bright that they cannot be missed"
+  },
+  {
+    "id": 42,
+    "start": 91.72,
+    "end": 94.02,
+    "duration": 2.3,
+    "text": "All broccoli trees that make us so strong"
+  },
+  {
+    "id": 43,
+    "start": 94.48,
+    "end": 95.76,
+    "duration": 1.28,
+    "text": "We are singing our song"
+  },
+  {
+    "id": 44,
+    "start": 95.76,
+    "end": 97.76,
+    "duration": 2.0,
+    "text": "And purple egg plants so shiny and neat"
+  },
+  {
+    "id": 45,
+    "start": 97.76,
+    "end": 99.68,
+    "duration": 1.92,
+    "text": "This rainbow is ready and looking since we"
+  },
+  {
+    "id": 46,
+    "start": 99.68,
+    "end": 101.72,
+    "duration": 2.04,
+    "text": "Our bodies are happy, our tummy's hard too"
+  },
+  {
+    "id": 47,
+    "start": 101.72,
+    "end": 103.8,
+    "duration": 2.08,
+    "text": "There is nothing left, healthy kids can't not do"
+  },
+  {
+    "id": 48,
+    "start": 103.8,
+    "end": 105.76,
+    "duration": 1.96,
+    "text": "Vegetables, veggies with rice"
+  },
+  {
+    "id": 49,
+    "start": 105.76,
+    "end": 107.74,
+    "duration": 1.98,
+    "text": "We love our welcome from morning to night"
+  },
+  {
+    "id": 50,
+    "start": 107.74,
+    "end": 110.56,
+    "duration": 2.82,
+    "text": "Mom and dad, look at what we can do"
+  },
+  {
+    "id": 51,
+    "start": 111.82,
+    "end": 113.76,
+    "duration": 1.94,
+    "text": "Eating a rainbow is good for you too"
+  },
+  {
+    "id": 52,
+    "start": 113.76,
+    "end": 115.8,
+    "duration": 2.04,
+    "text": "So jump up and down, let's dance to the beat"
+  },
+  {
+    "id": 53,
+    "start": 115.8,
+    "end": 119.72,
+    "duration": 3.92,
+    "text": "Healthy and healthy from heads to R.E."
+  },
+  {
+    "id": 54,
+    "start": 120.0,
+    "end": 121.76,
+    "duration": 1.76,
+    "text": "Looking our cart, it's a wonderful site"
+  },
+  {
+    "id": 55,
+    "start": 121.76,
+    "end": 123.72,
+    "duration": 1.96,
+    "text": "We made a big rainbow so pretty and bright"
+  },
+  {
+    "id": 56,
+    "start": 123.72,
+    "end": 125.74,
+    "duration": 2.02,
+    "text": "We are gonna go home and cook them so fast"
+  },
+  {
+    "id": 57,
+    "start": 125.74,
+    "end": 127.78,
+    "duration": 2.04,
+    "text": "This veggie adventure has been a big blast"
+  },
+  {
+    "id": 58,
+    "start": 127.78,
+    "end": 129.82,
+    "duration": 2.04,
+    "text": "Red, orange, yellow, and green in a row"
+  },
+  {
+    "id": 59,
+    "start": 129.82,
+    "end": 131.74,
+    "duration": 1.92,
+    "text": "Purple and blue, make us healthy to go"
+  },
+  {
+    "id": 60,
+    "start": 131.74,
+    "end": 133.7,
+    "duration": 1.96,
+    "text": "Wheel of R veggies, oh yes, we all do"
+  },
+  {
+    "id": 61,
+    "start": 133.7,
+    "end": 135.92,
+    "duration": 2.22,
+    "text": "And they are super delicious for you"
+  },
+  {
+    "id": 62,
+    "start": 135.92,
+    "end": 137.86,
+    "duration": 1.94,
+    "text": "Veggies ready, veggie for rice"
+  },
+  {
+    "id": 63,
+    "start": 137.86,
+    "end": 139.72,
+    "duration": 1.86,
+    "text": "Feel like we're about to come morning tonight"
+  },
+  {
+    "id": 64,
+    "start": 139.72,
+    "end": 143.28,
+    "duration": 3.56,
+    "text": "Mom and dad, we're gonna have to do"
+  },
+  {
+    "id": 65,
+    "start": 143.78,
+    "end": 145.76,
+    "duration": 1.98,
+    "text": "Eating the rainbow is good for you too"
+  },
+  {
+    "id": 66,
+    "start": 145.76,
+    "end": 147.76,
+    "duration": 2.0,
+    "text": "So jump up and down, let's dance to beat"
+  },
+  {
+    "id": 67,
+    "start": 147.76,
+    "end": 149.6,
+    "duration": 1.84,
+    "text": "Help me and help me"
+  },
+  {
+    "id": 68,
+    "start": 149.6,
+    "end": 151.76,
+    "duration": 2.16,
+    "text": "My head still are beat"
+  },
+  {
+    "id": 69,
+    "start": 151.76,
+    "end": 153.76,
+    "duration": 2.0,
+    "text": "Thanks, Norman Gag, for the best shopping trip"
+  },
+  {
+    "id": 70,
+    "start": 153.76,
+    "end": 155.72,
+    "duration": 1.96,
+    "text": "We love eating veggies with every single dip"
+  },
+  {
+    "id": 71,
+    "start": 155.72,
+    "end": 157.72,
+    "duration": 2.0,
+    "text": "Bye-bye, Margaret! We are heading back home"
+  },
+  {
+    "id": 72,
+    "start": 157.72,
+    "end": 160.28,
+    "duration": 2.56,
+    "text": "With the best colorful rainbow you have ever known"
+  },
+  {
+    "id": 73,
+    "start": 162.74,
+    "end": 163.7,
+    "duration": 0.96,
+    "text": "Crying, yummy"
+  },
+  {
+    "id": 74,
+    "start": 166.02,
+    "end": 167.18,
+    "duration": 1.16,
+    "text": "Beep, beep, done!"
+  },
+  {
+    "id": 75,
+    "start": 167.34,
+    "end": 168.0,
+    "duration": 0.66,
+    "text": "Bye-bye!"
+  }
+]

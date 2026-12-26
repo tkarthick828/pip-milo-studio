@@ -1,0 +1,682 @@
+{
+  "project_id": "12_Veggies",
+  "title": "Eating a Rainbow! Yummy Veggies Market Song | Pip & Milo",
+  "resolution": "1920x1080",
+  "fps": 30,
+  "total_duration_sec": 171.31,
+  "generation_mode": "Veo 3.1 - Fast (8s, 1080p Upscaled, 10 credits/clip)",
+  "estimated_total_credits": 190,
+  "audio_file": "projects/12_Veggies/audio/Eating_a_Rainbow.mp3",
+  "keyframes": [
+    {
+      "id": "KF_01",
+      "filename": "kf_01_market_entrance.png",
+      "cast": [
+        "Mom",
+        "Dad",
+        "Magi",
+        "Ini",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "Mom.png",
+        "Dad.png",
+        "Magi.png",
+        "Ini.png",
+        "Milo.png",
+        "Pip.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights. Wide establishing shot at the sunny entrance of a colorful outdoor-indoor farmers veggie market under a bright rainbow wooden arch (zero text, zero signs), clean wooden floor, tidy wooden crates of colorful vegetables flanking both sides, and a shiny silver kid-friendly shopping cart ready in the center. Dad stands behind the cart handle grinning, Mom holds tiny toddler Ini's hand beside the cart, 5-year-old Magi stands eagerly on the other side ready to jog, knee-high spotted puppy Milo stands happily ahead on the clean floor, and tiny ankle-high bright-yellow duckling Pip (smaller than Milo, reaching only up to Ini's ankles) stands near the front wheel. Crystal-clear air with zero smoke, zero steam, zero mist, zero dust. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Characters: warm friendly South Asian mother Mom (adult height, slightly shorter than Dad) with warm brown eyes, soft dark brown hair tied in a neat low ponytail, wearing a pastel coral-pink short-sleeve cotton blouse, light-wash denim jeans, and clean white sneakers; warm friendly South Asian father Dad (tallest adult in the family) with warm brown eyes, short neat black hair, gentle cheerful smile, wearing a sky-blue collared cotton polo shirt, khaki chino pants, and clean casual sneakers; 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights. Wide establishing shot at the sunny entrance of a colorful outdoor-indoor farmers veggie market under a bright rainbow wooden arch (zero text, zero signs), clean wooden floor, tidy wooden crates of colorful vegetables flanking both sides, and a shiny silver kid-friendly shopping cart ready in the center. Dad stands behind the cart handle grinning, Mom holds tiny toddler Ini's hand beside the cart, 5-year-old Magi stands eagerly on the other side ready to jog, knee-high spotted puppy Milo stands happily ahead on the clean floor, and tiny ankle-high bright-yellow duckling Pip (smaller than Milo, reaching only up to Ini's ankles) stands near the front wheel. Crystal-clear air with zero smoke, zero steam, zero mist, zero dust. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "KF_02",
+      "filename": "kf_02_red_aisle_hero.png",
+      "cast": [
+        "Mom",
+        "Dad",
+        "Magi",
+        "Ini",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "Mom.png",
+        "Dad.png",
+        "Magi.png",
+        "Ini.png",
+        "Milo.png",
+        "Pip.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight pouring through tall market skylights, vibrant organic colors, expressive eyes with natural catchlights. Side three-quarter medium-wide view inside the bright red vegetable aisle overflowing with glossy red tomatoes and shiny crunchy red bell peppers stacked in neat wooden baskets along clean shelves, with the shiny shopping cart rolling down the aisle. Dad guides the cart forward smiling, Mom stands close beside tiny toddler Ini holding a crisp red bell pepper strip, Magi reaches happily toward the glossy red tomatoes, knee-high spotted puppy Milo trots playfully along the tiled aisle floor, and tiny ankle-high bright-yellow duckling Pip (smaller than Milo, reaching only up to Ini's ankles) perches eagerly near the red basket. Crystal-clear air with zero smoke, zero steam, zero mist, zero dust. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Characters: warm friendly South Asian mother Mom (adult height, slightly shorter than Dad) with warm brown eyes, soft dark brown hair tied in a neat low ponytail, wearing a pastel coral-pink short-sleeve cotton blouse, light-wash denim jeans, and clean white sneakers; warm friendly South Asian father Dad (tallest adult in the family) with warm brown eyes, short neat black hair, gentle cheerful smile, wearing a sky-blue collared cotton polo shirt, khaki chino pants, and clean casual sneakers; 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight pouring through tall market skylights, vibrant organic colors, expressive eyes with natural catchlights. Side three-quarter medium-wide view inside the bright red vegetable aisle overflowing with glossy red tomatoes and shiny crunchy red bell peppers stacked in neat wooden baskets along clean shelves, with the shiny shopping cart rolling down the aisle. Dad guides the cart forward smiling, Mom stands close beside tiny toddler Ini holding a crisp red bell pepper strip, Magi reaches happily toward the glossy red tomatoes, knee-high spotted puppy Milo trots playfully along the tiled aisle floor, and tiny ankle-high bright-yellow duckling Pip (smaller than Milo, reaching only up to Ini's ankles) perches eagerly near the red basket. Crystal-clear air with zero smoke, zero steam, zero mist, zero dust. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "KF_03",
+      "filename": "kf_03_orange_yellow_aisle.png",
+      "cast": [
+        "Mom",
+        "Dad",
+        "Magi",
+        "Ini",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "Mom.png",
+        "Dad.png",
+        "Magi.png",
+        "Ini.png",
+        "Milo.png",
+        "Pip.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, bright warm golden sunlight streaming through high glass market roof windows, vibrant sunny orange and yellow palette, expressive eyes with natural catchlights. Low-angle heroic medium-wide shot inside the glowing orange and yellow produce aisle stacked with leafy bright orange carrots, crisp baby carrots, and golden yellow corn-on-the-cob in clean wicker crates beside the rolling shopping cart. Dad smiles warmly holding a golden corn cob beside the cart, Mom beams cheerfully holding baby carrots with tiny toddler Ini, Magi stands ready beside the orange carrot crate, knee-high spotted puppy Milo trots happily on the clean aisle floor, and tiny ankle-high bright-yellow duckling Pip (smaller than Milo, reaching only up to Ini's ankles) hops near the front wheel. Crystal-clear air with zero smoke, zero steam, zero mist, zero dust. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Characters: warm friendly South Asian mother Mom (adult height, slightly shorter than Dad) with warm brown eyes, soft dark brown hair tied in a neat low ponytail, wearing a pastel coral-pink short-sleeve cotton blouse, light-wash denim jeans, and clean white sneakers; warm friendly South Asian father Dad (tallest adult in the family) with warm brown eyes, short neat black hair, gentle cheerful smile, wearing a sky-blue collared cotton polo shirt, khaki chino pants, and clean casual sneakers; 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, bright warm golden sunlight streaming through high glass market roof windows, vibrant sunny orange and yellow palette, expressive eyes with natural catchlights. Low-angle heroic medium-wide shot inside the glowing orange and yellow produce aisle stacked with leafy bright orange carrots, crisp baby carrots, and golden yellow corn-on-the-cob in clean wicker crates beside the rolling shopping cart. Dad smiles warmly holding a golden corn cob beside the cart, Mom beams cheerfully holding baby carrots with tiny toddler Ini, Magi stands ready beside the orange carrot crate, knee-high spotted puppy Milo trots happily on the clean aisle floor, and tiny ankle-high bright-yellow duckling Pip (smaller than Milo, reaching only up to Ini's ankles) hops near the front wheel. Crystal-clear air with zero smoke, zero steam, zero mist, zero dust. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "KF_04",
+      "filename": "kf_04_green_purple_aisle.png",
+      "cast": [
+        "Mom",
+        "Dad",
+        "Magi",
+        "Ini",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "Mom.png",
+        "Dad.png",
+        "Magi.png",
+        "Ini.png",
+        "Milo.png",
+        "Pip.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm cheerful natural daylight, lush bright emerald-green and royal-purple palette, expressive eyes with natural catchlights. Slightly elevated three-quarter medium-wide view inside the green and purple veggie aisle displaying oversized leafy green broccoli florets arranged like cute mini trees beside shiny glossy purple eggplants in rustic wooden crates with the shopping cart nearby. Mom holds a woven produce basket smiling, Dad stands beside tiny toddler Ini near the eggplants, Magi peeks playfully near the oversized broccoli trees, knee-high spotted puppy Milo wags happily on the clean tiled aisle floor, and tiny ankle-high bright-yellow duckling Pip (smaller than Milo, reaching only up to Ini's ankles) stands near the lower crate. Crystal-clear air with zero smoke, zero steam, zero mist, zero dust. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Characters: warm friendly South Asian mother Mom (adult height, slightly shorter than Dad) with warm brown eyes, soft dark brown hair tied in a neat low ponytail, wearing a pastel coral-pink short-sleeve cotton blouse, light-wash denim jeans, and clean white sneakers; warm friendly South Asian father Dad (tallest adult in the family) with warm brown eyes, short neat black hair, gentle cheerful smile, wearing a sky-blue collared cotton polo shirt, khaki chino pants, and clean casual sneakers; 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm cheerful natural daylight, lush bright emerald-green and royal-purple palette, expressive eyes with natural catchlights. Slightly elevated three-quarter medium-wide view inside the green and purple veggie aisle displaying oversized leafy green broccoli florets arranged like cute mini trees beside shiny glossy purple eggplants in rustic wooden crates with the shopping cart nearby. Mom holds a woven produce basket smiling, Dad stands beside tiny toddler Ini near the eggplants, Magi peeks playfully near the oversized broccoli trees, knee-high spotted puppy Milo wags happily on the clean tiled aisle floor, and tiny ankle-high bright-yellow duckling Pip (smaller than Milo, reaching only up to Ini's ankles) stands near the lower crate. Crystal-clear air with zero smoke, zero steam, zero mist, zero dust. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "KF_05",
+      "filename": "kf_05_pet_closeup_cart.png",
+      "cast": [
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "Milo.png",
+        "Pip.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm sunlit market golden-hour glow with soft colorful bokeh shelves behind them, vibrant rainbow palette, expressive big eyes with natural catchlights. Tight playful close-up framed straight-on at the front wire basket of a kid shopping cart brimming with neatly arranged red tomatoes, red bell peppers, orange carrots, yellow corn, green broccoli, and purple eggplants forming a bright rainbow arc. Knee-high spotted puppy Milo peeks joyfully over the left side of the rainbow basket with paws resting on the rim, while tiny ankle-high bright-yellow duckling Pip (smaller than Milo, blue sailor scarf clearly visible) sits happily right on top of the front corner rim next to a crunchy orange carrot. Crystal-clear air with zero smoke, zero steam, zero mist, zero dust. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Characters: knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm sunlit market golden-hour glow with soft colorful bokeh shelves behind them, vibrant rainbow palette, expressive big eyes with natural catchlights. Tight playful close-up framed straight-on at the front wire basket of a kid shopping cart brimming with neatly arranged red tomatoes, red bell peppers, orange carrots, yellow corn, green broccoli, and purple eggplants forming a bright rainbow arc. Knee-high spotted puppy Milo peeks joyfully over the left side of the rainbow basket with paws resting on the rim, while tiny ankle-high bright-yellow duckling Pip (smaller than Milo, blue sailor scarf clearly visible) sits happily right on top of the front corner rim next to a crunchy orange carrot. Crystal-clear air with zero smoke, zero steam, zero mist, zero dust. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "KF_06",
+      "filename": "kf_06_market_checkout_rainbow.png",
+      "cast": [
+        "Mom",
+        "Dad",
+        "Magi",
+        "Ini",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "Mom.png",
+        "Dad.png",
+        "Magi.png",
+        "Ini.png",
+        "Milo.png",
+        "Pip.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm glowing late-afternoon golden-hour sunlight streaming through wide open arched market exit doors, rich vibrant rainbow colors, expressive eyes with natural catchlights. Serene wide shot near the sunny market exit showing the full shopping cart packed with rainbow veggies (red, orange, yellow, green, purple) in the center-left, with clean open sunlit golden sky and upper wall space reserved on the upper-right for the ending card. Dad grips the cart handle with Mom beside him smiling warmly, Magi and tiny toddler Ini stand happily beside the cart ready to walk out, knee-high spotted puppy Milo sits proudly front-center, and tiny ankle-high bright-yellow duckling Pip (smaller than Milo, reaching only up to Ini's ankles) stands cheerfully next to Milo. Crystal-clear air with zero smoke, zero steam, zero mist, zero dust. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Characters: warm friendly South Asian mother Mom (adult height, slightly shorter than Dad) with warm brown eyes, soft dark brown hair tied in a neat low ponytail, wearing a pastel coral-pink short-sleeve cotton blouse, light-wash denim jeans, and clean white sneakers; warm friendly South Asian father Dad (tallest adult in the family) with warm brown eyes, short neat black hair, gentle cheerful smile, wearing a sky-blue collared cotton polo shirt, khaki chino pants, and clean casual sneakers; 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm glowing late-afternoon golden-hour sunlight streaming through wide open arched market exit doors, rich vibrant rainbow colors, expressive eyes with natural catchlights. Serene wide shot near the sunny market exit showing the full shopping cart packed with rainbow veggies (red, orange, yellow, green, purple) in the center-left, with clean open sunlit golden sky and upper wall space reserved on the upper-right for the ending card. Dad grips the cart handle with Mom beside him smiling warmly, Magi and tiny toddler Ini stand happily beside the cart ready to walk out, knee-high spotted puppy Milo sits proudly front-center, and tiny ankle-high bright-yellow duckling Pip (smaller than Milo, reaching only up to Ini's ankles) stands cheerfully next to Milo. Crystal-clear air with zero smoke, zero steam, zero mist, zero dust. No text, no labels, no logos, no watermarks."
+    }
+  ],
+  "clips": [
+    {
+      "id": "CLIP_01",
+      "filename": "01_000s_market_intro.mp4",
+      "type": "zone_intro",
+      "keyframe": "KF_01",
+      "cast": [
+        "Mom",
+        "Dad",
+        "Magi",
+        "Ini",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "kf_01_market_entrance.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Wide Establishing Push-In",
+      "prompt": "Same characters, outfits, and setting from KF_01, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Wide establishing push-in under the sunny rainbow market arch as Dad pushes the shiny silver shopping cart smoothly forward, Magi jogs eagerly beside the cart pumping his arms, and Mom holds tiny Ini's hand leading her in a happy skip-walk. 4-8 seconds: Camera glides closer as knee-high puppy Milo trots happily ahead sniffing the market floor and tiny ankle-high bright-yellow duckling Pip (smaller than Milo) takes a cute fluttering hop up onto the front rim of the moving cart, beaming with excitement. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Same characters, outfits, and setting from KF_01, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Wide establishing push-in under the sunny rainbow market arch as Dad pushes the shiny silver shopping cart smoothly forward, Magi jogs eagerly beside the cart pumping his arms, and Mom holds tiny Ini's hand leading her in a happy skip-walk. 4-8 seconds: Camera glides closer as knee-high puppy Milo trots happily ahead sniffing the market floor and tiny ankle-high bright-yellow duckling Pip (smaller than Milo) takes a cute fluttering hop up onto the front rim of the moving cart, beaming with excitement. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_02",
+      "filename": "02_008s_shopping_cart_go.mp4",
+      "type": "zone_intro",
+      "keyframe": "KF_01",
+      "cast": [
+        "Mom",
+        "Dad",
+        "Magi",
+        "Ini",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "kf_01_market_entrance.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Diagonal Left-to-Right Tracking",
+      "prompt": "Same characters, outfits, and setting from KF_01, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Diagonal left-to-right tracking as the whole family moves briskly past the wooden entrance crates\u2014Dad rolling the cart smoothly forward, Magi skipping excitedly out front pointing toward the colorful aisles, and Mom swinging tiny Ini's hand playfully mid-stride. 4-8 seconds: Tracking flows smoothly as Milo bounds ahead with wagging ears and tiny ankle-high bright-yellow duckling Pip (smaller than Milo) bounces cheerfully on the front cart rim flapping his tiny wings as everyone heads into the market. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Same characters, outfits, and setting from KF_01, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Diagonal left-to-right tracking as the whole family moves briskly past the wooden entrance crates\u2014Dad rolling the cart smoothly forward, Magi skipping excitedly out front pointing toward the colorful aisles, and Mom swinging tiny Ini's hand playfully mid-stride. 4-8 seconds: Tracking flows smoothly as Milo bounds ahead with wagging ears and tiny ankle-high bright-yellow duckling Pip (smaller than Milo) bounces cheerfully on the front cart rim flapping his tiny wings as everyone heads into the market. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_03",
+      "filename": "03_016s_red_tomatoes_peppers.mp4",
+      "type": "routine",
+      "keyframe": "KF_02",
+      "cast": [
+        "Mom",
+        "Dad",
+        "Magi",
+        "Ini",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "kf_02_red_aisle_hero.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Side 3/4 Glide",
+      "prompt": "Same characters, outfits, and setting from KF_02, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Side 3/4 glide down the bright red veggie aisle as Magi grabs two glossy red tomatoes from the wooden crate and playfully tosses them one-by-one into the shopping cart that Dad smoothly pushes alongside him. 4-8 seconds: Glide stays lively as Dad catches a playful bobbling tomato with a warm laugh, tiny Ini cheers clapping excitedly with Mom beside her, and Milo trots eagerly under the cart edge with tiny ankle-high bright-yellow duckling Pip (smaller than Milo) watching from the front basket. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Same characters, outfits, and setting from KF_02, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Side 3/4 glide down the bright red veggie aisle as Magi grabs two glossy red tomatoes from the wooden crate and playfully tosses them one-by-one into the shopping cart that Dad smoothly pushes alongside him. 4-8 seconds: Glide stays lively as Dad catches a playful bobbling tomato with a warm laugh, tiny Ini cheers clapping excitedly with Mom beside her, and Milo trots eagerly under the cart edge with tiny ankle-high bright-yellow duckling Pip (smaller than Milo) watching from the front basket. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_04",
+      "filename": "04_024s_red_pepper_crunch.mp4",
+      "type": "routine",
+      "keyframe": "KF_02",
+      "cast": [
+        "Mom",
+        "Dad",
+        "Magi",
+        "Ini",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "kf_02_red_aisle_hero.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Low-Angle Rise",
+      "prompt": "Same characters, outfits, and setting from KF_02, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Low-angle rise as Mom bends down smiling warmly and hands tiny toddler Ini a crisp red bell pepper strip; Ini takes a real happy crunch-bite, chewing with big delighted sparkling eyes and rosy smiling cheeks. 4-8 seconds: Camera rises dynamically as Magi gives a playful energetic mini rocket-jump beside Dad's rolling cart, throwing both arms up in joy while Mom claps and tiny ankle-high bright-yellow duckling Pip (smaller than Milo) hops excitedly next to Milo. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Same characters, outfits, and setting from KF_02, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Low-angle rise as Mom bends down smiling warmly and hands tiny toddler Ini a crisp red bell pepper strip; Ini takes a real happy crunch-bite, chewing with big delighted sparkling eyes and rosy smiling cheeks. 4-8 seconds: Camera rises dynamically as Magi gives a playful energetic mini rocket-jump beside Dad's rolling cart, throwing both arms up in joy while Mom claps and tiny ankle-high bright-yellow duckling Pip (smaller than Milo) hops excitedly next to Milo. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_05",
+      "filename": "05_032s_red_tomato_chase.mp4",
+      "type": "routine",
+      "keyframe": "KF_02",
+      "cast": [
+        "Mom",
+        "Dad",
+        "Magi",
+        "Ini",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "kf_02_red_aisle_hero.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Diagonal Left-to-Right Tracking",
+      "prompt": "Same characters, outfits, and setting from KF_02, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Diagonal left-to-right tracking as one stray glossy red tomato tumbles playfully off a low crate and rolls fast down the clean aisle floor; knee-high puppy Milo darts forward playfully chasing it while tiny ankle-high bright-yellow duckling Pip (smaller than Milo) waddle-runs fast right behind him. 4-8 seconds: Tracking follows as Magi gently scoops the tomato up with a big giggle and drops it safely into Dad's cart while Mom scoops tiny Ini into a joyful bounce-laugh. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Same characters, outfits, and setting from KF_02, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Diagonal left-to-right tracking as one stray glossy red tomato tumbles playfully off a low crate and rolls fast down the clean aisle floor; knee-high puppy Milo darts forward playfully chasing it while tiny ankle-high bright-yellow duckling Pip (smaller than Milo) waddle-runs fast right behind him. 4-8 seconds: Tracking follows as Magi gently scoops the tomato up with a big giggle and drops it safely into Dad's cart while Mom scoops tiny Ini into a joyful bounce-laugh. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_06",
+      "filename": "06_040s_chorus_orange_dance.mp4",
+      "type": "chorus_reusable",
+      "keyframe": "KF_03",
+      "cast": [
+        "Mom",
+        "Dad",
+        "Magi",
+        "Ini",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "kf_03_orange_yellow_aisle.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Side 3/4 Glide",
+      "prompt": "Same characters, outfits, and setting from KF_03, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. CLOSED-MOUTH WARM SMILES ONLY (NO singing, NO lip-syncing). 0-4 seconds: Side 3/4 glide moving briskly down the glowing orange-and-yellow aisle as Mom, Dad, Magi, and tiny Ini do an energetic side-step dance walking right beside the rolling cart\u2014swaying arms sky-high with joyful closed-mouth grins. 4-8 seconds: Glide keeps pacing forward as the whole family bounces lively from head to toes while Milo trots in a happy hop-step alongside and tiny ankle-high bright-yellow duckling Pip (smaller than Milo) bounces merrily on the moving cart rim with closed-mouth smiles. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Same characters, outfits, and setting from KF_03, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. CLOSED-MOUTH WARM SMILES ONLY (NO singing, NO lip-syncing). 0-4 seconds: Side 3/4 glide moving briskly down the glowing orange-and-yellow aisle as Mom, Dad, Magi, and tiny Ini do an energetic side-step dance walking right beside the rolling cart\u2014swaying arms sky-high with joyful closed-mouth grins. 4-8 seconds: Glide keeps pacing forward as the whole family bounces lively from head to toes while Milo trots in a happy hop-step alongside and tiny ankle-high bright-yellow duckling Pip (smaller than Milo) bounces merrily on the moving cart rim with closed-mouth smiles. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_07",
+      "filename": "07_048s_carrots_crunch.mp4",
+      "type": "routine",
+      "keyframe": "KF_03",
+      "cast": [
+        "Mom",
+        "Dad",
+        "Magi",
+        "Ini",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "kf_03_orange_yellow_aisle.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Tight Close-Up Pull-Back",
+      "prompt": "Same characters, outfits, and setting from KF_03, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Tight close-up pull-back starting on Magi and tiny Ini happily crunching crisp bright orange baby carrots with real joyful chewing reactions, crinkling their noses and beaming happily at Mom beside them. 4-8 seconds: Pull-back reveals Dad rolling the cart forward with a proud smile while Milo trots happily beside Ini sniffing curiously and tiny ankle-high bright-yellow duckling Pip (smaller than Milo) hops happily near the carrot wicker crate. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Same characters, outfits, and setting from KF_03, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Tight close-up pull-back starting on Magi and tiny Ini happily crunching crisp bright orange baby carrots with real joyful chewing reactions, crinkling their noses and beaming happily at Mom beside them. 4-8 seconds: Pull-back reveals Dad rolling the cart forward with a proud smile while Milo trots happily beside Ini sniffing curiously and tiny ankle-high bright-yellow duckling Pip (smaller than Milo) hops happily near the carrot wicker crate. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_08",
+      "filename": "08_056s_corn_telescope_laugh.mp4",
+      "type": "routine",
+      "keyframe": "KF_03",
+      "cast": [
+        "Mom",
+        "Dad",
+        "Magi",
+        "Ini",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "kf_03_orange_yellow_aisle.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Low-Angle Rise",
+      "prompt": "Same characters, outfits, and setting from KF_03, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Low-angle rise as Dad playfully lifts a bright golden yellow corn cob up to his eye like a goofy pirate telescope, peering across the produce aisle while Mom bursts into warm hearty laughter beside him. 4-8 seconds: Camera rises gently as Magi and tiny Ini copy Dad pretending their baby carrots are tiny telescopes, giggling brightly while Milo bounces playfully around their feet and tiny ankle-high bright-yellow duckling Pip (smaller than Milo) peeks up curiously from beside the corn basket. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Same characters, outfits, and setting from KF_03, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Low-angle rise as Dad playfully lifts a bright golden yellow corn cob up to his eye like a goofy pirate telescope, peering across the produce aisle while Mom bursts into warm hearty laughter beside him. 4-8 seconds: Camera rises gently as Magi and tiny Ini copy Dad pretending their baby carrots are tiny telescopes, giggling brightly while Milo bounces playfully around their feet and tiny ankle-high bright-yellow duckling Pip (smaller than Milo) peeks up curiously from beside the corn basket. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_09",
+      "filename": "09_064s_corn_peekaboo_jog.mp4",
+      "type": "routine",
+      "keyframe": "KF_03",
+      "cast": [
+        "Mom",
+        "Dad",
+        "Magi",
+        "Ini",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "kf_03_orange_yellow_aisle.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Wide Establishing Push-In",
+      "prompt": "Same characters, outfits, and setting from KF_03, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Wide establishing push-in as tiny Ini and Magi pop out playing cheerful peek-a-boo from behind the stacked yellow corn crates while Mom claps in delight. 4-8 seconds: Push-in stays energetic as Dad grabs the cart handle and everyone breaks into a quick joyful cart-push jog forward down the sunlit aisle, Milo sprinting happily ahead and tiny ankle-high bright-yellow duckling Pip (smaller than Milo) flapping cheerfully from the cart rim. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Same characters, outfits, and setting from KF_03, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Wide establishing push-in as tiny Ini and Magi pop out playing cheerful peek-a-boo from behind the stacked yellow corn crates while Mom claps in delight. 4-8 seconds: Push-in stays energetic as Dad grabs the cart handle and everyone breaks into a quick joyful cart-push jog forward down the sunlit aisle, Milo sprinting happily ahead and tiny ankle-high bright-yellow duckling Pip (smaller than Milo) flapping cheerfully from the cart rim. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_10",
+      "filename": "10_080s_pets_cart_tomato_nudge.mp4",
+      "type": "routine",
+      "keyframe": "KF_05",
+      "cast": [
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "kf_05_pet_closeup_cart.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Pet-Level Upward Tilt",
+      "prompt": "Same characters, outfits, and setting from KF_05 inside and on top of the rainbow veggie cart, colorful bokeh market shelves behind them, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Pet-level upward tilt as tiny ankle-high bright-yellow duckling Pip (smaller than Milo) actively hops playfully back and forth across the red tomatoes, orange carrots, yellow corn, and green broccoli inside the cart basket. 4-8 seconds: Tilt lifts gently as one glossy red tomato rolls toward the edge and spotted puppy Milo quickly nudges it playfully right back inside with his cute wet nose, wagging happily while Pip does a proud little wing spin. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Same characters, outfits, and setting from KF_05 inside and on top of the rainbow veggie cart, colorful bokeh market shelves behind them, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Pet-level upward tilt as tiny ankle-high bright-yellow duckling Pip (smaller than Milo) actively hops playfully back and forth across the red tomatoes, orange carrots, yellow corn, and green broccoli inside the cart basket. 4-8 seconds: Tilt lifts gently as one glossy red tomato rolls toward the edge and spotted puppy Milo quickly nudges it playfully right back inside with his cute wet nose, wagging happily while Pip does a proud little wing spin. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_11",
+      "filename": "11_088s_broccoli_hide_and_seek.mp4",
+      "type": "routine",
+      "keyframe": "KF_04",
+      "cast": [
+        "Mom",
+        "Dad",
+        "Magi",
+        "Ini",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "kf_04_green_purple_aisle.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Wide Establishing Push-In",
+      "prompt": "Same characters, outfits, and setting from KF_04, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Wide establishing push-in down the lush green-and-purple aisle as Magi and tiny Ini play joyful hide-and-seek, ducking down and suddenly peeking out giggling from opposite sides of the oversized green broccoli 'trees'. 4-8 seconds: Push-in stays playful as Mom and Dad laugh walking slowly forward with the rolling cart, Milo trots curiously sniffing behind the broccoli crate, and tiny ankle-high bright-yellow duckling Pip (smaller than Milo) pops his head up happily from beside the green stems. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Same characters, outfits, and setting from KF_04, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Wide establishing push-in down the lush green-and-purple aisle as Magi and tiny Ini play joyful hide-and-seek, ducking down and suddenly peeking out giggling from opposite sides of the oversized green broccoli 'trees'. 4-8 seconds: Push-in stays playful as Mom and Dad laugh walking slowly forward with the rolling cart, Milo trots curiously sniffing behind the broccoli crate, and tiny ankle-high bright-yellow duckling Pip (smaller than Milo) pops his head up happily from beside the green stems. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_12",
+      "filename": "12_096s_purple_eggplant_lift.mp4",
+      "type": "routine",
+      "keyframe": "KF_04",
+      "cast": [
+        "Mom",
+        "Dad",
+        "Magi",
+        "Ini",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "kf_04_green_purple_aisle.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Side 3/4 Glide",
+      "prompt": "Same characters, outfits, and setting from KF_04, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Side 3/4 glide as Dad gently lifts tiny giggling Ini up in his arms so she can proudly reach down and drop one shiny glossy purple eggplant right into the woven basket Mom holds out smiling. 4-8 seconds: Glide flows warmly as Magi claps cheerfully and puts a second broccoli bunch into the cart while puppy Milo trots in a playful energetic circle around Mom and Dad's legs and tiny ankle-high bright-yellow duckling Pip (smaller than Milo) hops happily in excitement. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Same characters, outfits, and setting from KF_04, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Side 3/4 glide as Dad gently lifts tiny giggling Ini up in his arms so she can proudly reach down and drop one shiny glossy purple eggplant right into the woven basket Mom holds out smiling. 4-8 seconds: Glide flows warmly as Magi claps cheerfully and puts a second broccoli bunch into the cart while puppy Milo trots in a playful energetic circle around Mom and Dad's legs and tiny ankle-high bright-yellow duckling Pip (smaller than Milo) hops happily in excitement. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_13",
+      "filename": "13_104s_green_aisle_circle_play.mp4",
+      "type": "routine",
+      "keyframe": "KF_04",
+      "cast": [
+        "Mom",
+        "Dad",
+        "Magi",
+        "Ini",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "kf_04_green_purple_aisle.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Diagonal Left-to-Right Tracking",
+      "prompt": "Same characters, outfits, and setting from KF_04, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Diagonal left-to-right tracking as Magi jogs playfully forward carrying a green broccoli floret like a funny mini microphone while Mom carries the woven basket smiling and Dad sets tiny Ini gently on her feet to skip beside him. 4-8 seconds: Tracking follows smoothly as Milo playfully circles right around the moving family wagging fast and tiny ankle-high bright-yellow duckling Pip (smaller than Milo) scurries eagerly alongside keeping up with cheerful wing flaps. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Same characters, outfits, and setting from KF_04, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Diagonal left-to-right tracking as Magi jogs playfully forward carrying a green broccoli floret like a funny mini microphone while Mom carries the woven basket smiling and Dad sets tiny Ini gently on her feet to skip beside him. 4-8 seconds: Tracking follows smoothly as Milo playfully circles right around the moving family wagging fast and tiny ankle-high bright-yellow duckling Pip (smaller than Milo) scurries eagerly alongside keeping up with cheerful wing flaps. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_14",
+      "filename": "14_112s_chorus_green_dance.mp4",
+      "type": "chorus_reusable",
+      "keyframe": "KF_04",
+      "cast": [
+        "Mom",
+        "Dad",
+        "Magi",
+        "Ini",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "kf_04_green_purple_aisle.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Low-Angle Rise",
+      "prompt": "Same characters, outfits, and setting from KF_04, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. CLOSED-MOUTH WARM SMILES ONLY (NO singing, NO lip-syncing). 0-4 seconds: Low-angle rise as the whole family\u2014Mom, Dad, Magi, and tiny Ini\u2014perform a high-energy bouncing hop-dance moving steadily forward down the green-and-purple aisle past the broccoli trees, arms swinging up and down with huge cheerful closed-mouth smiles. 4-8 seconds: Camera rises brightly as Milo bounds alongside in joyful rhythm and tiny ankle-high bright-yellow duckling Pip (smaller than Milo) hops happily keeping pace right next to Ini's shoes, all smiling warmly with closed mouths. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Same characters, outfits, and setting from KF_04, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. CLOSED-MOUTH WARM SMILES ONLY (NO singing, NO lip-syncing). 0-4 seconds: Low-angle rise as the whole family\u2014Mom, Dad, Magi, and tiny Ini\u2014perform a high-energy bouncing hop-dance moving steadily forward down the green-and-purple aisle past the broccoli trees, arms swinging up and down with huge cheerful closed-mouth smiles. 4-8 seconds: Camera rises brightly as Milo bounds alongside in joyful rhythm and tiny ankle-high bright-yellow duckling Pip (smaller than Milo) hops happily keeping pace right next to Ini's shoes, all smiling warmly with closed mouths. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_15",
+      "filename": "15_120s_pets_moving_cart_bounce.mp4",
+      "type": "routine",
+      "keyframe": "KF_05",
+      "cast": [
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "kf_05_pet_closeup_cart.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Tight Close-Up Pull-Back",
+      "prompt": "Same characters, outfits, and setting from KF_05, colorful market shelves rolling gently past in soft bokeh behind the moving cart, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Tight dynamic close-up pull-back on the front wire rim of the smoothly rolling rainbow veggie cart as tiny ankle-high bright-yellow duckling Pip (smaller than Milo) and spotted puppy Milo actively balance and bounce happily together right beside the colorful veggies. 4-8 seconds: Pull-back holds energetic momentum as Milo's floppy ears bounce up and down to the rolling beat and Pip playfully spreads both wings like a joyful tiny surfer riding the moving rainbow cart. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Same characters, outfits, and setting from KF_05, colorful market shelves rolling gently past in soft bokeh behind the moving cart, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Tight dynamic close-up pull-back on the front wire rim of the smoothly rolling rainbow veggie cart as tiny ankle-high bright-yellow duckling Pip (smaller than Milo) and spotted puppy Milo actively balance and bounce happily together right beside the colorful veggies. 4-8 seconds: Pull-back holds energetic momentum as Milo's floppy ears bounce up and down to the rolling beat and Pip playfully spreads both wings like a joyful tiny surfer riding the moving rainbow cart. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_16",
+      "filename": "16_128s_rainbow_cart_exit_walk.mp4",
+      "type": "finale",
+      "keyframe": "KF_06",
+      "cast": [
+        "Mom",
+        "Dad",
+        "Magi",
+        "Ini",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "kf_06_market_checkout_rainbow.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Side 3/4 Glide",
+      "prompt": "Same characters, outfits, and setting from KF_06 with the packed rainbow veggie cart rolling toward the sunlit arched market exit doors and clean open sunlit golden sky on the upper-right, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Side 3/4 glide as Dad pushes the overflowing rainbow veggie cart smoothly forward toward the golden exit light while Mom and Magi walk briskly beside it happily munching crisp veggie snack sticks. 4-8 seconds: Glide flows warmly as tiny Ini skips happily munching a small baby carrot slice while Milo trots excitedly ahead and tiny ankle-high bright-yellow duckling Pip (smaller than Milo) jogs joyfully beside him. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Same characters, outfits, and setting from KF_06 with the packed rainbow veggie cart rolling toward the sunlit arched market exit doors and clean open sunlit golden sky on the upper-right, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Side 3/4 glide as Dad pushes the overflowing rainbow veggie cart smoothly forward toward the golden exit light while Mom and Magi walk briskly beside it happily munching crisp veggie snack sticks. 4-8 seconds: Glide flows warmly as tiny Ini skips happily munching a small baby carrot slice while Milo trots excitedly ahead and tiny ankle-high bright-yellow duckling Pip (smaller than Milo) jogs joyfully beside him. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_17",
+      "filename": "17_136s_finale_moving_highfives.mp4",
+      "type": "finale",
+      "keyframe": "KF_06",
+      "cast": [
+        "Mom",
+        "Dad",
+        "Magi",
+        "Ini",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "kf_06_market_checkout_rainbow.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Wide Establishing Push-In",
+      "prompt": "Same characters, outfits, and setting from KF_06 with the packed rainbow veggie cart rolling toward the sunlit exit doors and clean open sunlit sky on the upper-right, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Wide establishing push-in as the family strides cheerfully together toward the sunlit doorway, exchanging big moving high-fives\u2014Magi high-fiving Dad while tiny Ini stretches up to high-five Mom with delighted beaming smiles. 4-8 seconds: Push-in stays dynamic as Milo leaps playfully alongside barking happily and tiny ankle-high bright-yellow duckling Pip (smaller than Milo) flaps his tiny wings fluttering joyfully next to the rolling cart wheels. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Same characters, outfits, and setting from KF_06 with the packed rainbow veggie cart rolling toward the sunlit exit doors and clean open sunlit sky on the upper-right, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Wide establishing push-in as the family strides cheerfully together toward the sunlit doorway, exchanging big moving high-fives\u2014Magi high-fiving Dad while tiny Ini stretches up to high-five Mom with delighted beaming smiles. 4-8 seconds: Push-in stays dynamic as Milo leaps playfully alongside barking happily and tiny ankle-high bright-yellow duckling Pip (smaller than Milo) flaps his tiny wings fluttering joyfully next to the rolling cart wheels. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_18",
+      "filename": "18_152s_thanks_shopping_jog.mp4",
+      "type": "finale",
+      "keyframe": "KF_06",
+      "cast": [
+        "Mom",
+        "Dad",
+        "Magi",
+        "Ini",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "kf_06_market_checkout_rainbow.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Diagonal Left-to-Right Tracking",
+      "prompt": "Same characters, outfits, and setting from KF_06 with the packed rainbow veggie cart moving steadily toward the sunlit arched market exit and clean open sunlit sky on the upper-right, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Diagonal left-to-right tracking as Magi turns slightly walking forward giving Mom and Dad a big grateful hug-squeeze around the waist while Mom smiles down warmly pushing the cart alongside Dad. 4-8 seconds: Tracking follows smoothly as tiny Ini skips ahead happily waving toward the sunny doorway while Milo and tiny ankle-high bright-yellow duckling Pip (smaller than Milo) jog excitedly side by side toward the golden sunlight. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Same characters, outfits, and setting from KF_06 with the packed rainbow veggie cart moving steadily toward the sunlit arched market exit and clean open sunlit sky on the upper-right, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Diagonal left-to-right tracking as Magi turns slightly walking forward giving Mom and Dad a big grateful hug-squeeze around the waist while Mom smiles down warmly pushing the cart alongside Dad. 4-8 seconds: Tracking follows smoothly as tiny Ini skips ahead happily waving toward the sunny doorway while Milo and tiny ankle-high bright-yellow duckling Pip (smaller than Milo) jog excitedly side by side toward the golden sunlight. No text, no labels, no logos, no watermarks."
+    },
+    {
+      "id": "CLIP_19",
+      "filename": "19_160s_outro_goodbye_wave.mp4",
+      "type": "outro",
+      "keyframe": "KF_06",
+      "cast": [
+        "Mom",
+        "Dad",
+        "Magi",
+        "Ini",
+        "Milo",
+        "Pip"
+      ],
+      "ingredients": [
+        "kf_06_market_checkout_rainbow.png"
+      ],
+      "target_duration_sec": 8,
+      "camera_move": "Serene Outro Pull-Back",
+      "prompt": "Same characters, outfits, and setting from KF_06 with clean open sunlit golden sky reserved on the upper-right for the ending card, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Serene outro pull-back in warm late-afternoon golden light as Mom, Dad, Magi, and tiny Ini gently roll the packed rainbow veggie cart toward the sunlit exit doors, then turn back over their shoulders together with warm glowing smiles. 4-8 seconds: Pull-back continues slowly as Mom, Dad, Magi, and Ini wave big friendly goodbyes toward the camera while knee-high puppy Milo wags happily and tiny ankle-high bright-yellow duckling Pip (smaller than Milo) waves one tiny yellow wing cheerfully beside them. No text, no labels, no logos, no watermarks.",
+      "expanded_prompt": "Same characters, outfits, and setting from KF_06 with clean open sunlit golden sky reserved on the upper-right for the ending card, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. 0-4 seconds: Serene outro pull-back in warm late-afternoon golden light as Mom, Dad, Magi, and tiny Ini gently roll the packed rainbow veggie cart toward the sunlit exit doors, then turn back over their shoulders together with warm glowing smiles. 4-8 seconds: Pull-back continues slowly as Mom, Dad, Magi, and Ini wave big friendly goodbyes toward the camera while knee-high puppy Milo wags happily and tiny ankle-high bright-yellow duckling Pip (smaller than Milo) waves one tiny yellow wing cheerfully beside them. No text, no labels, no logos, no watermarks."
+    }
+  ],
+  "timeline_slots": [
+    {
+      "slot": 1,
+      "start": 0.0,
+      "end": 8.0,
+      "clip_id": "CLIP_01",
+      "label": "Intro - Welcome to the Market"
+    },
+    {
+      "slot": 2,
+      "start": 8.0,
+      "end": 16.0,
+      "clip_id": "CLIP_02",
+      "label": "Intro - Let's Find Rainbow Veggies"
+    },
+    {
+      "slot": 3,
+      "start": 16.0,
+      "end": 24.0,
+      "clip_id": "CLIP_03",
+      "label": "Verse 1 - Red Tomatoes into Cart"
+    },
+    {
+      "slot": 4,
+      "start": 24.0,
+      "end": 32.0,
+      "clip_id": "CLIP_04",
+      "label": "Verse 1 - Pepper Crunch & Rocket Jump"
+    },
+    {
+      "slot": 5,
+      "start": 32.0,
+      "end": 40.0,
+      "clip_id": "CLIP_05",
+      "label": "Pre-Chorus 1 - Rolling Tomato Chase"
+    },
+    {
+      "slot": 6,
+      "start": 40.0,
+      "end": 48.0,
+      "clip_id": "CLIP_06",
+      "label": "Chorus 1 - Eating the Rainbow"
+    },
+    {
+      "slot": 7,
+      "start": 48.0,
+      "end": 56.0,
+      "clip_id": "CLIP_07",
+      "label": "Verse 2 - Baby Carrot Crunch"
+    },
+    {
+      "slot": 8,
+      "start": 56.0,
+      "end": 64.0,
+      "clip_id": "CLIP_08",
+      "label": "Verse 2 - Corn Cob Telescope"
+    },
+    {
+      "slot": 9,
+      "start": 64.0,
+      "end": 72.0,
+      "clip_id": "CLIP_09",
+      "label": "Pre-Chorus 2 - Corn Peek-a-Boo & Jog"
+    },
+    {
+      "slot": 10,
+      "start": 72.0,
+      "end": 80.0,
+      "clip_id": "CLIP_06",
+      "label": "Chorus 2 - Eating the Rainbow",
+      "zoom": 1.08,
+      "hflip": true
+    },
+    {
+      "slot": 11,
+      "start": 80.0,
+      "end": 88.0,
+      "clip_id": "CLIP_10",
+      "label": "Instrumental Break - Milo & Pip Cart"
+    },
+    {
+      "slot": 12,
+      "start": 88.0,
+      "end": 96.0,
+      "clip_id": "CLIP_11",
+      "label": "Verse 3 - Broccoli Hide-and-Seek"
+    },
+    {
+      "slot": 13,
+      "start": 96.0,
+      "end": 104.0,
+      "clip_id": "CLIP_12",
+      "label": "Verse 3 - Purple Eggplant Basket Lift"
+    },
+    {
+      "slot": 14,
+      "start": 104.0,
+      "end": 112.0,
+      "clip_id": "CLIP_13",
+      "label": "Pre-Chorus 3 - Green Aisle Circle Play"
+    },
+    {
+      "slot": 15,
+      "start": 112.0,
+      "end": 120.0,
+      "clip_id": "CLIP_14",
+      "label": "Chorus 3 - Eating the Rainbow"
+    },
+    {
+      "slot": 16,
+      "start": 120.0,
+      "end": 128.0,
+      "clip_id": "CLIP_15",
+      "label": "Verse 4 - Moving Rainbow Cart Bounce"
+    },
+    {
+      "slot": 17,
+      "start": 128.0,
+      "end": 136.0,
+      "clip_id": "CLIP_16",
+      "label": "Verse 4 - Exit Walk & Veggie Snacks"
+    },
+    {
+      "slot": 18,
+      "start": 136.0,
+      "end": 144.0,
+      "clip_id": "CLIP_17",
+      "label": "Pre-Chorus 4 - Moving High-Fives"
+    },
+    {
+      "slot": 19,
+      "start": 144.0,
+      "end": 152.0,
+      "clip_id": "CLIP_14",
+      "label": "Chorus 4 - Eating the Rainbow",
+      "zoom": 1.08,
+      "hflip": true
+    },
+    {
+      "slot": 20,
+      "start": 152.0,
+      "end": 160.0,
+      "clip_id": "CLIP_18",
+      "label": "Finale - Thanks for the Trip"
+    },
+    {
+      "slot": 21,
+      "start": 160.0,
+      "end": 171.31,
+      "clip_id": "CLIP_19",
+      "label": "Outro - Bye-Bye Market Wave"
+    }
+  ]
+}
