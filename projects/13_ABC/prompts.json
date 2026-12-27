@@ -5,7 +5,7 @@
   "fps": 30,
   "total_duration_sec": 350.1,
   "generation_mode": "Veo 3.1 - Fast (8s, Frames to Video Start Frame, 1080p Upscaled)",
-  "estimated_total_credits": 290,
+  "estimated_total_credits": 360,
   "audio_file": "projects/13_ABC/audio/ABC_Song.mp3",
   "keyframes": [
     {
@@ -236,6 +236,25 @@
       "camera_move": "Diagonal Left-to-Right Tracking",
       "prompt": "0-4 seconds: On the sunny picnic blanket, Magi lifts one shiny red apple cleanly from the wicker basket with his right hand and smiles taking a cute pretend bite while tiny toddler Ini claps delightedly. 4-8 seconds: The big striped beach ball gently bounces twice beside the blanket as puppy Milo nudges it playfully with his nose and tiny ankle-high yellow duckling Pip waddles excitedly watching it roll. Clean open grass corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_02\u2014no duplicate characters, no extra people or extra pets.",
       "expanded_prompt": "0-4 seconds: On the sunny picnic blanket, Magi lifts one shiny red apple cleanly from the wicker basket with his right hand and smiles taking a cute pretend bite while tiny toddler Ini claps delightedly. 4-8 seconds: The big striped beach ball gently bounces twice beside the blanket as puppy Milo nudges it playfully with his nose and tiny ankle-high yellow duckling Pip waddles excitedly watching it roll. Clean open grass corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_02\u2014no duplicate characters, no extra people or extra pets."
+    },
+    {
+      "id": "C03b",
+      "filename": "03b_023s_b_ball_bounce_gag.mp4",
+      "keyframe": "KF_02",
+      "ingredients": [
+        "kf2.png"
+      ],
+      "cast": [
+        "Magi",
+        "Ini",
+        "Milo",
+        "Pip"
+      ],
+      "type": "routine",
+      "target_duration_sec": 8,
+      "camera_move": "Low-Angle Rise",
+      "prompt": "0-4 seconds: On the sunny picnic blanket, the big striped beach ball bounces cheerfully right in front of tiny ankle-high yellow duckling Pip, who playfully hops on top for a silly wobbly balance attempt before gently tumbling onto the soft grass. 4-8 seconds: Magi and tiny toddler Ini burst into delighted giggles clapping their hands while puppy Milo gently boops the rolling ball back with his nose and Pip pops up flapping proudly. Clean open grass corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_02\u2014no duplicate characters, no extra people or extra pets.",
+      "expanded_prompt": "0-4 seconds: On the sunny picnic blanket, the big striped beach ball bounces cheerfully right in front of tiny ankle-high yellow duckling Pip, who playfully hops on top for a silly wobbly balance attempt before gently tumbling onto the soft grass. 4-8 seconds: Magi and tiny toddler Ini burst into delighted giggles clapping their hands while puppy Milo gently boops the rolling ball back with his nose and Pip pops up flapping proudly. Clean open grass corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_02\u2014no duplicate characters, no extra people or extra pets."
     },
     {
       "id": "C04",
@@ -529,6 +548,25 @@
       "expanded_prompt": "0-4 seconds: Zoe lifts one bright round orange from the wicker crate spinning it gently in her palms with a happy grin as Magi and tiny toddler Ini trace a big round circle in the air with their fingers. 4-8 seconds: The cheerful green-and-red cartoon parrot on the wooden stand flaps its wings playfully nodding its head as if chatting, making Ini giggle and tiny ankle-high yellow duckling Pip chirp back playfully. Clean grass corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_05\u2014no duplicate characters, no extra people or extra pets."
     },
     {
+      "id": "C16b",
+      "filename": "16b_199s_p_parrot_quack_gag.mp4",
+      "keyframe": "KF_05",
+      "ingredients": [
+        "kf5.png"
+      ],
+      "cast": [
+        "Magi",
+        "Ini",
+        "Zoe",
+        "Pip"
+      ],
+      "type": "routine",
+      "target_duration_sec": 8,
+      "camera_move": "Pet-Level Upward Tilt",
+      "prompt": "0-4 seconds: Camera tilts up from tiny ankle-high yellow duckling Pip doing a proud silly wing-flap quack to the colorful green-and-red cartoon parrot perched on the wooden stand puffing its chest and hilariously mimicking the duckling with bobbing feathers. 4-8 seconds: Magi, Zoe, and tiny toddler Ini burst out laughing covering their grinning mouths in playful surprise as the parrot gives a cheeky little head tilt and waves one wing. Clean sunlit grass corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_05\u2014no duplicate characters, no extra people or extra pets.",
+      "expanded_prompt": "0-4 seconds: Camera tilts up from tiny ankle-high yellow duckling Pip doing a proud silly wing-flap quack to the colorful green-and-red cartoon parrot perched on the wooden stand puffing its chest and hilariously mimicking the duckling with bobbing feathers. 4-8 seconds: Magi, Zoe, and tiny toddler Ini burst out laughing covering their grinning mouths in playful surprise as the parrot gives a cheeky little head tilt and waves one wing. Clean sunlit grass corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_05\u2014no duplicate characters, no extra people or extra pets."
+    },
+    {
       "id": "C17",
       "filename": "17_206s_q_queen_r_rabbit.mp4",
       "keyframe": "KF_06",
@@ -546,6 +584,25 @@
       "camera_move": "Low-Angle Rise",
       "prompt": "0-4 seconds: In the sunlit storybook meadow, Teacher adjusts her shiny gold paper crown with a graceful royal bow while tiny toddler Ini beams proudly in her miniature tiara giving a cute little royal wave beside teddy bear Barnaby. 4-8 seconds: Fluffy bunny Tilly hops joyfully in a soft circle around the pink tulips twitching her long ears playfully before pausing with a cozy gentle yawn and happy smile. Clean meadow corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_06\u2014no duplicate characters, no extra people or extra pets.",
       "expanded_prompt": "0-4 seconds: In the sunlit storybook meadow, Teacher adjusts her shiny gold paper crown with a graceful royal bow while tiny toddler Ini beams proudly in her miniature tiara giving a cute little royal wave beside teddy bear Barnaby. 4-8 seconds: Fluffy bunny Tilly hops joyfully in a soft circle around the pink tulips twitching her long ears playfully before pausing with a cozy gentle yawn and happy smile. Clean meadow corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_06\u2014no duplicate characters, no extra people or extra pets."
+    },
+    {
+      "id": "C17b",
+      "filename": "17b_211s_r_rabbit_hop_gag.mp4",
+      "keyframe": "KF_06",
+      "ingredients": [
+        "kf6.png"
+      ],
+      "cast": [
+        "Teacher",
+        "Ini",
+        "Barnaby",
+        "Tilly"
+      ],
+      "type": "routine",
+      "target_duration_sec": 8,
+      "camera_move": "Diagonal Left-to-Right Tracking",
+      "prompt": "0-4 seconds: In the sunlit storybook meadow, fluffy bunny Tilly springs forward in three bouncy giant rabbit hops around the pink tulips twitching her long ears playfully while tiny toddler Ini hops happily mimicking her. 4-8 seconds: Waist-high plush bear Barnaby tries a silly chubby hop too and gently plops onto his fuzzy bottom in the soft clover with surprised blinking eyes, making Teacher and Ini giggle warmly clapping. Clean meadow corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_06\u2014no duplicate characters, no extra people or extra pets.",
+      "expanded_prompt": "0-4 seconds: In the sunlit storybook meadow, fluffy bunny Tilly springs forward in three bouncy giant rabbit hops around the pink tulips twitching her long ears playfully while tiny toddler Ini hops happily mimicking her. 4-8 seconds: Waist-high plush bear Barnaby tries a silly chubby hop too and gently plops onto his fuzzy bottom in the soft clover with surprised blinking eyes, making Teacher and Ini giggle warmly clapping. Clean meadow corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_06\u2014no duplicate characters, no extra people or extra pets."
     },
     {
       "id": "C18",
@@ -567,6 +624,25 @@
       "expanded_prompt": "0-4 seconds: CLOSED-MOUTH WARM SMILES ONLY (NO singing, NO lip-syncing). In the storybook meadow corner, Teacher, tiny toddler Ini, plush bear Barnaby, and bunny Tilly sway happily side to side clapping softly in steady joyful rhythm looking directly at the camera. 4-8 seconds: Barnaby does a cuddly waist-level wiggle, Tilly performs two soft joyful bunny hops, and Teacher and Ini blow cheerful gentle waves toward the lens. Keep home spots clear, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_06\u2014no duplicate characters, no extra people or extra pets."
     },
     {
+      "id": "C18b",
+      "filename": "18b_225s_chorus_bunny_bounce.mp4",
+      "keyframe": "KF_06",
+      "ingredients": [
+        "kf6.png"
+      ],
+      "cast": [
+        "Teacher",
+        "Ini",
+        "Barnaby",
+        "Tilly"
+      ],
+      "type": "chorus_reusable",
+      "target_duration_sec": 8,
+      "camera_move": "Pet-Level Upward Tilt",
+      "prompt": "0-4 seconds: CLOSED-MOUTH WARM SMILES ONLY (NO singing, NO lip-syncing). Energetic joyful storybook bounce in place: Teacher and tiny toddler Ini make cute bunny-ear hands above their heads wiggling happily left and right looking straight at the camera. 4-8 seconds: Plush bear Barnaby does a bouncy belly wiggle with raised paws, bunny Tilly performs two crisp joyful spins, and everyone finishes with playful thumbs-up smiles. Keep home spots clear, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_06\u2014no duplicate characters, no extra people or extra pets.",
+      "expanded_prompt": "0-4 seconds: CLOSED-MOUTH WARM SMILES ONLY (NO singing, NO lip-syncing). Energetic joyful storybook bounce in place: Teacher and tiny toddler Ini make cute bunny-ear hands above their heads wiggling happily left and right looking straight at the camera. 4-8 seconds: Plush bear Barnaby does a bouncy belly wiggle with raised paws, bunny Tilly performs two crisp joyful spins, and everyone finishes with playful thumbs-up smiles. Keep home spots clear, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_06\u2014no duplicate characters, no extra people or extra pets."
+    },
+    {
       "id": "C19",
       "filename": "19_233s_s_sun_t_train.mp4",
       "keyframe": "KF_07",
@@ -584,6 +660,25 @@
       "camera_move": "Wide Establishing Push-In",
       "prompt": "0-4 seconds: On the sunny toy-railway lawn, Magi and Aarav point enthusiastically up toward the bright beaming cartoon sun in the blue sky shielding their grinning eyes playfully. 4-8 seconds: The colorful wooden toy train glides smoothly along the curved track around the lawn while Magi and Aarav pump their arms like train wheels going choo-choo, puppy Milo trots happily beside the track, and tiny ankle-high yellow duckling Pip waddles cheering. Clean lawn corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_07\u2014no duplicate characters, no extra people or extra pets.",
       "expanded_prompt": "0-4 seconds: On the sunny toy-railway lawn, Magi and Aarav point enthusiastically up toward the bright beaming cartoon sun in the blue sky shielding their grinning eyes playfully. 4-8 seconds: The colorful wooden toy train glides smoothly along the curved track around the lawn while Magi and Aarav pump their arms like train wheels going choo-choo, puppy Milo trots happily beside the track, and tiny ankle-high yellow duckling Pip waddles cheering. Clean lawn corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_07\u2014no duplicate characters, no extra people or extra pets."
+    },
+    {
+      "id": "C19b",
+      "filename": "19b_237s_t_train_choochoo.mp4",
+      "keyframe": "KF_07",
+      "ingredients": [
+        "kf7.png"
+      ],
+      "cast": [
+        "Magi",
+        "Aarav",
+        "Milo",
+        "Pip"
+      ],
+      "type": "routine",
+      "target_duration_sec": 8,
+      "camera_move": "Side 3/4 Glide",
+      "prompt": "0-4 seconds: On the sunny toy-railway lawn, Magi and Aarav puff their cheeks playfully pulling an imaginary train whistle cord twice while pumping both elbows like speeding train wheels beside the chugging wooden toy train. 4-8 seconds: Tiny ankle-high yellow duckling Pip waddles in a funny tiny parade behind puppy Milo tilting his beak proudly as both boys burst into cheerful giggles waving at the passing toy engine. Clean lawn corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_07\u2014no duplicate characters, no extra people or extra pets.",
+      "expanded_prompt": "0-4 seconds: On the sunny toy-railway lawn, Magi and Aarav puff their cheeks playfully pulling an imaginary train whistle cord twice while pumping both elbows like speeding train wheels beside the chugging wooden toy train. 4-8 seconds: Tiny ankle-high yellow duckling Pip waddles in a funny tiny parade behind puppy Milo tilting his beak proudly as both boys burst into cheerful giggles waving at the passing toy engine. Clean lawn corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_07\u2014no duplicate characters, no extra people or extra pets."
     },
     {
       "id": "C20",
@@ -605,6 +700,25 @@
       "expanded_prompt": "0-4 seconds: Magi pops open a cheerful bright rainbow umbrella holding it proudly over Aarav and tiny ankle-high yellow duckling Pip as a few sparkling playful cartoon raindrops twinkle briefly above the umbrella canopy. 4-8 seconds: The cute rounded pastel-yellow toy van rolls smoothly forward along the garden path behind them as puppy Milo wags happily and both boys wave cheerfully pretending to steer tiny steering wheels. Clean lawn corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_07\u2014no duplicate characters, no extra people or extra pets."
     },
     {
+      "id": "C20b",
+      "filename": "20b_249s_v_van_beep_gag.mp4",
+      "keyframe": "KF_07",
+      "ingredients": [
+        "kf7.png"
+      ],
+      "cast": [
+        "Magi",
+        "Aarav",
+        "Milo",
+        "Pip"
+      ],
+      "type": "routine",
+      "target_duration_sec": 8,
+      "camera_move": "Low-Angle Rise",
+      "prompt": "0-4 seconds: The cheerful pastel-yellow toy van rolls smoothly forward along the garden path as Magi and Aarav playfully steer pretend steering wheels and lean left-right together in synchronized bumpy-road fun. 4-8 seconds: Aarav taps a pretend honk-honk horn in the air, puppy Milo jumps up with floppy ears bouncing happily, and tiny ankle-high yellow duckling Pip hops slightly startled then giggles flapping his wings. Clean lawn corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_07\u2014no duplicate characters, no extra people or extra pets.",
+      "expanded_prompt": "0-4 seconds: The cheerful pastel-yellow toy van rolls smoothly forward along the garden path as Magi and Aarav playfully steer pretend steering wheels and lean left-right together in synchronized bumpy-road fun. 4-8 seconds: Aarav taps a pretend honk-honk horn in the air, puppy Milo jumps up with floppy ears bouncing happily, and tiny ankle-high yellow duckling Pip hops slightly startled then giggles flapping his wings. Clean lawn corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_07\u2014no duplicate characters, no extra people or extra pets."
+    },
+    {
       "id": "C21",
       "filename": "21_254s_w_watch_x_xylophone.mp4",
       "keyframe": "KF_08",
@@ -622,6 +736,25 @@
       "camera_move": "Side 3/4 Glide",
       "prompt": "0-4 seconds: Inside the bright sunny music gazebo, Teacher raises her left wrist smiling warmly tapping her colorful oversized toy wristwatch twice while tiny toddler Ini peeks closely giggling in curiosity. 4-8 seconds: Magi happily taps bright rainbow bars on the wooden xylophone with two colorful wooden mallets in rhythmic motion while Ini claps along and puppy Milo bobs his spotted head playfully to the tune. Clean deck corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_08\u2014no duplicate characters, no extra people or extra pets.",
       "expanded_prompt": "0-4 seconds: Inside the bright sunny music gazebo, Teacher raises her left wrist smiling warmly tapping her colorful oversized toy wristwatch twice while tiny toddler Ini peeks closely giggling in curiosity. 4-8 seconds: Magi happily taps bright rainbow bars on the wooden xylophone with two colorful wooden mallets in rhythmic motion while Ini claps along and puppy Milo bobs his spotted head playfully to the tune. Clean deck corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_08\u2014no duplicate characters, no extra people or extra pets."
+    },
+    {
+      "id": "C21b",
+      "filename": "21b_260s_x_xylophone_silly.mp4",
+      "keyframe": "KF_08",
+      "ingredients": [
+        "kf8.png"
+      ],
+      "cast": [
+        "Teacher",
+        "Magi",
+        "Ini",
+        "Milo"
+      ],
+      "type": "routine",
+      "target_duration_sec": 8,
+      "camera_move": "Pet-Level Upward Tilt",
+      "prompt": "0-4 seconds: Camera tilts up from smiling puppy Milo tilting his floppy ears way sideways to Magi playing a speedy playful zigzag run across the rainbow wooden xylophone bars with colorful mallets. 4-8 seconds: Tiny toddler Ini bounces eagerly trying one giant proud mallet tap straight on the biggest bar, making Milo give a silly happy nose wiggle and Teacher clap laughing with sparkling eyes. Clean deck corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_08\u2014no duplicate characters, no extra people or extra pets.",
+      "expanded_prompt": "0-4 seconds: Camera tilts up from smiling puppy Milo tilting his floppy ears way sideways to Magi playing a speedy playful zigzag run across the rainbow wooden xylophone bars with colorful mallets. 4-8 seconds: Tiny toddler Ini bounces eagerly trying one giant proud mallet tap straight on the biggest bar, making Milo give a silly happy nose wiggle and Teacher clap laughing with sparkling eyes. Clean deck corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_08\u2014no duplicate characters, no extra people or extra pets."
     },
     {
       "id": "C22",
@@ -756,6 +889,11 @@
     {
       "clip_id": "C03",
       "start": 17.38,
+      "end": 22.5
+    },
+    {
+      "clip_id": "C03b",
+      "start": 22.5,
       "end": 27.76
     },
     {
@@ -810,7 +948,7 @@
       "zoom": 1.08
     },
     {
-      "clip_id": "C07",
+      "clip_id": "C18b",
       "start": 103.67,
       "end": 111.36,
       "hflip": true
@@ -851,10 +989,10 @@
       "zoom": 1.06
     },
     {
-      "clip_id": "C06",
+      "clip_id": "C18b",
       "start": 159.28,
       "end": 163.6,
-      "hflip": true
+      "zoom": 1.06
     },
     {
       "clip_id": "C13",
@@ -881,11 +1019,21 @@
     {
       "clip_id": "C16",
       "start": 195.02,
+      "end": 199.46
+    },
+    {
+      "clip_id": "C16b",
+      "start": 199.46,
       "end": 205.62
     },
     {
       "clip_id": "C17",
       "start": 205.62,
+      "end": 211.16
+    },
+    {
+      "clip_id": "C17b",
+      "start": 211.16,
       "end": 217.1
     },
     {
@@ -894,25 +1042,39 @@
       "end": 225.0
     },
     {
-      "clip_id": "C06",
+      "clip_id": "C18b",
       "start": 225.0,
       "end": 232.86,
-      "zoom": 1.08,
-      "hflip": true
+      "zoom": 1.06
     },
     {
       "clip_id": "C19",
       "start": 232.86,
+      "end": 237.34
+    },
+    {
+      "clip_id": "C19b",
+      "start": 237.34,
       "end": 243.16
     },
     {
       "clip_id": "C20",
       "start": 243.16,
+      "end": 248.5
+    },
+    {
+      "clip_id": "C20b",
+      "start": 248.5,
       "end": 254.02
     },
     {
       "clip_id": "C21",
       "start": 254.02,
+      "end": 259.56
+    },
+    {
+      "clip_id": "C21b",
+      "start": 259.56,
       "end": 265.1
     },
     {
@@ -921,7 +1083,7 @@
       "end": 272.74
     },
     {
-      "clip_id": "C18",
+      "clip_id": "C18b",
       "start": 272.74,
       "end": 280.38,
       "zoom": 1.08,

@@ -131,20 +131,24 @@ def _build_letter_overlay_filters(project_dir: Path) -> list[str]:
         if end <= start:
             continue
         enable = f"between(t\\,{start:.2f}\\,{end:.2f})"
-        # Big bright yellow letter badge in upper-left corner
+        box_color = str(item.get("box_color", "#2563EB")).strip()
+        letter_color = str(item.get("letter_color", "#FFE033")).strip()
+        word_color = str(item.get("word_color", "#FFFFFF")).strip()
+        border_color = str(item.get("border_color", "#1E293B")).strip()
+        # Colorful per-slide letter badge in upper-left corner
         filters.append(
             f"drawtext={font_opt}text='{_ffmpeg_escape_text(letter)}':"
-            f"x=56:y=36:fontsize=118:fontcolor=#FFE033:"
-            f"borderw=8:bordercolor=#1E293B:shadowx=4:shadowy=4:shadowcolor=black@0.55:"
-            f"box=1:boxcolor=#2563EB@0.82:boxborderw=22:enable='{enable}'"
+            f"x=56:y=36:fontsize=124:fontcolor={letter_color}:"
+            f"borderw=9:bordercolor={border_color}:shadowx=5:shadowy=5:shadowcolor=black@0.55:"
+            f"box=1:boxcolor={box_color}@0.90:boxborderw=24:enable='{enable}'"
         )
-        # Word label tucked neatly beside the big letter
+        # Complementary mixed-color word label tucked neatly beside the big letter
         if word:
             filters.append(
                 f"drawtext={font_opt}text='{_ffmpeg_escape_text(word)}':"
-                f"x=208:y=78:fontsize=54:fontcolor=#FFFFFF:"
-                f"borderw=6:bordercolor=#1E293B:shadowx=3:shadowy=3:shadowcolor=black@0.55:"
-                f"enable='{enable}'"
+                f"x=214:y=78:fontsize=56:fontcolor={word_color}:"
+                f"borderw=7:bordercolor={border_color}:shadowx=4:shadowy=4:shadowcolor=black@0.55:"
+                f"box=1:boxcolor={border_color}@0.72:boxborderw=14:enable='{enable}'"
             )
     print(f"[render] Loaded {len(entries)} A-Z letter overlay(s) from {overlays_path.name}")
     return filters
