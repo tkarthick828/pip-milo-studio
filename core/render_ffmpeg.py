@@ -80,12 +80,74 @@ def _find_brand_watermark() -> Path | None:
 
 
 def _ffmpeg_escape_path(path: Path) -> str:
-    """Escape a Windows or POSIX path for FFmpeg's subtitles filter."""
+    """Escape a Windows or POSIX path for FFmpeg's subtitles/drawtext filters."""
     s = path.resolve().as_posix()
     # Escape colon after drive letter (e.g. D:/... -> D\:/...)
     s = s.replace(":", "\\:")
     s = s.replace("'", "\\'")
     return s
+
+
+def _ffmpeg_escape_text(text: str) -> str:
+    """Escape special characters for FFmpeg drawtext text= values."""
+    return (
+        text.replace("\\", "\\\\")
+        .replace(":", "\\:")
+        .replace("'", "\\'")
+        .replace("%", "\\%")
+    )
+
+
+def _find_letter_overlay_font() -> Path | None:
+    candidates = [
+        Path(r"C:\Windows\Fonts\ARLRDBD.TTF"),
+        Path(r"C:\Windows\Fonts\comicbd.ttf"),
+        Path(r"C:\Windows\Fonts\arialbd.ttf"),
+    ]
+    for p in candidates:
+        if p.is_file():
+            return p
+    return None
+
+
+def _build_letter_overlay_filters(project_dir: Path) -> list[str]:
+    """Build optional upper-left A-Z badge drawtext filters from letter_overlays.json."""
+    overlays_path = project_dir / "letter_overlays.json"
+    if not overlays_path.is_file():
+        return []
+    entries = json.loads(overlays_path.read_text(encoding="utf-8"))
+    if not isinstance(entries, list) or not entries:
+        return []
+    font_path = _find_letter_overlay_font()
+    font_opt = f"fontfile='{_ffmpeg_escape_path(font_path)}':" if font_path else ""
+    filters: list[str] = []
+    for item in entries:
+        letter = str(item.get("letter", "")).strip().upper()
+        word = str(item.get("word", "")).strip()
+        if not letter:
+            continue
+        start = float(item.get("start", 0.0))
+        end = float(item.get("end", start))
+        if end <= start:
+            continue
+        enable = f"between(t\\,{start:.2f}\\,{end:.2f})"
+        # Big bright yellow letter badge in upper-left corner
+        filters.append(
+            f"drawtext={font_opt}text='{_ffmpeg_escape_text(letter)}':"
+            f"x=56:y=36:fontsize=118:fontcolor=#FFE033:"
+            f"borderw=8:bordercolor=#1E293B:shadowx=4:shadowy=4:shadowcolor=black@0.55:"
+            f"box=1:boxcolor=#2563EB@0.82:boxborderw=22:enable='{enable}'"
+        )
+        # Word label tucked neatly beside the big letter
+        if word:
+            filters.append(
+                f"drawtext={font_opt}text='{_ffmpeg_escape_text(word)}':"
+                f"x=208:y=78:fontsize=54:fontcolor=#FFFFFF:"
+                f"borderw=6:bordercolor=#1E293B:shadowx=3:shadowy=3:shadowcolor=black@0.55:"
+                f"enable='{enable}'"
+            )
+    print(f"[render] Loaded {len(entries)} A-Z letter overlay(s) from {overlays_path.name}")
+    return filters
 
 
 def _build_base_vf(slot: dict) -> str:
@@ -443,6 +505,7 @@ def render_project(project_id: str, burn_subs: bool = True) -> Path:
         fade_start = max(0.0, total_dur - END_FADE_SEC)
 
         vf_parts: list[str] = ["eq=saturation=1.10:contrast=1.03:brightness=0.01"]
+        vf_parts.extend(_build_letter_overlay_filters(project_dir))
         if burn_subs and srt_path:
             escaped_srt = _ffmpeg_escape_path(srt_path)
             vf_parts.append(f"subtitles='{escaped_srt}':force_style='{SUBTITLE_STYLE}'")

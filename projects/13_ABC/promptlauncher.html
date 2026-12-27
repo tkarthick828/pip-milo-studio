@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ABC Song - Learn the Alphabet — Prompt Launcher</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #181c26;
+      --surface-hover: #1f2432;
+      --border: #2b3144;
+      --text: #eef1f7;
+      --muted: #9aa4bc;
+      --accent: #6c8cff;
+      --accent-soft: rgba(108, 140, 255, 0.16);
+      --done: #22c55e;
+      --done-bg: rgba(34, 197, 94, 0.12);
+      --todo: #f59e0b;
+      --todo-bg: rgba(245, 158, 11, 0.10);
+      --badge-kf: #a855f7;
+      --badge-intro: #38bdf8;
+      --badge-chorus: #f59e0b;
+      --badge-reveal: #ec4899;
+      --badge-finale: #10b981;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 24px;
+      line-height: 1.45;
+    }
+    .container { max-width: 1120px; margin: 0 auto; }
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    header h1 { margin: 0 0 6px; font-size: 1.45rem; }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .meta span {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .progress-box {
+      text-align: right;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .progress-box strong { color: var(--done); font-size: 1.1rem; }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+      align-items: center;
+    }
+    .filter-btn {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 14px;
+      cursor: pointer;
+      font-size: 0.88rem;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .filter-btn:hover { background: var(--surface-hover); }
+    .filter-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: #c7d4ff;
+      font-weight: 600;
+    }
+    .reset-btn {
+      margin-left: auto;
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 12px;
+      cursor: pointer;
+      font-size: 0.82rem;
+    }
+    .reset-btn:hover { color: var(--text); border-color: #47506d; }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .card.done {
+      border: 2px solid var(--done);
+      background: var(--done-bg);
+      opacity: 0.88;
+    }
+    .card.todo {
+      border: 2px solid var(--todo);
+      background: var(--todo-bg);
+      box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.25);
+    }
+    .card-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .card-id { font-weight: 700; font-size: 1rem; }
+    .file-pill, .slot-pill {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.8rem;
+      color: var(--muted);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 2px 8px;
+    }
+    .badge {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 3px 8px;
+      border-radius: 999px;
+      color: #fff;
+    }
+    .badge-keyframe { background: var(--badge-kf); }
+    .badge-zone_intro { background: var(--badge-intro); color: #082032; }
+    .badge-chorus_reusable { background: var(--badge-chorus); color: #2b1800; }
+    .badge-egg_reveal { background: var(--badge-reveal); }
+    .badge-finale, .badge-outro { background: var(--badge-finale); color: #032116; }
+    .badge-routine, .badge-default { background: #475569; }
+    .status-tag {
+      margin-left: auto;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      padding: 3px 10px;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+    .status-tag.passed {
+      background: rgba(34, 197, 94, 0.22);
+      color: #4ade80;
+      border: 1px solid var(--done);
+    }
+    .status-tag.todo {
+      background: rgba(245, 158, 11, 0.22);
+      color: #fbbf24;
+      border: 1px solid var(--todo);
+    }
+    .remaining-pill {
+      color: #fbbf24 !important;
+      border-color: var(--todo) !important;
+      background: rgba(245, 158, 11, 0.12) !important;
+      font-weight: 600;
+    }
+    .ingredients {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .ingredients code {
+      color: #d6e0ff;
+      background: var(--bg);
+      padding: 1px 6px;
+      border-radius: 4px;
+      margin-right: 4px;
+    }
+    .prompt-text {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px;
+      font-size: 0.9rem;
+      white-space: pre-wrap;
+      word-break: break-word;
+      margin: 0 0 12px;
+    }
+    .actions {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+    .copy-btn {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 8px 16px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 0.88rem;
+    }
+    .copy-btn:hover { filter: brightness(1.08); }
+    .toggle-btn {
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 12px;
+      cursor: pointer;
+      font-size: 0.82rem;
+    }
+    .empty {
+      text-align: center;
+      color: var(--muted);
+      padding: 40px 20px;
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1 id="projectTitle">Pip &amp; Milo Studio</h1>
+        <div class="meta">
+          <span id="clipCount">0 clips</span>
+          <span id="kfCount">0 keyframes</span>
+          <span id="creditEst">~0 credits</span>
+          <span id="audioDur">0.00s audio</span>
+          <span id="remainingSummary" class="remaining-pill">Remaining: 0</span>
+        </div>
+      </div>
+      <div class="progress-box">
+        <div>Passed / Completed</div>
+        <strong id="progressText">0 / 0</strong>
+      </div>
+    </header>
+
+    <div class="toolbar">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="todo">Remaining (TODO)</button>
+      <button class="filter-btn" data-filter="passed">Passed</button>
+      <button class="filter-btn" data-filter="keyframe">Keyframes</button>
+      <button class="filter-btn" data-filter="zone_intro">Zone Intros</button>
+      <button class="filter-btn" data-filter="chorus">Choruses</button>
+      <button class="filter-btn" data-filter="reveal">Reveals</button>
+      <button class="filter-btn" data-filter="finale_outro">Finale/Outro</button>
+      <button class="reset-btn" id="resetProgress">Reset Progress</button>
+    </div>
+
+    <div class="grid" id="cardGrid"></div>
+  </div>
+
+  <script id="launcherData" type="application/json">{
+  "project_id": "13_ABC",
+  "title": "ABC Song - Learn the Alphabet",
+  "clip_count": 29,
+  "keyframe_count": 9,
+  "passed_count": 0,
+  "remaining_kf_count": 9,
+  "remaining_clip_count": 29,
+  "estimated_credits": 290,
+  "total_duration_sec": 350.1,
+  "items": [
+    {
+      "storage_id": "kf_KF_01",
+      "id": "KF_01",
+      "kind": "keyframe",
+      "type": "keyframe",
+      "filename": "kf1.png",
+      "slot_label": "",
+      "camera_move": "",
+      "ingredients": [
+        "Teacher.png",
+        "Magi.png",
+        "Ini.png",
+        "Milo.png",
+        "Pip.png"
+      ],
+      "prompt": "Characters: smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied with a bright lavender scrunchie, wearing a cute pastel lavender crew-neck cotton t-shirt printed with cheerful rainbow stars and little fluffy clouds on the front, medium-wash blue denim jeans, and clean white sneakers; 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Bright sunny preschool classroom with wooden cubbies, colorful bunting flags, blank clean corkboard, wide open light-oak floor corners. Teacher stands smiling center-back, Magi stands on the left, tiny 2-year-old toddler Ini stands slightly in front of Magi on the center-left, knee-high spotted puppy Milo sits on the right, tiny ankle-high bright-yellow duckling Pip (smaller than Milo, reaching only up to Ini's ankles) stands near the center-right. Empty wooden floor corners kept clear. No text, no labels, no watermarks.",
+      "passed": false
+    },
+    {
+      "storage_id": "kf_KF_02",
+      "id": "KF_02",
+      "kind": "keyframe",
+      "type": "keyframe",
+      "filename": "kf2.png",
+      "slot_label": "",
+      "camera_move": "",
+      "ingredients": [
+        "Magi.png",
+        "Ini.png",
+        "Milo.png",
+        "Pip.png"
+      ],
+      "prompt": "Characters: 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Sunny green picnic meadow with a checkered red-and-white blanket, shiny red apples in a wicker basket, a big bouncy striped beach ball, a cute bunch of purple grapes, and open blue sky above rolling hills. Magi kneels left beside the basket, tiny toddler Ini sits center-left clapping joyfully, knee-high puppy Milo sits right tilting his head, tiny ankle-high bright-yellow duckling Pip (smaller than Milo, reaching only up to Ini's ankles) stands on the front edge of the blanket. Open grass corners kept clear. No text, no labels, no watermarks.",
+      "passed": false
+    },
+    {
+      "storage_id": "kf_KF_03",
+      "id": "KF_03",
+      "kind": "keyframe",
+      "type": "keyframe",
+      "filename": "kf3.png",
+      "slot_label": "",
+      "camera_move": "",
+      "ingredients": [
+        "Aarav.png",
+        "Zoe.png",
+        "Milo.png",
+        "Pip.png"
+      ],
+      "prompt": "Characters: 4-year-old boy Aarav (slightly shorter than Magi) with neat short black hair, round blue-framed glasses, wearing a blue-and-white striped cotton hoodie and dark blue pants; 4-year-old girl Zoe (same height as Aarav) with curly dark brown hair and a pastel mint headband, wearing a white t-shirt under mint-green denim shortalls; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Bright sunny park pond clearing with sparkling blue water, green lily pads, soft mossy bank, wooden rail fence, and open blue sky. Aarav stands left holding a colorful diamond kite spool, Zoe stands center-left smiling wide near the bank, knee-high spotted puppy Milo stands right, tiny ankle-high bright-yellow duckling Pip (smaller than Milo, reaching only up to Zoe's ankles) stands at the water's edge. Clean open grass corners. No text, no labels, no watermarks.",
+      "passed": false
+    },
+    {
+      "storage_id": "kf_KF_04",
+      "id": "KF_04",
+      "kind": "keyframe",
+      "type": "keyframe",
+      "filename": "kf4.png",
+      "slot_label": "",
+      "camera_move": "",
+      "ingredients": [
+        "Teacher.png",
+        "Magi.png",
+        "Ini.png",
+        "Aarav.png",
+        "Zoe.png"
+      ],
+      "prompt": "Characters: smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied with a bright lavender scrunchie, wearing a cute pastel lavender crew-neck cotton t-shirt printed with cheerful rainbow stars and little fluffy clouds on the front, medium-wash blue denim jeans, and clean white sneakers; 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes; 4-year-old boy Aarav (slightly shorter than Magi) with neat short black hair, round blue-framed glasses, wearing a blue-and-white striped cotton hoodie and dark blue pants; 4-year-old girl Zoe (same height as Aarav) with curly dark brown hair and a pastel mint headband, wearing a white t-shirt under mint-green denim shortalls. Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Colorful outdoor rainbow garden courtyard with a low wooden stage deck, pastel bunting arches overhead, bright potted daisies along the sides, and open grassy lawn corners. Teacher stands center-back smiling warmly, Magi stands far left, tiny toddler Ini stands center-left reaching Magi's chest, Aarav stands center-right, Zoe stands far right in neat balanced spacing. Clean uncluttered stage floor. No text, no labels, no watermarks.",
+      "passed": false
+    },
+    {
+      "storage_id": "kf_KF_05",
+      "id": "KF_05",
+      "kind": "keyframe",
+      "type": "keyframe",
+      "filename": "kf5.png",
+      "slot_label": "",
+      "camera_move": "",
+      "ingredients": [
+        "Magi.png",
+        "Ini.png",
+        "Zoe.png",
+        "Pip.png"
+      ],
+      "prompt": "Characters: 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes; 4-year-old girl Zoe (same height as Aarav) with curly dark brown hair and a pastel mint headband, wearing a white t-shirt under mint-green denim shortalls; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Sunny orchard park path under a blooming leafy mango tree with ripe golden mangoes, a cozy twig bird nest on a low branch, a wicker crate of bright round oranges, and a cheerful green-and-red cartoon parrot perched on a wooden stand. Magi stands left pointing happily up at the tree, tiny toddler Ini stands center-left smiling, Zoe stands right near the orange crate, tiny ankle-high bright-yellow duckling Pip stands in front center-right. Open sunlit grass corners. No text, no labels, no watermarks.",
+      "passed": false
+    },
+    {
+      "storage_id": "kf_KF_06",
+      "id": "KF_06",
+      "kind": "keyframe",
+      "type": "keyframe",
+      "filename": "kf6.png",
+      "slot_label": "",
+      "camera_move": "",
+      "ingredients": [
+        "Teacher.png",
+        "Ini.png",
+        "Barnaby.png",
+        "Tilly.png"
+      ],
+      "prompt": "Characters: smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied with a bright lavender scrunchie, wearing a cute pastel lavender crew-neck cotton t-shirt printed with cheerful rainbow stars and little fluffy clouds on the front, medium-wash blue denim jeans, and clean white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes; waist-high plush brown teddy bear Barnaby wearing a red bow tie; cute white and soft-pink plush bunny Tilly with long floppy ears, rosy cheeks, fluffy cotton tail, wearing a pastel lavender knitted vest with one white button. Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Whimsical sunlit storybook meadow corner with pastel toadstool stools, blooming pink tulips, soft green clover lawn, and a toy wooden archway decorated with golden stars. Teacher stands center-left wearing a bright playful gold paper crown, tiny toddler Ini stands center wearing a cute miniature golden tiara smiling proudly, waist-high plush brown teddy bear Barnaby stands left, cute white-and-pink plush bunny Tilly stands right ready to hop. Open clean meadow corners. No text, no labels, no watermarks.",
+      "passed": false
+    },
+    {
+      "storage_id": "kf_KF_07",
+      "id": "KF_07",
+      "kind": "keyframe",
+      "type": "keyframe",
+      "filename": "kf7.png",
+      "slot_label": "",
+      "camera_move": "",
+      "ingredients": [
+        "Magi.png",
+        "Aarav.png",
+        "Milo.png",
+        "Pip.png"
+      ],
+      "prompt": "Characters: 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; 4-year-old boy Aarav (slightly shorter than Magi) with neat short black hair, round blue-framed glasses, wearing a blue-and-white striped cotton hoodie and dark blue pants; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Cheerful sunny toy-railway lawn with a curved bright wooden track, a cute colorful wooden toy train engine, a cheerful rounded pastel-yellow toy van on a garden path, bright green grass, and open sunny sky with a beaming cartoon golden sun above. Magi stands left waving toward the train, Aarav stands center-left smiling wide, knee-high puppy Milo sits right watching the track, tiny ankle-high bright-yellow duckling Pip stands center-right. Clean uncluttered lawn corners. No text, no labels, no watermarks.",
+      "passed": false
+    },
+    {
+      "storage_id": "kf_KF_08",
+      "id": "KF_08",
+      "kind": "keyframe",
+      "type": "keyframe",
+      "filename": "kf8.png",
+      "slot_label": "",
+      "camera_move": "",
+      "ingredients": [
+        "Teacher.png",
+        "Magi.png",
+        "Ini.png",
+        "Milo.png"
+      ],
+      "prompt": "Characters: smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied with a bright lavender scrunchie, wearing a cute pastel lavender crew-neck cotton t-shirt printed with cheerful rainbow stars and little fluffy clouds on the front, medium-wash blue denim jeans, and clean white sneakers; 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell. Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Bright sunny wooden music gazebo in a blooming park with a large rainbow wooden xylophone on a low kids' table, colorful wooden mallets, soft green lawn beyond the railings, and warm golden sunlight. Teacher stands center-left gently pointing to her oversized colorful toy wristwatch, Magi stands center beside the rainbow xylophone holding mallets, tiny toddler Ini stands center-right clapping, knee-high spotted puppy Milo sits happily far right. Open clean deck corners. No text, no labels, no watermarks.",
+      "passed": false
+    },
+    {
+      "storage_id": "kf_KF_09",
+      "id": "KF_09",
+      "kind": "keyframe",
+      "type": "keyframe",
+      "filename": "kf9.png",
+      "slot_label": "",
+      "camera_move": "",
+      "ingredients": [
+        "Teacher.png",
+        "Magi.png",
+        "Ini.png",
+        "Milo.png",
+        "Pip.png"
+      ],
+      "prompt": "Characters: smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied with a bright lavender scrunchie, wearing a cute pastel lavender crew-neck cotton t-shirt printed with cheerful rainbow stars and little fluffy clouds on the front, medium-wash blue denim jeans, and clean white sneakers; 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers; tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes; knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell; tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, crystal-clear air with zero smoke, zero steam, zero mist, zero dust. Wide golden-hour celebration meadow framed by colorful paper lanterns and lush green trees with generous clean open sky on the right third for an end-card overlay. Teacher stands center-left holding a cheerful red yo-yo, Magi stands far left smiling, tiny toddler Ini stands center laughing beside a cute friendly black-and-white striped cartoon baby zebra standing nearby, knee-high puppy Milo sits center-right, tiny ankle-high bright-yellow duckling Pip stands at Ini's ankles. Clean open grass corners. No text, no labels, no watermarks.",
+      "passed": false
+    },
+    {
+      "storage_id": "clip_C01",
+      "id": "C01",
+      "kind": "clip",
+      "type": "zone_intro",
+      "filename": "01_000s_classroom_intro.mp4",
+      "slot_label": "0.00s\u20138.70s",
+      "camera_move": "Wide Establishing Push-In",
+      "ingredients": [
+        "kf1.png"
+      ],
+      "prompt": "0-4 seconds: In the sunny preschool classroom, Teacher opens both arms wide with a beaming smile while Magi, tiny toddler Ini, puppy Milo, and tiny ankle-high yellow duckling Pip bounce happily in their home spots looking straight at the camera. 4-8 seconds: Smooth gentle push-in as everyone waves both hands eagerly inviting viewers to sing along; Milo tilts his head playfully and Pip flaps his tiny wings once with a happy wiggle. Keep everyone in their home spots with clean empty floor corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_01\u2014no duplicate characters, no extra people or extra pets.",
+      "passed": false
+    },
+    {
+      "storage_id": "clip_C02",
+      "id": "C02",
+      "kind": "clip",
+      "type": "routine",
+      "filename": "02_009s_lets_sing_invite.mp4",
+      "slot_label": "8.70s\u201317.38s",
+      "camera_move": "Side 3/4 Glide",
+      "ingredients": [
+        "kf1.png"
+      ],
+      "prompt": "0-4 seconds: Teacher leans slightly forward clapping softly to the beat as Magi points excitedly upward with a big grin and tiny toddler Ini claps her little hands in rhythm. 4-8 seconds: Puppy Milo does a cute playful bow tapping his front paws while tiny ankle-high yellow duckling Pip hops straight up in a joyful little circle; warm giggles and sparkling eyes all around. Steady medium-wide framing from a side 3/4 angle, clean open floor corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_01\u2014no duplicate characters, no extra people or extra pets.",
+      "passed": false
+    },
+    {
+      "storage_id": "clip_C03",
+      "id": "C03",
+      "kind": "clip",
+      "type": "routine",
+      "filename": "03_017s_a_apple_b_ball.mp4",
+      "slot_label": "17.38s\u201327.76s",
+      "camera_move": "Diagonal Left-to-Right Tracking",
+      "ingredients": [
+        "kf2.png"
+      ],
+      "prompt": "0-4 seconds: On the sunny picnic blanket, Magi lifts one shiny red apple cleanly from the wicker basket with his right hand and smiles taking a cute pretend bite while tiny toddler Ini claps delightedly. 4-8 seconds: The big striped beach ball gently bounces twice beside the blanket as puppy Milo nudges it playfully with his nose and tiny ankle-high yellow duckling Pip waddles excitedly watching it roll. Clean open grass corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_02\u2014no duplicate characters, no extra people or extra pets.",
+      "passed": false
+    },
+    {
+      "storage_id": "clip_C04",
+      "id": "C04",
+      "kind": "clip",
+      "type": "routine",
+      "filename": "04_028s_c_cat_d_duck.mp4",
+      "slot_label": "27.76s\u201335.74s",
+      "camera_move": "Pet-Level Upward Tilt",
+      "ingredients": [
+        "kf2.png"
+      ],
+      "prompt": "0-4 seconds: A cute fluffy orange tabby kitten trots gently onto the edge of the picnic blanket meowing happily with tiny swishing tail while tiny toddler Ini cups her hands by her cheeks making cute cat-whisker gestures. 4-8 seconds: Camera tilts smoothly from tiny ankle-high yellow duckling Pip flapping his wings proudly with a silly happy beak bounce up to Magi and Ini giggling and clapping; Milo sits happily watching. Clean grass corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_02\u2014no duplicate characters, no extra people or extra pets.",
+      "passed": false
+    },
+    {
+      "storage_id": "clip_C05",
+      "id": "C05",
+      "kind": "clip",
+      "type": "routine",
+      "filename": "05_036s_e_elephant_f_fish.mp4",
+      "slot_label": "35.74s\u201341.88s",
+      "camera_move": "Low-Angle Rise",
+      "ingredients": [
+        "kf3.png"
+      ],
+      "prompt": "0-4 seconds: In the sunny pond clearing, a friendly cheerful baby blue-grey cartoon elephant strolls gently behind the wooden fence raising its trunk playfully as Aarav and Zoe gasp in wide-eyed delight waving at it. 4-8 seconds: Bright shiny orange fish leap gracefully out of the sparkling blue pond with tiny cheerful water arcs while puppy Milo watches curiously and tiny ankle-high yellow duckling Pip splashes gently with his webbed feet. Clean open grass corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_03\u2014no duplicate characters, no extra people or extra pets.",
+      "passed": false
+    },
+    {
+      "storage_id": "clip_C05b",
+      "id": "C05b",
+      "kind": "clip",
+      "type": "routine",
+      "filename": "05b_042s_f_fish_splash.mp4",
+      "slot_label": "41.88s\u201348.02s",
+      "camera_move": "Side 3/4 Glide",
+      "ingredients": [
+        "kf3.png"
+      ],
+      "prompt": "0-4 seconds: At the sunny pond edge, two bright shiny orange cartoon fish leap joyfully out of the sparkling blue water making cute little splash arcs while tiny ankle-high yellow duckling Pip paddles happily with his webbed feet. 4-8 seconds: Aarav and Zoe clap and laugh delightedly pointing at the splashing fish as puppy Milo tilts his head curiously watching the ripples. Clean open grass corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_03\u2014no duplicate characters, no extra people or extra pets.",
+      "passed": false
+    },
+    {
+      "storage_id": "clip_C06",
+      "id": "C06",
+      "kind": "clip",
+      "type": "chorus_reusable",
+      "filename": "06_048s_chorus_classroom.mp4",
+      "slot_label": "48.02s\u201355.74s, 95.98s\u2013103.67s, 128.14s\u2013136.82s, 159.28s\u2013163.60s, 225.00s\u2013232.86s",
+      "camera_move": "Wide Establishing Push-In",
+      "ingredients": [
+        "kf1.png"
+      ],
+      "prompt": "0-4 seconds: CLOSED-MOUTH WARM SMILES ONLY (NO singing, NO lip-syncing). Everyone in the sunny classroom dances in place with joyful rhythm: sky-high arm reaches, gentle hip sways, and happy toe taps looking directly at the camera. 4-8 seconds: Cute half-twirl, playful thumbs-up from Magi, tiny bounce from toddler Ini, tail-wagging puppy bow from Milo, and joyful little wing flaps from tiny ankle-high yellow duckling Pip. Keep all characters in their home spots, empty floor corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_01\u2014no duplicate characters, no extra people or extra pets.",
+      "passed": false
+    },
+    {
+      "storage_id": "clip_C07",
+      "id": "C07",
+      "kind": "clip",
+      "type": "chorus_reusable",
+      "filename": "07_056s_chorus_rainbow_stage.mp4",
+      "slot_label": "55.74s\u201363.46s, 103.67s\u2013111.36s, 145.50s\u2013152.38s, 328.28s\u2013337.30s",
+      "camera_move": "Diagonal Left-to-Right Tracking",
+      "ingredients": [
+        "kf4.png"
+      ],
+      "prompt": "0-4 seconds: CLOSED-MOUTH WARM SMILES ONLY (NO singing, NO lip-syncing). On the colorful rainbow stage deck, Teacher, Magi, tiny toddler Ini, Aarav, and Zoe sway side to side in unison swinging their arms high in a cheerful rainbow arc. 4-8 seconds: Everyone claps in bouncy rhythm, pops up on tiptoes with bright sparkling eyes, then gives a cheerful wave straight at the camera. Keep all 5 characters neatly spaced in their home spots, uncluttered stage floor, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_04\u2014no duplicate characters, no extra people or extra pets.",
+      "passed": false
+    },
+    {
+      "storage_id": "clip_C08",
+      "id": "C08",
+      "kind": "clip",
+      "type": "routine",
+      "filename": "08_063s_g_grapes_h_hat.mp4",
+      "slot_label": "63.46s\u201374.02s",
+      "camera_move": "Side 3/4 Glide",
+      "ingredients": [
+        "kf2.png"
+      ],
+      "prompt": "0-4 seconds: Magi holds up one plump bunch of shiny purple grapes showing them proudly to the camera while tiny toddler Ini nods eagerly pretending to taste one juicy grape with a delighted giggle. 4-8 seconds: Magi gently places a bright colorful sunny sun hat onto his own head and tips the brim playfully as puppy Milo gives a cheerful bark and tiny ankle-high yellow duckling Pip wears a tiny silly leaf hat tipping softly. Clean grass corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_02\u2014no duplicate characters, no extra people or extra pets.",
+      "passed": false
+    },
+    {
+      "storage_id": "clip_C09",
+      "id": "C09",
+      "kind": "clip",
+      "type": "routine",
+      "filename": "09_074s_i_icecream_j_juice.mp4",
+      "slot_label": "74.02s\u201382.26s",
+      "camera_move": "Wide Establishing Push-In",
+      "ingredients": [
+        "kf4.png"
+      ],
+      "prompt": "0-4 seconds: On the sunny rainbow stage, Teacher smiles holding a cute pastel strawberry ice cream cone while Magi and tiny toddler Ini rub their tummies joyfully and Aarav and Zoe beam with wide grins. 4-8 seconds: Everyone holds up cheerful yellow sippy cups of fresh orange juice for a friendly toast together with happy head tilts and bright giggles. Keep all 5 characters in their home spots, clean stage corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_04\u2014no duplicate characters, no extra people or extra pets.",
+      "passed": false
+    },
+    {
+      "storage_id": "clip_C10",
+      "id": "C10",
+      "kind": "clip",
+      "type": "routine",
+      "filename": "10_082s_k_kite_l_lion.mp4",
+      "slot_label": "82.26s\u201389.12s",
+      "camera_move": "Low-Angle Rise",
+      "ingredients": [
+        "kf3.png"
+      ],
+      "prompt": "0-4 seconds: Aarav gently guides a bright red-and-yellow diamond kite soaring high across the blue sky on a taut string while Zoe points skyward cheering happily and tiny ankle-high yellow duckling Pip tilts his beak way up. 4-8 seconds: A cute friendly round-maned cartoon lion cub peeks playfully from behind the wooden fence giving a silly gentle roar gesture as Milo wags his tail and Zoe laughs warmly. Clean grass corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_03\u2014no duplicate characters, no extra people or extra pets.",
+      "passed": false
+    },
+    {
+      "storage_id": "clip_C10b",
+      "id": "C10b",
+      "kind": "clip",
+      "type": "routine",
+      "filename": "10b_089s_l_lion_peek.mp4",
+      "slot_label": "89.12s\u201395.98s",
+      "camera_move": "Pet-Level Upward Tilt",
+      "ingredients": [
+        "kf3.png"
+      ],
+      "prompt": "0-4 seconds: Camera tilts gently up from tiny ankle-high yellow duckling Pip and smiling puppy Milo to the cute friendly round-maned cartoon lion cub peeking happily over the wooden fence waving one fluffy paw. 4-8 seconds: The lion cub gives a silly gentle pretend roar puffing its cheeks playfully as Aarav and Zoe giggle wide-eyed waving both hands back warmly. Clean grass corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_03\u2014no duplicate characters, no extra people or extra pets.",
+      "passed": false
+    },
+    {
+      "storage_id": "clip_C11",
+      "id": "C11",
+      "kind": "clip",
+      "type": "routine",
+      "filename": "11_111s_jump_high_sky.mp4",
+      "slot_label": "111.36s\u2013119.75s",
+      "camera_move": "Diagonal Left-to-Right Tracking",
+      "ingredients": [
+        "kf4.png"
+      ],
+      "prompt": "0-4 seconds: On the sunny rainbow stage, Teacher leads an energetic jump as Magi, Aarav, Zoe, and tiny toddler Ini leap cheerfully upward reaching both hands high toward the bright blue sky with giant joyful smiles. 4-8 seconds: Everyone waves both hands dramatically side to side in playful 'oh my!' surprise covering their grinning cheeks for a split second before laughing warmly. Keep all 5 characters in their home spots, clean stage floor, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_04\u2014no duplicate characters, no extra people or extra pets.",
+      "passed": false
+    },
+    {
+      "storage_id": "clip_C12",
+      "id": "C12",
+      "kind": "clip",
+      "type": "routine",
+      "filename": "12_120s_spin_touch_floor.mp4",
+      "slot_label": "119.75s\u2013128.14s",
+      "camera_move": "Side 3/4 Glide",
+      "ingredients": [
+        "kf4.png"
+      ],
+      "prompt": "0-4 seconds: Teacher, Magi, tiny toddler Ini, Aarav, and Zoe each do a gentle joyful 360-degree spin in their own home spot, then bend smoothly down touching the wooden stage floor with fingertips. 4-8 seconds: Everyone pops right back up cheering with both arms raised in a V-shape and bright sparkling smiles ready for more alphabet fun. Keep all 5 characters neatly spaced, uncluttered stage corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_04\u2014no duplicate characters, no extra people or extra pets.",
+      "passed": false
+    },
+    {
+      "storage_id": "clip_C13",
+      "id": "C13",
+      "kind": "clip",
+      "type": "outro",
+      "filename": "13_159s_part1_byebye.mp4",
+      "slot_label": "163.60s\u2013171.60s",
+      "camera_move": "Serene Outro Pull-Back",
+      "ingredients": [
+        "kf1.png"
+      ],
+      "prompt": "0-4 seconds: Warm cheerful wrap-up inside the sunny classroom as Teacher beams proudly giving Magi and tiny toddler Ini gentle happy high-fives while puppy Milo sits proudly waving one paw. 4-8 seconds: Gentle pull-back as everyone waves big warm bye-byes straight to the camera with big joyful smiles and tiny ankle-high yellow duckling Pip bounces gently waving a wing. Empty floor corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_01\u2014no duplicate characters, no extra people or extra pets.",
+      "passed": false
+    },
+    {
+      "storage_id": "clip_C14",
+      "id": "C14",
+      "kind": "clip",
+      "type": "zone_intro",
+      "filename": "14_172s_part2_welcome.mp4",
+      "slot_label": "171.60s\u2013179.10s",
+      "camera_move": "Wide Establishing Push-In",
+      "ingredients": [
+        "kf5.png"
+      ],
+      "prompt": "0-4 seconds: On the sunny orchard park path, Magi, tiny toddler Ini, and Zoe welcome viewers back with big excited open-arm waves as tiny ankle-high yellow duckling Pip hops happily beside them. 4-8 seconds: Gentle push-in as the three kids bounce eagerly to the upbeat rhythm pointing excitedly toward the leafy mango tree and bright wooden crate with big sparkling smiles. Clean sunlit grass corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_05\u2014no duplicate characters, no extra people or extra pets.",
+      "passed": false
+    },
+    {
+      "storage_id": "clip_C15",
+      "id": "C15",
+      "kind": "clip",
+      "type": "routine",
+      "filename": "15_187s_m_mango_n_nest.mp4",
+      "slot_label": "186.60s\u2013195.02s",
+      "camera_move": "Side 3/4 Glide",
+      "ingredients": [
+        "kf5.png"
+      ],
+      "prompt": "0-4 seconds: Magi holds up one ripe golden mango smiling warmly while tiny toddler Ini claps delightedly pretending to take a sweet juicy bite. 4-8 seconds: Zoe gently points upward at the cozy twig bird nest on the low branch where two tiny cheerful blue baby chicks peek out chirping softly while tiny ankle-high yellow duckling Pip looks up in wonder. Clean grass corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_05\u2014no duplicate characters, no extra people or extra pets.",
+      "passed": false
+    },
+    {
+      "storage_id": "clip_C16",
+      "id": "C16",
+      "kind": "clip",
+      "type": "routine",
+      "filename": "16_195s_o_orange_p_parrot.mp4",
+      "slot_label": "195.02s\u2013205.62s",
+      "camera_move": "Diagonal Left-to-Right Tracking",
+      "ingredients": [
+        "kf5.png"
+      ],
+      "prompt": "0-4 seconds: Zoe lifts one bright round orange from the wicker crate spinning it gently in her palms with a happy grin as Magi and tiny toddler Ini trace a big round circle in the air with their fingers. 4-8 seconds: The cheerful green-and-red cartoon parrot on the wooden stand flaps its wings playfully nodding its head as if chatting, making Ini giggle and tiny ankle-high yellow duckling Pip chirp back playfully. Clean grass corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_05\u2014no duplicate characters, no extra people or extra pets.",
+      "passed": false
+    },
+    {
+      "storage_id": "clip_C17",
+      "id": "C17",
+      "kind": "clip",
+      "type": "routine",
+      "filename": "17_206s_q_queen_r_rabbit.mp4",
+      "slot_label": "205.62s\u2013217.10s",
+      "camera_move": "Low-Angle Rise",
+      "ingredients": [
+        "kf6.png"
+      ],
+      "prompt": "0-4 seconds: In the sunlit storybook meadow, Teacher adjusts her shiny gold paper crown with a graceful royal bow while tiny toddler Ini beams proudly in her miniature tiara giving a cute little royal wave beside teddy bear Barnaby. 4-8 seconds: Fluffy bunny Tilly hops joyfully in a soft circle around the pink tulips twitching her long ears playfully before pausing with a cozy gentle yawn and happy smile. Clean meadow corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_06\u2014no duplicate characters, no extra people or extra pets.",
+      "passed": false
+    },
+    {
+      "storage_id": "clip_C18",
+      "id": "C18",
+      "kind": "clip",
+      "type": "chorus_reusable",
+      "filename": "18_217s_chorus_storybook.mp4",
+      "slot_label": "136.82s\u2013145.50s, 179.10s\u2013186.60s, 217.10s\u2013225.00s, 272.74s\u2013280.38s, 312.43s\u2013319.26s",
+      "camera_move": "Side 3/4 Glide",
+      "ingredients": [
+        "kf6.png"
+      ],
+      "prompt": "0-4 seconds: CLOSED-MOUTH WARM SMILES ONLY (NO singing, NO lip-syncing). In the storybook meadow corner, Teacher, tiny toddler Ini, plush bear Barnaby, and bunny Tilly sway happily side to side clapping softly in steady joyful rhythm looking directly at the camera. 4-8 seconds: Barnaby does a cuddly waist-level wiggle, Tilly performs two soft joyful bunny hops, and Teacher and Ini blow cheerful gentle waves toward the lens. Keep home spots clear, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_06\u2014no duplicate characters, no extra people or extra pets.",
+      "passed": false
+    },
+    {
+      "storage_id": "clip_C19",
+      "id": "C19",
+      "kind": "clip",
+      "type": "routine",
+      "filename": "19_233s_s_sun_t_train.mp4",
+      "slot_label": "232.86s\u2013243.16s",
+      "camera_move": "Wide Establishing Push-In",
+      "ingredients": [
+        "kf7.png"
+      ],
+      "prompt": "0-4 seconds: On the sunny toy-railway lawn, Magi and Aarav point enthusiastically up toward the bright beaming cartoon sun in the blue sky shielding their grinning eyes playfully. 4-8 seconds: The colorful wooden toy train glides smoothly along the curved track around the lawn while Magi and Aarav pump their arms like train wheels going choo-choo, puppy Milo trots happily beside the track, and tiny ankle-high yellow duckling Pip waddles cheering. Clean lawn corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_07\u2014no duplicate characters, no extra people or extra pets.",
+      "passed": false
+    },
+    {
+      "storage_id": "clip_C20",
+      "id": "C20",
+      "kind": "clip",
+      "type": "routine",
+      "filename": "20_243s_u_umbrella_v_van.mp4",
+      "slot_label": "243.16s\u2013254.02s",
+      "camera_move": "Diagonal Left-to-Right Tracking",
+      "ingredients": [
+        "kf7.png"
+      ],
+      "prompt": "0-4 seconds: Magi pops open a cheerful bright rainbow umbrella holding it proudly over Aarav and tiny ankle-high yellow duckling Pip as a few sparkling playful cartoon raindrops twinkle briefly above the umbrella canopy. 4-8 seconds: The cute rounded pastel-yellow toy van rolls smoothly forward along the garden path behind them as puppy Milo wags happily and both boys wave cheerfully pretending to steer tiny steering wheels. Clean lawn corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_07\u2014no duplicate characters, no extra people or extra pets.",
+      "passed": false
+    },
+    {
+      "storage_id": "clip_C21",
+      "id": "C21",
+      "kind": "clip",
+      "type": "routine",
+      "filename": "21_254s_w_watch_x_xylophone.mp4",
+      "slot_label": "254.02s\u2013265.10s",
+      "camera_move": "Side 3/4 Glide",
+      "ingredients": [
+        "kf8.png"
+      ],
+      "prompt": "0-4 seconds: Inside the bright sunny music gazebo, Teacher raises her left wrist smiling warmly tapping her colorful oversized toy wristwatch twice while tiny toddler Ini peeks closely giggling in curiosity. 4-8 seconds: Magi happily taps bright rainbow bars on the wooden xylophone with two colorful wooden mallets in rhythmic motion while Ini claps along and puppy Milo bobs his spotted head playfully to the tune. Clean deck corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_08\u2014no duplicate characters, no extra people or extra pets.",
+      "passed": false
+    },
+    {
+      "storage_id": "clip_C22",
+      "id": "C22",
+      "kind": "clip",
+      "type": "chorus_reusable",
+      "filename": "22_265s_chorus_gazebo.mp4",
+      "slot_label": "152.38s\u2013159.28s, 265.10s\u2013272.74s, 319.26s\u2013328.28s, 337.30s\u2013342.10s",
+      "camera_move": "Wide Establishing Push-In",
+      "ingredients": [
+        "kf8.png"
+      ],
+      "prompt": "0-4 seconds: CLOSED-MOUTH WARM SMILES ONLY (NO singing, NO lip-syncing). Inside the sunny music gazebo, Teacher, Magi, tiny toddler Ini, and puppy Milo dance joyfully in place doing bouncy shoulder shrugs, sky-high reaches, and warm smiles directly toward the camera. 4-8 seconds: Magi taps a cute celebratory air-beat, Ini spins slightly once giggling, Teacher waves brightly, and Milo gives a cheerful tail-wagging bow. Keep home spots clear, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_08\u2014no duplicate characters, no extra people or extra pets.",
+      "passed": false
+    },
+    {
+      "storage_id": "clip_C23",
+      "id": "C23",
+      "kind": "clip",
+      "type": "routine",
+      "filename": "23_280s_two_more_letters.mp4",
+      "slot_label": "280.38s\u2013287.02s",
+      "camera_move": "Pet-Level Upward Tilt",
+      "ingredients": [
+        "kf8.png"
+      ],
+      "prompt": "0-4 seconds: Camera tilts smoothly up from smiling puppy Milo tapping his paw excitedly to tiny toddler Ini and Magi holding up two fingers high with wide-eyed happy anticipation. 4-8 seconds: Teacher smiles warmly clapping softly beside them as everyone bounces eagerly in rhythm looking straight at the camera ready for Y and Z. Clean deck corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_08\u2014no duplicate characters, no extra people or extra pets.",
+      "passed": false
+    },
+    {
+      "storage_id": "clip_C24",
+      "id": "C24",
+      "kind": "clip",
+      "type": "routine",
+      "filename": "24_287s_y_yoyo_z_zebra.mp4",
+      "slot_label": "287.02s\u2013295.02s",
+      "camera_move": "Diagonal Left-to-Right Tracking",
+      "ingredients": [
+        "kf9.png"
+      ],
+      "prompt": "0-4 seconds: In the golden celebration meadow, Teacher smoothly bounces a bright red yo-yo down and back up on its string twice while Magi and tiny toddler Ini watch in wide-eyed giggling amazement. 4-8 seconds: Beside Ini, the cute friendly black-and-white striped cartoon baby zebra steps playfully forward giving a gentle cheerful head bob as puppy Milo wags joyfully and tiny ankle-high yellow duckling Pip hops in delight. Open right sky space kept clear, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_09\u2014no duplicate characters, no extra people or extra pets.",
+      "passed": false
+    },
+    {
+      "storage_id": "clip_C25",
+      "id": "C25",
+      "kind": "clip",
+      "type": "finale",
+      "filename": "25_295s_zebra_big_cheer.mp4",
+      "slot_label": "295.02s\u2013305.60s",
+      "camera_move": "Low-Angle Rise",
+      "ingredients": [
+        "kf9.png"
+      ],
+      "prompt": "0-4 seconds: The adorable black-and-white striped baby zebra does a joyful little prancing twirl proudly showing off its stripes as gentle colorful paper confetti flutters softly around the celebration meadow. 4-8 seconds: Teacher, Magi, and tiny toddler Ini jump cheering with arms raised high while puppy Milo barks happily and tiny ankle-high yellow duckling Pip flaps joyfully near Ini's ankles. Open right sky space kept clear, no text, no labels, no watermarks. Exactly one of each listed character from KF_09\u2014no duplicate characters, no extra people or extra pets.",
+      "passed": false
+    },
+    {
+      "storage_id": "clip_C26",
+      "id": "C26",
+      "kind": "clip",
+      "type": "chorus_reusable",
+      "filename": "26_306s_finale_abc_dance.mp4",
+      "slot_label": "305.60s\u2013312.43s",
+      "camera_move": "Side 3/4 Glide",
+      "ingredients": [
+        "kf9.png"
+      ],
+      "prompt": "0-4 seconds: CLOSED-MOUTH WARM SMILES ONLY (NO singing, NO lip-syncing). Golden-hour ABC celebration dance as Teacher, Magi, tiny toddler Ini, puppy Milo, and tiny ankle-high yellow duckling Pip sway happily in unison with arms sweeping upward and sparkling eyes straight at the camera. 4-8 seconds: Joyful rhythmic clapping, a gentle happy bounce, cute baby zebra bobbing softly nearby, and warm proud smiles across the whole meadow. Open right sky space kept clear, no text, no labels, no watermarks. Exactly one of each listed character from KF_09\u2014no duplicate characters, no extra people or extra pets.",
+      "passed": false
+    },
+    {
+      "storage_id": "clip_C27",
+      "id": "C27",
+      "kind": "clip",
+      "type": "outro",
+      "filename": "27_337s_outro_goodbye_wave.mp4",
+      "slot_label": "342.10s\u2013350.10s",
+      "camera_move": "Serene Outro Pull-Back",
+      "ingredients": [
+        "kf9.png"
+      ],
+      "prompt": "0-4 seconds: Warm serene golden-hour finale as Teacher, Magi, and tiny toddler Ini wave both hands warmly toward the camera with proud gentle smiles while the friendly baby zebra nods happily behind them and puppy Milo waves a paw. 4-8 seconds: Slow gentle pull-back keeping the generous sunlit open sky completely clear on the right third for the end-card logo while everyone blows warm friendly goodbyes and tiny ankle-high yellow duckling Pip flutters softly. Clean grass corners, crystal-clear air, no text, no labels, no watermarks. Exactly one of each listed character from KF_09\u2014no duplicate characters, no extra people or extra pets.",
+      "passed": false
+    }
+  ]
+}</script>
+  <script>
+    const DATA = JSON.parse(document.getElementById("launcherData").textContent);
+    const STORAGE_KEY = "pip_milo_done_" + DATA.project_id;
+    let doneMap = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+    let activeFilter = "all";
+
+    document.getElementById("projectTitle").textContent = DATA.title + " — Prompt Launcher";
+    document.getElementById("clipCount").textContent = DATA.clip_count + " clips";
+    document.getElementById("kfCount").textContent = DATA.keyframe_count + " keyframes";
+    document.getElementById("creditEst").textContent = "~" + DATA.estimated_credits + " credits";
+    document.getElementById("audioDur").textContent = Number(DATA.total_duration_sec || 0).toFixed(2) + "s audio";
+
+    function saveDone() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(doneMap));
+      updateProgress();
+    }
+
+    function isItemDone(item) {
+      return Boolean(item.passed || doneMap[item.storage_id]);
+    }
+
+    function updateProgress() {
+      const total = DATA.items.length;
+      const done = DATA.items.filter(item => isItemDone(item)).length;
+      const remKf = DATA.items.filter(i => i.kind === "keyframe" && !isItemDone(i)).length;
+      const remClips = DATA.items.filter(i => i.kind === "clip" && !isItemDone(i)).length;
+      document.getElementById("progressText").textContent = `${done} / ${total}`;
+      const remEl = document.getElementById("remainingSummary");
+      if (remEl) {
+        remEl.textContent = `Remaining: ${remKf} KF, ${remClips} Clips`;
+      }
+    }
+
+    function matchesFilter(item, filter) {
+      if (filter === "all") return true;
+      if (filter === "todo") return !isItemDone(item);
+      if (filter === "passed") return isItemDone(item);
+      const t = (item.type || "").toLowerCase();
+      if (filter === "keyframe") return item.kind === "keyframe";
+      if (filter === "zone_intro") return t === "zone_intro";
+      if (filter === "chorus") return t.includes("chorus");
+      if (filter === "reveal") return t.includes("reveal");
+      if (filter === "finale_outro") return t === "finale" || t === "outro";
+      return true;
+    }
+
+    function badgeClass(item) {
+      if (item.kind === "keyframe") return "badge-keyframe";
+      const t = (item.type || "").toLowerCase();
+      if (["zone_intro", "chorus_reusable", "egg_reveal", "finale", "outro", "routine"].includes(t)) {
+        return "badge-" + t;
+      }
+      return "badge-default";
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function render() {
+      const grid = document.getElementById("cardGrid");
+      const visible = DATA.items.filter(i => matchesFilter(i, activeFilter));
+      if (!visible.length) {
+        grid.innerHTML = '<div class="empty">No items match this filter.</div>';
+        updateProgress();
+        return;
+      }
+      grid.innerHTML = visible.map(item => {
+        const isDone = isItemDone(item);
+        const statusLabel = item.passed ? "✓ PASSED" : (isDone ? "✓ DONE" : "⚡ GENERATE NOW");
+        const statusClass = isDone ? "passed" : "todo";
+        const ing = (item.ingredients || []).length
+          ? `<div class="ingredients">Ingredients: ${item.ingredients.map(x => `<code>${escapeHtml(x)}</code>`).join("")}</div>`
+          : "";
+        const slot = item.slot_label
+          ? `<span class="slot-pill">${escapeHtml(item.slot_label)}</span>`
+          : "";
+        const filePill = item.filename
+          ? `<span class="file-pill">${escapeHtml(item.filename)}</span>`
+          : "";
+        const cam = item.camera_move
+          ? `<span class="slot-pill">${escapeHtml(item.camera_move)}</span>`
+          : "";
+        return `
+          <article class="card ${isDone ? "done" : "todo"}" data-id="${escapeHtml(item.storage_id)}">
+            <div class="card-head">
+              <span class="card-id">${escapeHtml(item.id)}</span>
+              <span class="badge ${badgeClass(item)}">${escapeHtml(item.kind === "keyframe" ? "Keyframe" : (item.type || "clip"))}</span>
+              ${filePill}
+              ${slot}
+              ${cam}
+              <span class="status-tag ${statusClass}">${statusLabel}</span>
+            </div>
+            ${ing}
+            <pre class="prompt-text">${escapeHtml(item.prompt)}</pre>
+            <div class="actions">
+              <button class="copy-btn" data-copy="${escapeHtml(item.storage_id)}">Copy Prompt</button>
+              <button class="toggle-btn" data-toggle="${escapeHtml(item.storage_id)}">${isDone ? "Unmark Done" : "Mark Done"}</button>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      grid.querySelectorAll("[data-copy]").forEach(btn => {
+        btn.addEventListener("click", async () => {
+          const sid = btn.getAttribute("data-copy");
+          const item = DATA.items.find(x => x.storage_id === sid);
+          if (!item) return;
+          try {
+            await navigator.clipboard.writeText(item.prompt);
+          } catch {
+            const ta = document.createElement("textarea");
+            ta.value = item.prompt;
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand("copy");
+            document.body.removeChild(ta);
+          }
+          doneMap[sid] = true;
+          saveDone();
+          btn.textContent = "Copied ✓";
+          setTimeout(() => render(), 350);
+        });
+      });
+
+      grid.querySelectorAll("[data-toggle]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const sid = btn.getAttribute("data-toggle");
+          doneMap[sid] = !doneMap[sid];
+          saveDone();
+          render();
+        });
+      });
+
+      updateProgress();
+    }
+
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeFilter = btn.getAttribute("data-filter");
+        render();
+      });
+    });
+
+    document.getElementById("resetProgress").addEventListener("click", () => {
+      if (confirm("Reset all saved Done markers for this project?")) {
+        doneMap = {};
+        saveDone();
+        render();
+      }
+    });
+
+    render();
+  </script>
+</body>
+</html>
