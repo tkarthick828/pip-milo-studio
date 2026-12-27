@@ -110,48 +110,143 @@ def _find_letter_overlay_font() -> Path | None:
     return None
 
 
-def _build_letter_overlay_filters(project_dir: Path) -> list[str]:
-    """Build optional upper-left A-Z badge drawtext filters from letter_overlays.json."""
+def _hex_to_rgba(hex_color: str, alpha: int = 255) -> tuple[int, int, int, int]:
+    h = hex_color.lstrip("#")
+    if len(h) == 3:
+        h = "".join(ch * 2 for ch in h)
+    return (int(h[0:2], 16), int(h[2:4], 16), int(h[4:6], 16), alpha)
+
+
+def _generate_letter_badge_pngs(project_dir: Path) -> list[tuple[Path, float, float]]:
+    """Pre-render crisp rounded mixed-color A-Z sticker badge PNGs via Pillow."""
     overlays_path = project_dir / "letter_overlays.json"
     if not overlays_path.is_file():
         return []
     entries = json.loads(overlays_path.read_text(encoding="utf-8"))
     if not isinstance(entries, list) or not entries:
         return []
+
+    from PIL import Image, ImageDraw, ImageFont
+
+    badges_dir = project_dir / "badges"
+    badges_dir.mkdir(parents=True, exist_ok=True)
+
     font_path = _find_letter_overlay_font()
-    font_opt = f"fontfile='{_ffmpeg_escape_path(font_path)}':" if font_path else ""
-    filters: list[str] = []
+    font_letter = ImageFont.truetype(str(font_path), 116) if font_path else ImageFont.load_default()
+    font_word = ImageFont.truetype(str(font_path), 56) if font_path else ImageFont.load_default()
+    emoji_font_path = Path(r"C:\Windows\Fonts\seguiemj.ttf")
+    font_emoji = ImageFont.truetype(str(emoji_font_path), 96) if emoji_font_path.is_file() else None
+
+    results: list[tuple[Path, float, float]] = []
     for item in entries:
         letter = str(item.get("letter", "")).strip().upper()
         word = str(item.get("word", "")).strip()
+        icon = str(item.get("icon", "")).strip()
         if not letter:
             continue
         start = float(item.get("start", 0.0))
         end = float(item.get("end", start))
         if end <= start:
             continue
-        enable = f"between(t\\,{start:.2f}\\,{end:.2f})"
-        box_color = str(item.get("box_color", "#2563EB")).strip()
-        letter_color = str(item.get("letter_color", "#FFE033")).strip()
-        word_color = str(item.get("word_color", "#FFFFFF")).strip()
-        border_color = str(item.get("border_color", "#1E293B")).strip()
-        # Colorful per-slide letter badge in upper-left corner
-        filters.append(
-            f"drawtext={font_opt}text='{_ffmpeg_escape_text(letter)}':"
-            f"x=56:y=36:fontsize=124:fontcolor={letter_color}:"
-            f"borderw=9:bordercolor={border_color}:shadowx=5:shadowy=5:shadowcolor=black@0.55:"
-            f"box=1:boxcolor={box_color}@0.90:boxborderw=24:enable='{enable}'"
+
+        box_rgba = _hex_to_rgba(str(item.get("box_color", "#2563EB")), 242)
+        letter_rgba = _hex_to_rgba(str(item.get("letter_color", "#FFE033")), 255)
+        word_rgba = _hex_to_rgba(str(item.get("word_color", "#FFFFFF")), 255)
+        border_rgba = _hex_to_rgba(str(item.get("border_color", "#1E293B")), 255)
+
+        # Render icon crop cleanly first (full-color Segoe UI Emoji)
+        icon_img = None
+        if icon and font_emoji:
+            tmp_icon = Image.new("RGBA", (160, 160), (0, 0, 0, 0))
+            ImageDraw.Draw(tmp_icon).text((20, 20), icon, font=font_emoji, embedded_color=True)
+            bb = tmp_icon.getbbox()
+            if bb:
+                cropped = tmp_icon.crop(bb)
+                cropped.thumbnail((104, 104), Image.Resampling.LANCZOS)
+                icon_img = cropped
+
+        # Measure layout
+        probe = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
+        lb = probe.textbbox((0, 0), letter, font=font_letter, stroke_width=7)
+        lw = lb[2] - lb[0]
+        wb = probe.textbbox((0, 0), word, font=font_word, stroke_width=5) if word else (0, 0, 0, 0)
+        ww = wb[2] - wb[0]
+
+        card_h = 156
+        letter_tile_w = max(132, lw + 44)
+        icon_slot_w = (icon_img.width + 26) if icon_img else 0
+        word_slot_w = (ww + 36) if word else 0
+        card_w = letter_tile_w + icon_slot_w + word_slot_w + 26
+        pad = 14
+
+        canvas = Image.new("RGBA", (card_w + pad * 2, card_h + pad * 2), (0, 0, 0, 0))
+        draw = ImageDraw.Draw(canvas)
+
+        # Soft drop shadow + main rounded pill card
+        draw.rounded_rectangle(
+            (pad + 5, pad + 7, pad + card_w + 5, pad + card_h + 7),
+            radius=34,
+            fill=(0, 0, 0, 110),
         )
-        # Complementary mixed-color word label tucked neatly beside the big letter
+        draw.rounded_rectangle(
+            (pad, pad, pad + card_w, pad + card_h),
+            radius=34,
+            fill=(255, 255, 255, 238),
+            outline=border_rgba,
+            width=6,
+        )
+        # Vibrant mixed-color square tile for the big letter
+        draw.rounded_rectangle(
+            (pad + 10, pad + 10, pad + letter_tile_w - 2, pad + card_h - 10),
+            radius=26,
+            fill=box_rgba,
+            outline=border_rgba,
+            width=5,
+        )
+        # Big letter centered inside the colored tile
+        cx = pad + (letter_tile_w + 8) // 2
+        cy = pad + card_h // 2
+        draw.text(
+            (cx, cy),
+            letter,
+            font=font_letter,
+            fill=letter_rgba,
+            stroke_width=7,
+            stroke_fill=border_rgba,
+            anchor="mm",
+        )
+
+        # Paste cute cartoon sticker icon
+        x_cursor = pad + letter_tile_w + 14
+        if icon_img:
+            iy = pad + (card_h - icon_img.height) // 2
+            canvas.alpha_composite(icon_img, (x_cursor, iy))
+            x_cursor += icon_img.width + 18
+
+        # Word label in complementary mixed color pill
         if word:
-            filters.append(
-                f"drawtext={font_opt}text='{_ffmpeg_escape_text(word)}':"
-                f"x=214:y=78:fontsize=56:fontcolor={word_color}:"
-                f"borderw=7:bordercolor={border_color}:shadowx=4:shadowy=4:shadowcolor=black@0.55:"
-                f"box=1:boxcolor={border_color}@0.72:boxborderw=14:enable='{enable}'"
+            wy = pad + card_h // 2
+            draw.rounded_rectangle(
+                (x_cursor - 6, pad + 32, x_cursor + ww + 22, pad + card_h - 32),
+                radius=22,
+                fill=border_rgba,
             )
-    print(f"[render] Loaded {len(entries)} A-Z letter overlay(s) from {overlays_path.name}")
-    return filters
+            draw.text(
+                (x_cursor + 8, wy),
+                word,
+                font=font_word,
+                fill=word_rgba,
+                stroke_width=2,
+                stroke_fill=border_rgba,
+                anchor="lm",
+            )
+
+        out_path = badges_dir / f"{letter}.png"
+        canvas.save(out_path)
+        results.append((out_path, start, end))
+
+    print(f"[render] Generated {len(results)} A-Z sticker badge PNG(s) in {badges_dir}")
+    return results
 
 
 def _build_base_vf(slot: dict) -> str:
@@ -509,7 +604,6 @@ def render_project(project_id: str, burn_subs: bool = True) -> Path:
         fade_start = max(0.0, total_dur - END_FADE_SEC)
 
         vf_parts: list[str] = ["eq=saturation=1.10:contrast=1.03:brightness=0.01"]
-        vf_parts.extend(_build_letter_overlay_filters(project_dir))
         if burn_subs and srt_path:
             escaped_srt = _ffmpeg_escape_path(srt_path)
             vf_parts.append(f"subtitles='{escaped_srt}':force_style='{SUBTITLE_STYLE}'")
@@ -519,82 +613,71 @@ def render_project(project_id: str, burn_subs: bool = True) -> Path:
         else:
             print("[render] Warning: No .srt found in subtitles/; rendering without subtitles.")
 
+        badges = _generate_letter_badge_pngs(project_dir)
         wm_path = _find_brand_watermark()
+
+        inputs: list[str] = ["-i", str(merged_video), "-i", str(audio_path)]
+        next_idx = 2
+        wm_idx = None
         if wm_path:
             print(f"[render] Overlaying brand watermark: {wm_path.name}")
-            fc = (
-                f"[0:v]{','.join(vf_parts)}[vsub];"
-                f"[2:v]scale=145:-1,format=rgba,colorchannelmixer=aa=0.88[wm];"
-                f"[vsub][wm]overlay=W-w-28:26,fade=t=out:st={fade_start:.3f}:d={END_FADE_SEC:.3f}[vout]"
+            inputs.extend(["-i", str(wm_path)])
+            wm_idx = next_idx
+            next_idx += 1
+
+        badge_inputs: list[tuple[int, float, float]] = []
+        for bpath, bstart, bend in badges:
+            inputs.extend(["-i", str(bpath)])
+            badge_inputs.append((next_idx, bstart, bend))
+            next_idx += 1
+
+        fc_parts: list[str] = [f"[0:v]{','.join(vf_parts)}[vcur0]"]
+        cur_label = "vcur0"
+        step = 1
+        if wm_idx is not None:
+            fc_parts.append(f"[{wm_idx}:v]scale=145:-1,format=rgba,colorchannelmixer=aa=0.88[wm]")
+            fc_parts.append(f"[{cur_label}][wm]overlay=W-w-28:26[vcur{step}]")
+            cur_label = f"vcur{step}"
+            step += 1
+        for b_idx, bstart, bend in badge_inputs:
+            fc_parts.append(
+                f"[{cur_label}][{b_idx}:v]overlay=34:24:enable='between(t,{bstart:.2f},{bend:.2f})'[vcur{step}]"
             )
-            cmd_final = [
-                "ffmpeg",
-                "-y",
-                "-i",
-                str(merged_video),
-                "-i",
-                str(audio_path),
-                "-i",
-                str(wm_path),
-                "-filter_complex",
-                fc,
-                "-map",
-                "[vout]",
-                "-map",
-                "1:a:0",
-                "-af",
-                "loudnorm=I=-14:TP=-1.5:LRA=11",
-                "-c:v",
-                "libx264",
-                "-preset",
-                "medium",
-                "-crf",
-                "18",
-                "-r",
-                str(TARGET_FPS),
-                "-s",
-                f"{TARGET_W}x{TARGET_H}",
-                "-pix_fmt",
-                "yuv420p",
-                "-c:a",
-                "aac",
-                "-b:a",
-                "256k",
-                "-shortest",
-                str(final_output),
-            ]
-        else:
-            vf_parts.append(f"fade=t=out:st={fade_start:.3f}:d={END_FADE_SEC:.3f}")
-            cmd_final = [
-                "ffmpeg",
-                "-y",
-                "-i",
-                str(merged_video),
-                "-i",
-                str(audio_path),
-                "-vf",
-                ",".join(vf_parts),
-                "-af",
-                "loudnorm=I=-14:TP=-1.5:LRA=11",
-                "-c:v",
-                "libx264",
-                "-preset",
-                "medium",
-                "-crf",
-                "18",
-                "-r",
-                str(TARGET_FPS),
-                "-s",
-                f"{TARGET_W}x{TARGET_H}",
-                "-pix_fmt",
-                "yuv420p",
-                "-c:a",
-                "aac",
-                "-b:a",
-                "256k",
-                "-shortest",
-                str(final_output),
-            ]
+            cur_label = f"vcur{step}"
+            step += 1
+        fc_parts.append(f"[{cur_label}]fade=t=out:st={fade_start:.3f}:d={END_FADE_SEC:.3f}[vout]")
+
+        cmd_final = [
+            "ffmpeg",
+            "-y",
+            *inputs,
+            "-filter_complex",
+            ";".join(fc_parts),
+            "-map",
+            "[vout]",
+            "-map",
+            "1:a:0",
+            "-af",
+            "loudnorm=I=-14:TP=-1.5:LRA=11",
+            "-c:v",
+            "libx264",
+            "-preset",
+            "medium",
+            "-crf",
+            "18",
+            "-r",
+            str(TARGET_FPS),
+            "-s",
+            f"{TARGET_W}x{TARGET_H}",
+            "-pix_fmt",
+            "yuv420p",
+            "-c:a",
+            "aac",
+            "-b:a",
+            "256k",
+            "-shortest",
+            str(final_output),
+        ]
         subprocess.run(cmd_final, check=True)
 
     print(f"[render] DONE -> {final_output}")
