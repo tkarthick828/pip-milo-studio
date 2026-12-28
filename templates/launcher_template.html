@@ -18,6 +18,8 @@
       --done-bg: rgba(34, 197, 94, 0.12);
       --todo: #f59e0b;
       --todo-bg: rgba(245, 158, 11, 0.10);
+      --regen: #ef4444;
+      --regen-bg: rgba(239, 68, 68, 0.14);
       --badge-kf: #a855f7;
       --badge-intro: #38bdf8;
       --badge-chorus: #f59e0b;
@@ -123,6 +125,11 @@
       background: var(--todo-bg);
       box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.25);
     }
+    .card.regen {
+      border: 2px solid var(--regen);
+      background: var(--regen-bg);
+      box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.30);
+    }
     .card-head {
       display: flex;
       flex-wrap: wrap;
@@ -173,6 +180,30 @@
       background: rgba(245, 158, 11, 0.22);
       color: #fbbf24;
       border: 1px solid var(--todo);
+    }
+    .status-tag.regen {
+      background: rgba(239, 68, 68, 0.26);
+      color: #fca5a5;
+      border: 1px solid var(--regen);
+    }
+    .regen-note {
+      font-size: 0.84rem;
+      color: #fecaca;
+      background: rgba(127, 29, 29, 0.45);
+      border: 1px solid rgba(239, 68, 68, 0.5);
+      border-radius: 7px;
+      padding: 6px 10px;
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+    .filter-btn.regen-btn {
+      border-color: var(--regen);
+      color: #fca5a5;
+    }
+    .filter-btn.regen-btn.active {
+      background: rgba(239, 68, 68, 0.25);
+      border-color: var(--regen);
+      color: #fff;
     }
     .remaining-pill {
       color: #fbbf24 !important;
@@ -258,6 +289,7 @@
 
     <div class="toolbar">
       <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn regen-btn" data-filter="regen" id="regenFilterBtn">🔁 Regen (0)</button>
       <button class="filter-btn" data-filter="todo">Remaining (TODO)</button>
       <button class="filter-btn" data-filter="passed">Passed</button>
       <button class="filter-btn" data-filter="keyframe">Keyframes</button>
@@ -297,18 +329,24 @@
       const total = DATA.items.length;
       const done = DATA.items.filter(item => isItemDone(item)).length;
       const remKf = DATA.items.filter(i => i.kind === "keyframe" && !isItemDone(i)).length;
-      const remClips = DATA.items.filter(i => i.kind === "clip" && !isItemDone(i)).length;
+      const remClips = DATA.items.filter(i => i.kind === "clip" && !isItemDone(i) && !i.regen).length;
+      const regenCount = DATA.items.filter(i => i.regen && !doneMap[i.storage_id]).length;
       document.getElementById("progressText").textContent = `${done} / ${total}`;
+      const regenBtn = document.getElementById("regenFilterBtn");
+      if (regenBtn) {
+        regenBtn.textContent = `🔁 Regen (${regenCount})`;
+      }
       const remEl = document.getElementById("remainingSummary");
       if (remEl) {
-        remEl.textContent = `Remaining: ${remKf} KF, ${remClips} Clips`;
+        remEl.textContent = `Remaining: ${remKf} KF, ${remClips} Clips${regenCount ? `, ${regenCount} Regen` : ""}`;
       }
     }
 
     function matchesFilter(item, filter) {
       if (filter === "all") return true;
-      if (filter === "todo") return !isItemDone(item);
-      if (filter === "passed") return isItemDone(item);
+      if (filter === "regen") return Boolean(item.regen);
+      if (filter === "todo") return !isItemDone(item) && !item.regen;
+      if (filter === "passed") return isItemDone(item) && !item.regen;
       const t = (item.type || "").toLowerCase();
       if (filter === "keyframe") return item.kind === "keyframe";
       if (filter === "zone_intro") return t === "zone_intro";
@@ -345,8 +383,13 @@
       }
       grid.innerHTML = visible.map(item => {
         const isDone = isItemDone(item);
-        const statusLabel = item.passed ? "✓ PASSED" : (isDone ? "✓ DONE" : "⚡ GENERATE NOW");
-        const statusClass = isDone ? "passed" : "todo";
+        const isRegen = Boolean(item.regen) && !doneMap[item.storage_id];
+        const cardClass = isRegen ? "regen" : (isDone ? "done" : "todo");
+        const statusLabel = isRegen ? "🔁 REGEN" : (item.passed ? "✓ PASSED" : (isDone ? "✓ DONE" : "⚡ GENERATE NOW"));
+        const statusClass = isRegen ? "regen" : (isDone ? "passed" : "todo");
+        const regenNote = (item.regen && item.regen_reason)
+          ? `<div class="regen-note">Regen reason: ${escapeHtml(item.regen_reason)}</div>`
+          : "";
         const ing = (item.ingredients || []).length
           ? `<div class="ingredients">Ingredients: ${item.ingredients.map(x => `<code>${escapeHtml(x)}</code>`).join("")}</div>`
           : "";
@@ -360,7 +403,7 @@
           ? `<span class="slot-pill">${escapeHtml(item.camera_move)}</span>`
           : "";
         return `
-          <article class="card ${isDone ? "done" : "todo"}" data-id="${escapeHtml(item.storage_id)}">
+          <article class="card ${cardClass}" data-id="${escapeHtml(item.storage_id)}">
             <div class="card-head">
               <span class="card-id">${escapeHtml(item.id)}</span>
               <span class="badge ${badgeClass(item)}">${escapeHtml(item.kind === "keyframe" ? "Keyframe" : (item.type || "clip"))}</span>
@@ -369,6 +412,7 @@
               ${cam}
               <span class="status-tag ${statusClass}">${statusLabel}</span>
             </div>
+            ${regenNote}
             ${ing}
             <pre class="prompt-text">${escapeHtml(item.prompt)}</pre>
             <div class="actions">

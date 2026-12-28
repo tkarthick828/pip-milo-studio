@@ -46,6 +46,7 @@ def build_launcher(project_id: str) -> Path:
     keyframes_dir = project_dir / "keyframes"
     clips_dir = project_dir / "clips"
     passed_count = 0
+    regen_count = 0
     remaining_kf = 0
     remaining_clips = 0
 
@@ -77,8 +78,12 @@ def build_launcher(project_id: str) -> Path:
         cid = clip.get("id", "CLIP")
         fname = clip.get("filename", "")
         raw_prompt = clip.get("expanded_prompt") or clip.get("prompt", "")
-        is_passed = (bool(fname) and (clips_dir / fname).is_file()) or raw_prompt.strip().upper().startswith("DONE")
-        if is_passed:
+        is_regen = bool(clip.get("regen", False))
+        regen_reason = str(clip.get("regen_reason", "")).strip()
+        is_passed = (not is_regen) and ((bool(fname) and (clips_dir / fname).is_file()) or raw_prompt.strip().upper().startswith("DONE"))
+        if is_regen:
+            regen_count += 1
+        elif is_passed:
             passed_count += 1
         else:
             remaining_clips += 1
@@ -94,6 +99,8 @@ def build_launcher(project_id: str) -> Path:
                 "ingredients": clip.get("ingredients", clip.get("cast", [])),
                 "prompt": raw_prompt,
                 "passed": is_passed,
+                "regen": is_regen,
+                "regen_reason": regen_reason,
             }
         )
 
@@ -103,6 +110,7 @@ def build_launcher(project_id: str) -> Path:
         "clip_count": len(clips),
         "keyframe_count": len(keyframes),
         "passed_count": passed_count,
+        "regen_count": regen_count,
         "remaining_kf_count": remaining_kf,
         "remaining_clip_count": remaining_clips,
         "estimated_credits": len(clips) * CREDITS_PER_CLIP,
