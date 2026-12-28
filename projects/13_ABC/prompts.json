@@ -468,9 +468,7 @@
       "target_duration_sec": 8,
       "camera_move": "Side 3/4 Glide",
       "prompt": "0-4 seconds: On the sunny rainbow wooden stage, the teacher in lavender and the four kids in their starting row do a playful gentle side-to-side shoulder twist waving their arms, then smoothly bend down together touching the wooden stage floor with their fingertips. 4-8 seconds: Side 3/4 glide as the exact same five friends pop straight back up cheering with arms raised in a happy V-shape and big sparkling smiles. All five friends stay neatly spaced in their starting row on the wooden stage: boy far left, toddler girl center-left, teacher center-back, boy with glasses center-right, girl far right. Crystal-clear air, no text, no labels, no watermarks.",
-      "expanded_prompt": "0-4 seconds: On the sunny rainbow wooden stage, the teacher in lavender and the four kids in their starting row do a playful gentle side-to-side shoulder twist waving their arms, then smoothly bend down together touching the wooden stage floor with their fingertips. 4-8 seconds: Side 3/4 glide as the exact same five friends pop straight back up cheering with arms raised in a happy V-shape and big sparkling smiles. All five friends stay neatly spaced in their starting row on the wooden stage: boy far left, toddler girl center-left, teacher center-back, boy with glasses center-right, girl far right. Crystal-clear air, no text, no labels, no watermarks.",
-      "regen": true,
-      "regen_reason": "Duplicate Zoe after 360\u00b0 spin \u2014 switched to safe side-to-side twist"
+      "expanded_prompt": "0-4 seconds: On the sunny rainbow wooden stage, the teacher in lavender and the four kids in their starting row do a playful gentle side-to-side shoulder twist waving their arms, then smoothly bend down together touching the wooden stage floor with their fingertips. 4-8 seconds: Side 3/4 glide as the exact same five friends pop straight back up cheering with arms raised in a happy V-shape and big sparkling smiles. All five friends stay neatly spaced in their starting row on the wooden stage: boy far left, toddler girl center-left, teacher center-back, boy with glasses center-right, girl far right. Crystal-clear air, no text, no labels, no watermarks."
     },
     {
       "id": "C13",
@@ -490,9 +488,7 @@
       "target_duration_sec": 8,
       "camera_move": "Serene Outro Pull-Back",
       "prompt": "0-4 seconds: Warm cheerful wrap-up inside the sunny preschool classroom as the teacher in lavender beams proudly giving gentle high-fives to the boy in orange on the left and toddler girl in yellow center-left, while the single spotted puppy sitting far right lifts one paw happily. 4-8 seconds: Serene gentle pull-back as the exact same five friends wave warm bye-byes straight at the camera with big joyful smiles and the single tiny yellow duckling bounces softly in place flapping his tiny wings. All five friends stay in their starting spots: boy left, toddler girl center-left, teacher center-back, tiny yellow duckling center-right, spotted puppy far right, keeping the wooden floor corners completely empty. Crystal-clear air, no text, no labels, no watermarks.",
-      "expanded_prompt": "0-4 seconds: Warm cheerful wrap-up inside the sunny preschool classroom as the teacher in lavender beams proudly giving gentle high-fives to the boy in orange on the left and toddler girl in yellow center-left, while the single spotted puppy sitting far right lifts one paw happily. 4-8 seconds: Serene gentle pull-back as the exact same five friends wave warm bye-byes straight at the camera with big joyful smiles and the single tiny yellow duckling bounces softly in place flapping his tiny wings. All five friends stay in their starting spots: boy left, toddler girl center-left, teacher center-back, tiny yellow duckling center-right, spotted puppy far right, keeping the wooden floor corners completely empty. Crystal-clear air, no text, no labels, no watermarks.",
-      "regen": true,
-      "regen_reason": "Floating 'Milo' label + duplicate puppy + extra toddler \u2014 scrubbed names"
+      "expanded_prompt": "0-4 seconds: Warm cheerful wrap-up inside the sunny preschool classroom as the teacher in lavender beams proudly giving gentle high-fives to the boy in orange on the left and toddler girl in yellow center-left, while the single spotted puppy sitting far right lifts one paw happily. 4-8 seconds: Serene gentle pull-back as the exact same five friends wave warm bye-byes straight at the camera with big joyful smiles and the single tiny yellow duckling bounces softly in place flapping his tiny wings. All five friends stay in their starting spots: boy left, toddler girl center-left, teacher center-back, tiny yellow duckling center-right, spotted puppy far right, keeping the wooden floor corners completely empty. Crystal-clear air, no text, no labels, no watermarks."
     },
     {
       "id": "C14",
@@ -1109,9 +1105,10 @@
       "end": 305.6
     },
     {
-      "clip_id": "C26",
+      "clip_id": "C07",
       "start": 305.6,
-      "end": 312.43
+      "end": 312.43,
+      "zoom": 1.06
     },
     {
       "clip_id": "C18",
