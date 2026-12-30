@@ -1,0 +1,22 @@
+EPISODE: fruits_10_pear — Guess the Soft Green Bell Fruit! #10
+TARGET: Pear | COLOR HINT: Soft Green | EGG: Soft Green Surprise Egg
+SOUND CUE: Gentle bell ding + soft crisp nibble SFX
+
+=== PLACE THESE FILES IN THIS FOLDER ===
+- silhouette.png  (required, 9:16 vertical)
+- reveal.png      (required, 9:16 vertical)
+- voiceover.mp3   (required, ~18-24s English VO)
+- bgm.mp3         (optional light music bed)
+
+=== SILHOUETTE IMAGE PROMPT ===
+Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, bright soft studio lighting with gentle shadows, vibrant pastel colors, expressive eyes with natural catchlights, vertical 9:16 composition, clean solid soft pastel lime-cream background (#EEF8DC) with generous empty space at top and bottom. In the center floats a bold mossy-green shadow silhouette of a classic bell-shaped fruit (narrow top, plump bottom) with a little stem and leaf, stamped with a glowing soft-yellow 3D question mark '?' right in the middle. Peeking curiously upward from the bottom-left and bottom-right corners are tiny fluffy yellow duckling Pip (smaller than Milo) with a tiny head feather tuft, orange beak, and sky-blue sailor neck-scarf, and cute spotted brown-and-white puppy Milo with floppy ears and a purple collar with a tiny gold bell, tilting their heads curiously. No words, no labels, no watermarks.
+
+=== REVEAL IMAGE PROMPT ===
+Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, bright soft studio lighting with gentle shadows, vibrant pastel colors, expressive eyes with natural catchlights, vertical 9:16 composition, exact same clean solid soft pastel lime-cream background (#EEF8DC) with generous empty space at top and bottom. In the exact center gleams a big glossy soft-green 3D pear with warm golden-blush speckles, a sturdy little brown stem, and a crisp green leaf, surrounded by fresh golden-green sparkles and floating star petals. At the bottom edges, tiny fluffy yellow duckling Pip (smaller than Milo) in a sky-blue sailor neck-scarf waves both wings happily, and cute spotted brown-and-white puppy Milo in a purple collar with a tiny gold bell barks with delight. No text, no labels, no watermarks.
+
+=== VOICEOVER SCRIPT ===
+Ding-a-ling! Who looks like a yummy green bell?
+I am narrow at the top and round and chubby at the bottom. I wear soft green skin and taste sweet and juicy when you bite!
+3... 2... 1...
+It is a Pear! Sweet! Pears grow on tall leafy trees and are shaped just like a cute little bell!
+What a super guess! See you in the next puzzle with Pip & Milo!

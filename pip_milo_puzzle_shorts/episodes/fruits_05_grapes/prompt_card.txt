@@ -1,0 +1,22 @@
+EPISODE: fruits_05_grapes — Guess the Tiny Purple Bunch Fruit! #5
+TARGET: Grapes | COLOR HINT: Purple | EGG: Glossy Purple Surprise Egg
+SOUND CUE: Playful rapid bubble-pop SFX (pop-pop-pop!) + twinkle chime
+
+=== PLACE THESE FILES IN THIS FOLDER ===
+- silhouette.png  (required, 9:16 vertical)
+- reveal.png      (required, 9:16 vertical)
+- voiceover.mp3   (required, ~18-24s English VO)
+- bgm.mp3         (optional light music bed)
+
+=== SILHOUETTE IMAGE PROMPT ===
+Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, bright soft studio lighting with gentle shadows, vibrant pastel colors, expressive eyes with natural catchlights, vertical 9:16 composition, clean solid soft pastel lavender background (#F1E4FA) with generous empty space at top and bottom. In the center floats a bold deep-plum shadow silhouette of a cluster of tiny round berries hanging from a curly vine stem, marked with a glowing lilac-white 3D question mark '?' right in the middle and tiny faint sparkle dots. Peeking curiously upward from the bottom-left and bottom-right corners are tiny fluffy yellow duckling Pip (smaller than Milo) with a tiny head feather tuft, orange beak, and sky-blue sailor neck-scarf, and cute spotted brown-and-white puppy Milo with floppy ears and a purple collar with a tiny gold bell, looking up curiously. No words, no labels, no watermarks.
+
+=== REVEAL IMAGE PROMPT ===
+Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, bright soft studio lighting with gentle shadows, vibrant pastel colors, expressive eyes with natural catchlights, vertical 9:16 composition, exact same clean solid soft pastel lavender background (#F1E4FA) with generous empty space at top and bottom. In the exact center hangs a plump glossy bunch of shiny deep-purple 3D grapes with bright specular highlights, a curly brown stem, and two vibrant green vine leaves, surrounded by shimmering lavender sparkles and tiny floating star bubbles. At the bottom edges, tiny fluffy yellow duckling Pip (smaller than Milo) in a sky-blue sailor neck-scarf bounces cheering, and cute spotted brown-and-white puppy Milo in a purple collar with a tiny gold bell jumps joyfully. No text, no labels, no watermarks.
+
+=== VOICEOVER SCRIPT ===
+Giggle time! Look at this bumpy purple shadow!
+We are tiny, round, and sweet, and we love to hug together in a big bunch. You can pop us in your mouth one by one!
+3... 2... 1...
+They are Grapes! Pop, pop, pop! Purple grapes grow hanging on twisty green vines in the sunshine!
+You are grape at puzzles! See you next time with Pip & Milo!

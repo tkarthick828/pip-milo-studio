@@ -1,0 +1,22 @@
+EPISODE: fruits_03_orange — Guess the Juicy Orange Fruit! #3
+TARGET: Orange | COLOR HINT: Bright Orange | EGG: Bright Orange Surprise Egg
+SOUND CUE: Juicy splash-pop SFX + sunny marimba chord
+
+=== PLACE THESE FILES IN THIS FOLDER ===
+- silhouette.png  (required, 9:16 vertical)
+- reveal.png      (required, 9:16 vertical)
+- voiceover.mp3   (required, ~18-24s English VO)
+- bgm.mp3         (optional light music bed)
+
+=== SILHOUETTE IMAGE PROMPT ===
+Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, bright soft studio lighting with gentle shadows, vibrant pastel colors, expressive eyes with natural catchlights, vertical 9:16 composition, clean solid soft pastel apricot-cream background (#FFEBD2) with generous empty space at top and bottom. In the center floats a bold deep-tangerine shadow silhouette of a plump round citrus fruit with one little leaf stub, marked with a glowing cream-yellow 3D question mark '?' inside the shadow and tiny floating bubble outlines. Peeking curiously upward from the bottom-left and bottom-right corners are tiny fluffy yellow duckling Pip (smaller than Milo) with a tiny head feather tuft, orange beak, and sky-blue sailor neck-scarf, and cute spotted brown-and-white puppy Milo with floppy ears and a purple collar with a tiny gold bell, looking up excitedly. No words, no labels, no watermarks.
+
+=== REVEAL IMAGE PROMPT ===
+Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, bright soft studio lighting with gentle shadows, vibrant pastel colors, expressive eyes with natural catchlights, vertical 9:16 composition, exact same clean solid soft pastel apricot-cream background (#FFEBD2) with generous empty space at top and bottom. In the exact center gleams a plump glossy bright-orange 3D orange with textured dimpled skin and a fresh green leaf beside a cute smiling orange slice, surrounded by sparkly citrus-gold bubbles and radiant star bursts. At the bottom edges, tiny fluffy yellow duckling Pip (smaller than Milo) in a sky-blue sailor neck-scarf hops joyfully, and cute spotted brown-and-white puppy Milo in a purple collar with a tiny gold bell raises one paw cheering. No text, no labels, no watermarks.
+
+=== VOICEOVER SCRIPT ===
+Peek-a-boo! Ready to solve a super juicy puzzle today?
+I am round like a bouncy ball and have the exact same name as my bright color. Squeeze me tight and I make sweet sunny juice!
+3... 2... 1...
+It is an Orange! Splash, splash! Oranges are full of tangy sweetness and sunshine goodness!
+Orange you glad we guessed it? See you next time with Pip & Milo!

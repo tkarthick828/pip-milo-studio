@@ -1,0 +1,22 @@
+EPISODE: fruits_09_blueberry — Guess the Tiny Blue Berry! #9
+TARGET: Blueberry | COLOR HINT: Bright Blue | EGG: Bright Blue Surprise Egg
+SOUND CUE: Cute tiny plink-bloop SFX + sparkly glockenspiel run
+
+=== PLACE THESE FILES IN THIS FOLDER ===
+- silhouette.png  (required, 9:16 vertical)
+- reveal.png      (required, 9:16 vertical)
+- voiceover.mp3   (required, ~18-24s English VO)
+- bgm.mp3         (optional light music bed)
+
+=== SILHOUETTE IMAGE PROMPT ===
+Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, bright soft studio lighting with gentle shadows, vibrant pastel colors, expressive eyes with natural catchlights, vertical 9:16 composition, clean solid soft pastel sky-blue background (#DFF0FF) with generous empty space at top and bottom. In the center floats a bold royal-navy shadow silhouette of a plump little round berry (plus one smaller buddy berry beside it) with cute tiny star-shaped crowns on top, featuring a glowing icy-cyan 3D question mark '?' right in the middle. Peeking curiously upward from the bottom-left and bottom-right corners are tiny fluffy yellow duckling Pip (smaller than Milo) with a tiny head feather tuft, orange beak, and sky-blue sailor neck-scarf, and cute spotted brown-and-white puppy Milo with floppy ears and a purple collar with a tiny gold bell, squinting curiously. No words, no labels, no watermarks.
+
+=== REVEAL IMAGE PROMPT ===
+Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, bright soft studio lighting with gentle shadows, vibrant pastel colors, expressive eyes with natural catchlights, vertical 9:16 composition, exact same clean solid soft pastel sky-blue background (#DFF0FF) with generous empty space at top and bottom. In the exact center gleams a cluster of three plump glossy deep-blue 3D blueberries with soft powdery sheen, cute star-shaped calyx crowns, and two tiny green leaves, surrounded by sparkling sapphire bubbles and white diamond stars. At the bottom edges, tiny fluffy yellow duckling Pip (smaller than Milo) in a sky-blue sailor neck-scarf hops sky-high, and cute spotted brown-and-white puppy Milo in a purple collar with a tiny gold bell cheers excitedly. No text, no labels, no watermarks.
+
+=== VOICEOVER SCRIPT ===
+Tiny alert! What cute blue surprise is bouncing here?
+I am super small, round, and bright blue with a tiny star-shaped crown. I love to jump into yummy pancakes and muffins!
+3... 2... 1...
+It is a Blueberry! Boing, boing! Blueberries are tiny power-berries that make breakfast extra bright and sweet!
+High-five, smart cookie! See you next time with Pip & Milo!

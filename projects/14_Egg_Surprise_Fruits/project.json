@@ -1,0 +1,50 @@
+{
+  "project_id": "14_Egg_Surprise_Fruits",
+  "title": "Egg Surprise! 12 Dancing Fruits for Kids (Apple, Banana, Mango & More) | Pip & Milo",
+  "theme": "4-Garden Magic Fruit Picnic — Anthropomorphic Dancing Fruits",
+  "resolution": "1920x1080",
+  "fps": 30,
+  "audio_file": "Audio_Tracks/14_Egg_Surprise_Fruits/egg_surprise_fruits_combined.mp3",
+  "audio_parts_source": [
+    "Audio_Tracks/14_Egg_Surprise_Fruits/Part 1.mp3",
+    "Audio_Tracks/14_Egg_Surprise_Fruits/Part 2.mp3"
+  ],
+  "total_duration_sec": 333.35,
+  "unique_clip_count": 24,
+  "keyframe_count": 5,
+  "timeline_slot_count": 24,
+  "outro": {
+    "video_path": "Brand_Assets/Outro_02_Pip_Clean.mp4",
+    "audio_path": "Brand_Assets/Outro_Goodbye_Jingle.mp3"
+  },
+  "fruits_audited_from_song": [
+    { "num": 1, "zone": "ZONE_1", "egg_color": "shiny red", "fruit": "Apple", "time": "11.12-25.04" },
+    { "num": 2, "zone": "ZONE_1", "egg_color": "sunny yellow", "fruit": "Banana", "time": "25.04-40.48" },
+    { "num": 3, "zone": "ZONE_1", "egg_color": "bright orange", "fruit": "Orange", "time": "40.48-55.62" },
+    { "num": 4, "zone": "ZONE_2", "egg_color": "big green", "fruit": "Watermelon", "time": "71.42-85.98" },
+    { "num": 5, "zone": "ZONE_2", "egg_color": "glossy purple", "fruit": "Grapes", "time": "85.98-102.36" },
+    { "num": 6, "zone": "ZONE_2", "egg_color": "cute pink", "fruit": "Strawberry", "time": "102.36-116.72" },
+    { "num": 7, "zone": "ZONE_3", "egg_color": "shiny golden", "fruit": "Mango", "time": "195.92-211.30" },
+    { "num": 8, "zone": "ZONE_3", "egg_color": "spiky brown", "fruit": "Pineapple", "time": "211.30-226.44" },
+    { "num": 9, "zone": "ZONE_3", "egg_color": "bright blue", "fruit": "Blueberry", "time": "226.44-245.02" },
+    { "num": 10, "zone": "ZONE_4", "egg_color": "soft green", "fruit": "Pear", "time": "255.00-271.70" },
+    { "num": 11, "zone": "ZONE_4", "egg_color": "warm peach", "fruit": "Peach", "time": "271.70-286.60" },
+    { "num": 12, "zone": "ZONE_4", "egg_color": "sparkling red", "fruit": "Twin Cherries", "time": "286.60-301.30" }
+  ],
+  "youtube": {
+    "title": "Egg Surprise! 12 Dancing Fruits for Kids | Apple, Banana, Mango & More | Pip & Milo",
+    "audience": "Yes, it's made for kids",
+    "made_for_kids": true,
+    "tags": [
+      "surprise eggs fruits",
+      "dancing fruits for toddlers",
+      "egg surprise song",
+      "learn fruits for kids",
+      "apple banana orange watermelon",
+      "grapes strawberry mango pineapple",
+      "blueberry pear peach cherry",
+      "pip and milo",
+      "funny dancing fruit"
+    ]
+  }
+}

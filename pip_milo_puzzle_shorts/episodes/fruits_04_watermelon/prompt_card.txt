@@ -1,0 +1,22 @@
+EPISODE: fruits_04_watermelon — Guess the Big Striped Summer Fruit! #4
+TARGET: Watermelon | COLOR HINT: Green & Pink | EGG: Big Green Striped Surprise Egg
+SOUND CUE: Refreshingly juicy slurp/splash SFX + happy ukulele strum
+
+=== PLACE THESE FILES IN THIS FOLDER ===
+- silhouette.png  (required, 9:16 vertical)
+- reveal.png      (required, 9:16 vertical)
+- voiceover.mp3   (required, ~18-24s English VO)
+- bgm.mp3         (optional light music bed)
+
+=== SILHOUETTE IMAGE PROMPT ===
+Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, bright soft studio lighting with gentle shadows, vibrant pastel colors, expressive eyes with natural catchlights, vertical 9:16 composition, clean solid soft pastel mint-green background (#E2F7E5) with generous empty space at top and bottom. In the center floats a big bold dark-emerald shadow silhouette of a wide rounded melon with a cute slice shape silhouette beside it, stamped with a glowing watermelon-pink 3D question mark '?' right in the middle. Peeking curiously upward from the bottom-left and bottom-right corners are tiny fluffy yellow duckling Pip (smaller than Milo) with a tiny head feather tuft, orange beak, and sky-blue sailor neck-scarf, and cute spotted brown-and-white puppy Milo with floppy ears and a purple collar with a tiny gold bell, amazed at the giant shadow. No words, no labels, no watermarks.
+
+=== REVEAL IMAGE PROMPT ===
+Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, bright soft studio lighting with gentle shadows, vibrant pastel colors, expressive eyes with natural catchlights, vertical 9:16 composition, exact same clean solid soft pastel mint-green background (#E2F7E5) with generous empty space at top and bottom. In the exact center gleams a big glossy striped green 3D watermelon with a juicy bright-pink cut wedge showing shiny little black seeds and sparkling dewdrops, surrounded by pink-and-green sparkle bursts and cool splash stars. At the bottom edges, tiny fluffy yellow duckling Pip (smaller than Milo) in a sky-blue sailor neck-scarf flaps happily, and cute spotted brown-and-white puppy Milo in a purple collar with a tiny gold bell grins wide wagging his tail. No text, no labels, no watermarks.
+
+=== VOICEOVER SCRIPT ===
+Whoa, this shadow is super big! What could it be?
+On the outside I wear green stripes, and inside I am bright juicy pink. I have tiny black seeds and keep you cool on hot summer days!
+3... 2... 1...
+It is a Watermelon! Splish-splash! Watermelons are giant, refreshing, and mostly made of yummy water!
+Awesome guessing, friend! See you in the next puzzle with Pip & Milo!

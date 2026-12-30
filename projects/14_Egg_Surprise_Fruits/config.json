@@ -1,0 +1,13 @@
+{
+  "project_id": "14_Egg_Surprise_Fruits",
+  "title": "Egg Surprise! 12 Dancing Fruits for Kids (Apple, Banana, Mango & More) | Pip & Milo",
+  "theme": "4-Garden Magic Fruit Picnic — Anthropomorphic Dancing Fruits",
+  "resolution": "1920x1080",
+  "fps": 30,
+  "audio_file": "Audio_Tracks/14_Egg_Surprise_Fruits/egg_surprise_fruits_combined.mp3",
+  "total_duration_sec": 333.35,
+  "keyframe_count": 5,
+  "clip_count": 24,
+  "estimated_credits": 240,
+  "outro_rotation_note": "Project 14 -> (14 - 1) % 4 + 1 = 2 -> Outro_02_Pip_Clean.mp4"
+}

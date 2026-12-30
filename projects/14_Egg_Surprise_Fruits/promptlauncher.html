@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>14_Egg_Surprise_Fruits — Remaining 16 Clips (8 Gemini 10s + 8 Veo 8s) — Prompt Launcher</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #181c26;
+      --surface-hover: #1f2432;
+      --border: #2b3144;
+      --text: #eef1f7;
+      --muted: #9aa4bc;
+      --accent: #6c8cff;
+      --accent-soft: rgba(108, 140, 255, 0.16);
+      --done: #22c55e;
+      --done-bg: rgba(34, 197, 94, 0.12);
+      --todo: #f59e0b;
+      --todo-bg: rgba(245, 158, 11, 0.10);
+      --regen: #ef4444;
+      --regen-bg: rgba(239, 68, 68, 0.14);
+      --badge-kf: #a855f7;
+      --badge-intro: #38bdf8;
+      --badge-chorus: #f59e0b;
+      --badge-reveal: #ec4899;
+      --badge-finale: #10b981;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 24px;
+      line-height: 1.45;
+    }
+    .container { max-width: 1120px; margin: 0 auto; }
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    header h1 { margin: 0 0 6px; font-size: 1.45rem; }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .meta span {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .progress-box {
+      text-align: right;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .progress-box strong { color: var(--done); font-size: 1.1rem; }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+      align-items: center;
+    }
+    .filter-btn {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 14px;
+      cursor: pointer;
+      font-size: 0.88rem;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .filter-btn:hover { background: var(--surface-hover); }
+    .filter-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: #c7d4ff;
+      font-weight: 600;
+    }
+    .reset-btn {
+      margin-left: auto;
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 12px;
+      cursor: pointer;
+      font-size: 0.82rem;
+    }
+    .reset-btn:hover { color: var(--text); border-color: #47506d; }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .card.done {
+      border: 2px solid var(--done);
+      background: var(--done-bg);
+      opacity: 0.88;
+    }
+    .card.todo {
+      border: 2px solid var(--todo);
+      background: var(--todo-bg);
+      box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.25);
+    }
+    .card.regen {
+      border: 2px solid var(--regen);
+      background: var(--regen-bg);
+      box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.30);
+    }
+    .card-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .card-id { font-weight: 700; font-size: 1rem; }
+    .file-pill, .slot-pill {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.8rem;
+      color: var(--muted);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 2px 8px;
+    }
+    .badge {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 3px 8px;
+      border-radius: 999px;
+      color: #fff;
+    }
+    .badge-keyframe { background: var(--badge-kf); }
+    .badge-zone_intro { background: var(--badge-intro); color: #082032; }
+    .badge-chorus_reusable { background: var(--badge-chorus); color: #2b1800; }
+    .badge-egg_reveal { background: var(--badge-reveal); }
+    .badge-finale, .badge-outro { background: var(--badge-finale); color: #032116; }
+    .badge-routine, .badge-default { background: #475569; }
+    .status-tag {
+      margin-left: auto;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      padding: 3px 10px;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+    .status-tag.passed {
+      background: rgba(34, 197, 94, 0.22);
+      color: #4ade80;
+      border: 1px solid var(--done);
+    }
+    .status-tag.todo {
+      background: rgba(245, 158, 11, 0.22);
+      color: #fbbf24;
+      border: 1px solid var(--todo);
+    }
+    .status-tag.regen {
+      background: rgba(239, 68, 68, 0.26);
+      color: #fca5a5;
+      border: 1px solid var(--regen);
+    }
+    .regen-note {
+      font-size: 0.84rem;
+      color: #fecaca;
+      background: rgba(127, 29, 29, 0.45);
+      border: 1px solid rgba(239, 68, 68, 0.5);
+      border-radius: 7px;
+      padding: 6px 10px;
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+    .filter-btn.regen-btn {
+      border-color: var(--regen);
+      color: #fca5a5;
+    }
+    .filter-btn.regen-btn.active {
+      background: rgba(239, 68, 68, 0.25);
+      border-color: var(--regen);
+      color: #fff;
+    }
+    .remaining-pill {
+      color: #fbbf24 !important;
+      border-color: var(--todo) !important;
+      background: rgba(245, 158, 11, 0.12) !important;
+      font-weight: 600;
+    }
+    .ingredients {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .ingredients code {
+      color: #d6e0ff;
+      background: var(--bg);
+      padding: 1px 6px;
+      border-radius: 4px;
+      margin-right: 4px;
+    }
+    .prompt-text {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px;
+      font-size: 0.9rem;
+      white-space: pre-wrap;
+      word-break: break-word;
+      margin: 0 0 12px;
+    }
+    .actions {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+    .copy-btn {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 8px 16px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 0.88rem;
+    }
+    .copy-btn:hover { filter: brightness(1.08); }
+    .toggle-btn {
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 12px;
+      cursor: pointer;
+      font-size: 0.82rem;
+    }
+    .empty {
+      text-align: center;
+      color: var(--muted);
+      padding: 40px 20px;
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1 id="projectTitle">Pip &amp; Milo Studio</h1>
+        <div class="meta">
+          <span id="clipCount">0 clips</span>
+          <span id="kfCount">0 keyframes</span>
+          <span id="creditEst">~0 credits</span>
+          <span id="audioDur">0.00s audio</span>
+          <span id="remainingSummary" class="remaining-pill">Remaining: 0</span>
+        </div>
+      </div>
+      <div class="progress-box">
+        <div>Passed / Completed</div>
+        <strong id="progressText">0 / 0</strong>
+      </div>
+    </header>
+
+    <div class="toolbar">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn regen-btn" data-filter="regen" id="regenFilterBtn">🔁 Regen (0)</button>
+      <button class="filter-btn" data-filter="todo">Remaining (TODO)</button>
+      <button class="filter-btn" data-filter="passed">Passed</button>
+      <button class="filter-btn" data-filter="keyframe">Keyframes</button>
+      <button class="filter-btn" data-filter="zone_intro">Zone Intros</button>
+      <button class="filter-btn" data-filter="chorus">Choruses</button>
+      <button class="filter-btn" data-filter="reveal">Reveals</button>
+      <button class="filter-btn" data-filter="finale_outro">Finale/Outro</button>
+      <button class="reset-btn" id="resetProgress">Reset Progress</button>
+    </div>
+
+    <div class="grid" id="cardGrid"></div>
+  </div>
+
+  <script id="launcherData" type="application/json">{"project_id": "14_Egg_Surprise_Fruits", "title": "14_Egg_Surprise_Fruits — Remaining 16 Clips (8 Gemini 10s + 8 Veo 8s)", "clip_count": 16, "keyframe_count": 0, "passed_count": 0, "regen_count": 0, "remaining_kf_count": 0, "remaining_clip_count": 16, "estimated_credits": 80, "total_duration_sec": 333.35, "items": [{"storage_id": "clip_CLIP_02", "id": "CLIP_02", "kind": "clip", "type": "Gemini 10s · fruit_reveal_10s", "filename": "02_011s_red_egg_apple_dance.mp4", "slot_label": "11.12s–25.04s (13.92s)", "camera_move": "Medium side 3/4 -> close-up bounce reveal", "ingredients": ["keyframes/kf1.png"], "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, [10-SECOND CLIP] In the sunny morning apple orchard, a giant glossy shiny RED surprise egg bounces onto the checkered table. The giant glossy surprise egg stands the EXACT same height as tiny 2-year-old toddler Ini (about waist-high to Teacher) — identical consistent egg scale across every clip. Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers). From 0 to 5 seconds Teacher raises the big rainbow toy hammer high and gently breaks the top of the red egg ('tap, tap, crack!') with bright sparkle puffs while Magi and Ini gasp happily; from 5 to 10 seconds out pops a bouncy RED APPLE as a cute anthropomorphic 3D cartoon fruit character with big sparkling eyes, a joyful smiling mouth, little stubby cartoon arms and hands, and tiny dancing feet, wearing a tiny green leaf cap! The smiling red apple takes a funny crunch-bounce, pumps both little arms side to side, wiggles its hips, and kicks its tiny feet in a joyful crunchy dance as the kids clap. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [GEMINI 10s | CLIP 02]", "passed": false, "regen": false, "regen_reason": ""}, {"storage_id": "clip_CLIP_04", "id": "CLIP_04", "kind": "clip", "type": "Gemini 10s · fruit_reveal_10s", "filename": "04_040s_orange_egg_orange_dance.mp4", "slot_label": "40.48s–55.62s (15.14s)", "camera_move": "Gentle slow arc left-to-right", "ingredients": ["keyframes/kf1.png"], "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, [10-SECOND CLIP] In the sunny morning apple orchard, a giant glossy BRIGHT ORANGE surprise egg rolls onto the checkered table. The giant glossy surprise egg stands the EXACT same height as tiny 2-year-old toddler Ini (about waist-high to Teacher) — identical consistent egg scale across every clip. Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers). From 0 to 5 seconds Teacher swings the big rainbow toy hammer cleanly onto the top of the orange egg and cracks it open in shiny orange bubbles and sparkles; from 5 to 10 seconds out pops a plump round ORANGE as a cute anthropomorphic 3D cartoon fruit character with big sparkling eyes, a joyful smiling mouth, little stubby cartoon arms and hands, and tiny dancing feet. The giggling orange does a bouncy spin-jump, shakes both little hands high above its head, pops up and down on its stubby feet, and flashes a big cheeky wink while Magi and Ini giggle. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [GEMINI 10s | CLIP 04]", "passed": false, "regen": false, "regen_reason": ""}, {"storage_id": "clip_CLIP_05", "id": "CLIP_05", "kind": "clip", "type": "Gemini 10s · chorus_10s", "filename": "05_055s_zone1_chorus_bridge.mp4", "slot_label": "55.62s–71.42s (15.80s)", "camera_move": "Centered medium wide -> lively rhythm zoom", "ingredients": ["keyframes/kf1.png"], "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, [10-SECOND CLIP] In the sunny morning apple orchard, the three cute dancing fruits—red Apple, curvy yellow Banana, and round Orange (each with big smiling eyes, happy mouths, little cartoon arms/hands, and tiny dancing feet)—stand side by side on the checkered table. Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers) rested lightly on Teacher's shoulder. From 0 to 5 seconds Teacher, Magi, Ini, and all three dancing fruits reach both hands high toward the sky and sway smiling at the camera; from 5 to 10 seconds everyone does a fun hip-wiggle, little spin, and joyful jump with confetti sparkles. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [GEMINI 10s | CLIP 05]", "passed": false, "regen": false, "regen_reason": ""}, {"storage_id": "clip_CLIP_06", "id": "CLIP_06", "kind": "clip", "type": "Gemini 10s · fruit_reveal_10s", "filename": "06_071s_green_egg_watermelon_dance.mp4", "slot_label": "71.42s–85.98s (14.56s)", "camera_move": "High-angle top-3/4 -> dramatic pop zoom-out", "ingredients": ["keyframes/kf2.png"], "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, [10-SECOND CLIP] In the pastel berry garden gazebo, a giant glossy BIG GREEN striped surprise egg lands on the mint-checkered table. The giant glossy surprise egg stands about waist-high to Teacher (and slightly taller than puppy Milo) — identical consistent egg scale across every clip. Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers). From 0 to 5 seconds Teacher lifts the big rainbow toy hammer and playfully breaks open the green egg with bright pink-and-green water-droplet sparkles; from 5 to 10 seconds out pops a huge round striped WATERMELON as a cute anthropomorphic 3D cartoon fruit character with big sparkling eyes, a joyful smiling mouth, little stubby cartoon arms and hands, and tiny dancing feet. The silly watermelon does a big goofy belly-bounce, splashes imaginary water droplets playfully with its little hands, and stomps side to side while Milo wags his tail laughing and tiny duckling Pip tries to copy the watermelon's goofy belly-bounce, wobbles playfully like a little bowling pin, and lands softly on his fluffy tail giggling! Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [GEMINI 10s | CLIP 06]", "passed": false, "regen": false, "regen_reason": ""}, {"storage_id": "clip_CLIP_08", "id": "CLIP_08", "kind": "clip", "type": "Gemini 10s · fruit_reveal_10s", "filename": "08_102s_pink_egg_strawberry_dance.mp4", "slot_label": "102.36s–116.72s (14.36s)", "camera_move": "Tight table close-up -> pull-back reveal", "ingredients": ["keyframes/kf2.png"], "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, [10-SECOND CLIP] In the pastel berry garden gazebo, a cute glossy PINK surprise egg bounces onto the mint-checkered table. The giant glossy surprise egg stands about waist-high to Teacher (and slightly taller than puppy Milo) — identical consistent egg scale across every clip. Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers). From 0 to 5 seconds Teacher swings the big rainbow toy hammer down to gently break the pink egg open with soft heart-shaped pink sparkles; from 5 to 10 seconds out pops a bright adorable red STRAWBERRY with golden seeds and a leafy green crown as a cute anthropomorphic 3D cartoon fruit character with big sparkling eyes, a joyful smiling mouth, little stubby cartoon arms and hands, and tiny dancing feet. The strawberry blows a cute happy kiss, pops up in a playful twirl, shimmies its shoulders, and lands in a superhero pose while Milo barks happily and tiny duckling Pip marches proudly forward in silly slow motion, then jumps straight up in playful cartoon surprise when the strawberry blows a kiss! Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [GEMINI 10s | CLIP 08]", "passed": false, "regen": false, "regen_reason": ""}, {"storage_id": "clip_CLIP_17", "id": "CLIP_17", "kind": "clip", "type": "Gemini 10s · fruit_reveal_10s", "filename": "17_211s_spiky_egg_pineapple_dance.mp4", "slot_label": "211.30s–226.44s (15.14s)", "camera_move": "Low-angle hero tilt -> playful bounce zoom", "ingredients": ["keyframes/kf3.png"], "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, [10-SECOND CLIP] At the sunny tropical island fruit stand, a giant textured SPIKY BROWN surprise egg lands on the yellow-striped table. The giant glossy surprise egg stands the EXACT same height as tiny 2-year-old toddler Ini (about waist-high to Teacher) — identical consistent egg scale across every clip. Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers). From 0 to 5 seconds Teacher swings the big rainbow toy hammer gently to break open the spiky brown egg in bright sunshine sparkles; from 5 to 10 seconds out pops a cool sunny yellow PINEAPPLE with a spiky green leafy crown as a cute anthropomorphic 3D cartoon fruit character with big sparkling eyes, a joyful smiling mouth, little stubby cartoon arms and hands, and tiny dancing feet, sporting cute tiny round sunglasses! The pineapple does a funny cool-kid shuffle, points both hands sideways, and bobs its crown while Magi and Ini clap and cheer. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [GEMINI 10s | CLIP 17]", "passed": false, "regen": false, "regen_reason": ""}, {"storage_id": "clip_CLIP_21", "id": "CLIP_21", "kind": "clip", "type": "Gemini 10s · fruit_reveal_10s", "filename": "21_271s_warm_peach_egg_peach_dance.mp4", "slot_label": "271.70s–286.60s (14.90s)", "camera_move": "Soft shallow-depth close-up -> warm pull-back", "ingredients": ["keyframes/kf4.png"], "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, [10-SECOND CLIP] Under the warm golden-sunset sweet orchard arch, a giant glossy WARM PEACH surprise egg rests on the lavender-checkered table. The giant glossy surprise egg stands about waist-high to Teacher (and slightly taller than puppy Milo) — identical consistent egg scale across every clip. Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers). From 0 to 5 seconds Teacher gently breaks open the peach egg with her big rainbow toy hammer in soft coral-gold sparkles; from 5 to 10 seconds out pops a soft rosy fuzzy PEACH as a cute anthropomorphic 3D cartoon fruit character with big sparkling eyes, a joyful smiling mouth, little stubby cartoon arms and hands, and tiny dancing feet. The sweet peach gives itself a cute wiggle-hug, sways like a tiny ballerina, smiles shyly at the camera, and does a soft twirl while Milo bounces happily and a tiny golden fairy-light sparkle tickles Pip's little head-tuft feather, making Pip do a silly happy tip-toe twirl! Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [GEMINI 10s | CLIP 21]", "passed": false, "regen": false, "regen_reason": ""}, {"storage_id": "clip_CLIP_22", "id": "CLIP_22", "kind": "clip", "type": "Gemini 10s · fruit_reveal_10s", "filename": "22_286s_red_egg_twin_cherries_dance.mp4", "slot_label": "286.60s–301.30s (14.70s)", "camera_move": "Playful pan left-to-right -> sparkle zoom-in", "ingredients": ["keyframes/kf4.png"], "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, [10-SECOND CLIP] Under the warm golden-sunset sweet orchard arch, a giant glossy SPARKLING RED surprise egg bounces onto the lavender-checkered table. The giant glossy surprise egg stands about waist-high to Teacher (and slightly taller than puppy Milo) — identical consistent egg scale across every clip. Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers). From 0 to 5 seconds Teacher breaks open the sparkling red egg with her big rainbow toy hammer in twinkling red-gold sparkles; from 5 to 10 seconds out pops a pair of adorable TWIN RED CHERRIES joined by one green leaf stem! Both cherries are matching cute anthropomorphic 3D cartoon fruits with big sparkling eyes, giggling mouths, little hands, and tiny dancing feet—they hold hands, do a funny synchronized jump-kick dance, and high-five each other while puppy Milo jumps to playfully high-five both Twin Cherries at once, gets adorably surprised when they jump even higher than him, and leaps in happy circles as Pip flaps laughing! Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [GEMINI 10s | CLIP 22]", "passed": false, "regen": false, "regen_reason": ""}, {"storage_id": "clip_CLIP_01", "id": "CLIP_01", "kind": "clip", "type": "Veo 8s · hook", "filename": "01_000s_intro_hook_orchard.mp4", "slot_label": "0.00s–11.12s (11.12s)", "camera_move": "Wide establishing -> gentle push-in", "ingredients": ["keyframes/kf1.png"], "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, Starting from the sunny morning apple orchard keyframe, from 0 to 4 seconds Teacher, 5-year-old Magi, and tiny 2-year-old Ini look directly at the camera with big joyful smiles, waving both hands enthusiastically and bouncing happily on their toes; Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers). From 4 to 8 seconds the camera pushes in smoothly toward the waist-up trio as Teacher playfully taps the empty checkered landing table with her big rainbow toy hammer while Magi and Ini lean forward in wide-eyed curious excitement. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [VEO 8s | CLIP 01]", "passed": false, "regen": false, "regen_reason": ""}, {"storage_id": "clip_CLIP_09", "id": "CLIP_09", "kind": "clip", "type": "Veo 8s · chorus", "filename": "09_116s_zone2_chorus_bridge.mp4", "slot_label": "116.72s–130.54s (13.82s)", "camera_move": "Wide garden frame -> gentle tilt-in", "ingredients": ["keyframes/kf2.png"], "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, In the pastel berry garden gazebo, the three cute dancing fruits—big green Watermelon, bouncy purple Grapes, and bright Strawberry (each with expressive eyes, smiling mouths, little cartoon hands, and tiny dancing feet)—stand happily on the mint-checkered table. Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers) rested on Teacher's shoulder. From 0 to 4 seconds Teacher, Milo, Pip, and the three dancing fruits bounce to the beat looking toward the camera; from 4 to 8 seconds they do a cheerful half-twirl and happy bow together. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [VEO 8s | CLIP 09]", "passed": false, "regen": false, "regen_reason": ""}, {"storage_id": "clip_CLIP_11", "id": "CLIP_11", "kind": "clip", "type": "Veo 8s · celebration", "filename": "11_152s_midpoint_six_fruits_hooray.mp4", "slot_label": "152.08s–160.60s (8.52s)", "camera_move": "Hero wide stage -> joyful push-in", "ingredients": ["keyframes/kf5.png"], "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, On the bright sunny rainbow fruit picnic meadow stage, ALL SIX cute dancing fruits from Part 1 (red Apple, yellow Banana, Orange, green Watermelon, purple Grapes, and Strawberry—each with big cartoon eyes, joyful smiling mouths, little hands, and dancing feet) stand in a neat semicircle in front of Magi, Ini, and tiny duckling Pip. From 0 to 4 seconds everyone throws both arms up cheering 'hooray!' as pastel confetti floats gently; from 4 to 8 seconds the 6 fruits jump in a synchronized bounce while Pip flaps his wings. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [VEO 8s | CLIP 11]", "passed": false, "regen": false, "regen_reason": ""}, {"storage_id": "clip_CLIP_12", "id": "CLIP_12", "kind": "clip", "type": "Veo 8s · funny_dance", "filename": "12_160s_funny_fruits_dance_1.mp4", "slot_label": "160.60s–168.60s (8.00s)", "camera_move": "Dynamic low-angle tracking left-to-right", "ingredients": ["keyframes/kf5.png"], "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, Hilarious FUNNY FRUITS DANCE on the sunny rainbow picnic meadow stage! In the foreground spotlight, cute anthropomorphic red Apple, curvy yellow Banana, and plump Orange (all with big expressive eyes, silly big joyful smiling mouths, little cartoon hands, and tiny dancing feet) dance crazily! From 0 to 4 seconds Banana does a goofy floppy noodle-arm dance while Apple does a funny robot walk and Orange spins like a bouncy top; from 4 to 8 seconds all three freeze mid-air on a silly jump and burst into giggling high-fives while Magi and Ini burst out giggling as tiny duckling Pip hilariously tries to copy Banana's floppy noodle-arm dance with his tiny yellow wings behind them! Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [VEO 8s | CLIP 12]", "passed": false, "regen": false, "regen_reason": ""}, {"storage_id": "clip_CLIP_13", "id": "CLIP_13", "kind": "clip", "type": "Veo 8s · funny_dance", "filename": "13_168s_funny_fruits_dance_2.mp4", "slot_label": "168.60s–176.60s (8.00s)", "camera_move": "Smooth side 3/4 -> playful bounce zoom", "ingredients": ["keyframes/kf5.png"], "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, Hilarious FUNNY FRUITS DANCE round two on the sunny rainbow picnic meadow stage! Cute anthropomorphic big green Watermelon, bouncy purple Grapes, and tiny red Strawberry (all with big sparkling eyes, silly smiling mouths, stubby cartoon hands, and tiny feet) steal the show! From 0 to 4 seconds Watermelon tries a funny belly-wiggle while Strawberry hops playfully; from 4 to 8 seconds purple Grapes wiggle doing a goofy duck-walk while Watermelon and Strawberry clap and bounce like rubber balls behind, and tiny duckling Pip tries to imitate the goofy duck-walk right beside them with big excited giggles! Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [VEO 8s | CLIP 13]", "passed": false, "regen": false, "regen_reason": ""}, {"storage_id": "clip_CLIP_14", "id": "CLIP_14", "kind": "clip", "type": "Veo 8s · funny_dance", "filename": "14_176s_funny_fruits_dance_3.mp4", "slot_label": "176.60s–184.54s (7.94s)", "camera_move": "Wide stage pullback -> sparkle freeze zoom", "ingredients": ["keyframes/kf5.png"], "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, Grand FUNNY FRUITS DANCE finale on the sunny rainbow picnic meadow stage! All 6 cute anthropomorphic fruits (Apple, Banana, Orange, Watermelon, Grapes, Strawberry—each with big cartoon eyes, joyful smiles, stubby hands, and dancing feet) dance together in a rainbow line! From 0 to 4 seconds they do a hilarious synchronized butt-wiggle, spin once, and kick their tiny feet forward; from 4 to 8 seconds they strike goofy superhero freeze poses as colorful confetti sparkles drift down around cheering Magi, Ini, and tiny duckling Pip who strikes an extra-silly one-foot flamingo freeze pose with his wings out! Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [VEO 8s | CLIP 14]", "passed": false, "regen": false, "regen_reason": ""}, {"storage_id": "clip_CLIP_15", "id": "CLIP_15", "kind": "clip", "type": "Veo 8s · hook", "filename": "15_184s_part2_tropical_hook.mp4", "slot_label": "184.54s–195.92s (11.38s)", "camera_move": "Tropical wide reveal -> smooth glide in", "ingredients": ["keyframes/kf3.png"], "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, At the sunny tropical island fruit stand with bamboo canopy and turquoise sea, Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers). From 0 to 4 seconds Teacher, 5-year-old Magi, and tiny 2-year-old Ini smile brightly waving toward the camera as palm leaves sway gently; from 4 to 8 seconds the camera glides closer as Teacher taps the empty yellow-striped table playfully with her big rainbow toy hammer while Magi and Ini lean forward excitedly. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [VEO 8s | CLIP 15]", "passed": false, "regen": false, "regen_reason": ""}, {"storage_id": "clip_CLIP_19", "id": "CLIP_19", "kind": "clip", "type": "Veo 8s · chorus", "filename": "19_245s_zone3_chorus_bridge.mp4", "slot_label": "245.02s–255.00s (9.98s)", "camera_move": "Tropical wide -> joyful waist-up push-in", "ingredients": ["keyframes/kf3.png"], "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, At the sunny tropical island fruit stand, the three cute dancing tropical fruits—golden Mango, cool crown Pineapple with tiny sunglasses, and bouncy little Blueberry (each with expressive eyes, smiling mouths, stubby cartoon hands, and tiny dancing feet)—stand in a cheerful line on the yellow-striped table. Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers) rested on Teacher's shoulder. From 0 to 4 seconds Teacher, Magi, Ini, and all three dancing fruits sway smiling at the camera; from 4 to 8 seconds they clap, bounce, and wave excitedly. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [VEO 8s | CLIP 19]", "passed": false, "regen": false, "regen_reason": ""}]}</script>
+  <script>
+    const DATA = JSON.parse(document.getElementById("launcherData").textContent);
+    const STORAGE_KEY = "pip_milo_done_" + DATA.project_id;
+    let doneMap = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+    let activeFilter = "all";
+
+    document.getElementById("projectTitle").textContent = DATA.title + " — Prompt Launcher";
+    document.getElementById("clipCount").textContent = DATA.clip_count + " clips";
+    document.getElementById("kfCount").textContent = DATA.keyframe_count + " keyframes";
+    document.getElementById("creditEst").textContent = "~" + DATA.estimated_credits + " credits";
+    document.getElementById("audioDur").textContent = Number(DATA.total_duration_sec || 0).toFixed(2) + "s audio";
+
+    function saveDone() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(doneMap));
+      updateProgress();
+    }
+
+    function isItemDone(item) {
+      return Boolean(item.passed || doneMap[item.storage_id]);
+    }
+
+    function updateProgress() {
+      const total = DATA.items.length;
+      const done = DATA.items.filter(item => isItemDone(item)).length;
+      const remKf = DATA.items.filter(i => i.kind === "keyframe" && !isItemDone(i)).length;
+      const remClips = DATA.items.filter(i => i.kind === "clip" && !isItemDone(i) && !i.regen).length;
+      const regenCount = DATA.items.filter(i => i.regen && !doneMap[i.storage_id]).length;
+      document.getElementById("progressText").textContent = `${done} / ${total}`;
+      const regenBtn = document.getElementById("regenFilterBtn");
+      if (regenBtn) {
+        regenBtn.textContent = `🔁 Regen (${regenCount})`;
+      }
+      const remEl = document.getElementById("remainingSummary");
+      if (remEl) {
+        remEl.textContent = `Remaining: ${remKf} KF, ${remClips} Clips${regenCount ? `, ${regenCount} Regen` : ""}`;
+      }
+    }
+
+    function matchesFilter(item, filter) {
+      if (filter === "all") return true;
+      if (filter === "regen") return Boolean(item.regen);
+      if (filter === "todo") return !isItemDone(item) && !item.regen;
+      if (filter === "passed") return isItemDone(item) && !item.regen;
+      const t = (item.type || "").toLowerCase();
+      if (filter === "keyframe") return item.kind === "keyframe";
+      if (filter === "zone_intro") return t === "zone_intro";
+      if (filter === "chorus") return t.includes("chorus");
+      if (filter === "reveal") return t.includes("reveal");
+      if (filter === "finale_outro") return t === "finale" || t === "outro";
+      return true;
+    }
+
+    function badgeClass(item) {
+      if (item.kind === "keyframe") return "badge-keyframe";
+      const t = (item.type || "").toLowerCase();
+      if (["zone_intro", "chorus_reusable", "egg_reveal", "finale", "outro", "routine"].includes(t)) {
+        return "badge-" + t;
+      }
+      return "badge-default";
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function render() {
+      const grid = document.getElementById("cardGrid");
+      const visible = DATA.items.filter(i => matchesFilter(i, activeFilter));
+      if (!visible.length) {
+        grid.innerHTML = '<div class="empty">No items match this filter.</div>';
+        updateProgress();
+        return;
+      }
+      grid.innerHTML = visible.map(item => {
+        const isDone = isItemDone(item);
+        const isRegen = Boolean(item.regen) && !doneMap[item.storage_id];
+        const cardClass = isRegen ? "regen" : (isDone ? "done" : "todo");
+        const statusLabel = isRegen ? "🔁 REGEN" : (item.passed ? "✓ PASSED" : (isDone ? "✓ DONE" : "⚡ GENERATE NOW"));
+        const statusClass = isRegen ? "regen" : (isDone ? "passed" : "todo");
+        const regenNote = (item.regen && item.regen_reason)
+          ? `<div class="regen-note">Regen reason: ${escapeHtml(item.regen_reason)}</div>`
+          : "";
+        const ing = (item.ingredients || []).length
+          ? `<div class="ingredients">Ingredients: ${item.ingredients.map(x => `<code>${escapeHtml(x)}</code>`).join("")}</div>`
+          : "";
+        const slot = item.slot_label
+          ? `<span class="slot-pill">${escapeHtml(item.slot_label)}</span>`
+          : "";
+        const filePill = item.filename
+          ? `<span class="file-pill">${escapeHtml(item.filename)}</span>`
+          : "";
+        const cam = item.camera_move
+          ? `<span class="slot-pill">${escapeHtml(item.camera_move)}</span>`
+          : "";
+        return `
+          <article class="card ${cardClass}" data-id="${escapeHtml(item.storage_id)}">
+            <div class="card-head">
+              <span class="card-id">${escapeHtml(item.id)}</span>
+              <span class="badge ${badgeClass(item)}">${escapeHtml(item.kind === "keyframe" ? "Keyframe" : (item.type || "clip"))}</span>
+              ${filePill}
+              ${slot}
+              ${cam}
+              <span class="status-tag ${statusClass}">${statusLabel}</span>
+            </div>
+            ${regenNote}
+            ${ing}
+            <pre class="prompt-text">${escapeHtml(item.prompt)}</pre>
+            <div class="actions">
+              <button class="copy-btn" data-copy="${escapeHtml(item.storage_id)}">Copy Prompt</button>
+              <button class="toggle-btn" data-toggle="${escapeHtml(item.storage_id)}">${isDone ? "Unmark Done" : "Mark Done"}</button>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      grid.querySelectorAll("[data-copy]").forEach(btn => {
+        btn.addEventListener("click", async () => {
+          const sid = btn.getAttribute("data-copy");
+          const item = DATA.items.find(x => x.storage_id === sid);
+          if (!item) return;
+          try {
+            await navigator.clipboard.writeText(item.prompt);
+          } catch {
+            const ta = document.createElement("textarea");
+            ta.value = item.prompt;
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand("copy");
+            document.body.removeChild(ta);
+          }
+          doneMap[sid] = true;
+          saveDone();
+          btn.textContent = "Copied ✓";
+          setTimeout(() => render(), 350);
+        });
+      });
+
+      grid.querySelectorAll("[data-toggle]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const sid = btn.getAttribute("data-toggle");
+          doneMap[sid] = !doneMap[sid];
+          saveDone();
+          render();
+        });
+      });
+
+      updateProgress();
+    }
+
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeFilter = btn.getAttribute("data-filter");
+        render();
+      });
+    });
+
+    document.getElementById("resetProgress").addEventListener("click", () => {
+      if (confirm("Reset all saved Done markers for this project?")) {
+        doneMap = {};
+        saveDone();
+        render();
+      }
+    });
+
+    render();
+  </script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+EPISODE: fruits_12_cherry — Guess the Shiny Twin Red Fruit! #12
+TARGET: Cherry | COLOR HINT: Sparkling Red | EGG: Sparkling Red Surprise Egg
+SOUND CUE: Double playful pop-pop SFX + triumphant finale sparkle chime
+
+=== PLACE THESE FILES IN THIS FOLDER ===
+- silhouette.png  (required, 9:16 vertical)
+- reveal.png      (required, 9:16 vertical)
+- voiceover.mp3   (required, ~18-24s English VO)
+- bgm.mp3         (optional light music bed)
+
+=== SILHOUETTE IMAGE PROMPT ===
+Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, bright soft studio lighting with gentle shadows, vibrant pastel colors, expressive eyes with natural catchlights, vertical 9:16 composition, clean solid soft pastel strawberry-milk background (#FFE6EA) with generous empty space at top and bottom. In the center floats a bold crimson shadow silhouette of twin round berries connected together by two curved stems meeting at a tiny leaf, stamped with a glowing bright-gold 3D question mark '?' right between them. Peeking curiously upward from the bottom-left and bottom-right corners are tiny fluffy yellow duckling Pip (smaller than Milo) with a tiny head feather tuft, orange beak, and sky-blue sailor neck-scarf, and cute spotted brown-and-white puppy Milo with floppy ears and a purple collar with a tiny gold bell, super excited for the finale. No words, no labels, no watermarks.
+
+=== REVEAL IMAGE PROMPT ===
+Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, bright soft studio lighting with gentle shadows, vibrant pastel colors, expressive eyes with natural catchlights, vertical 9:16 composition, exact same clean solid soft pastel strawberry-milk background (#FFE6EA) with generous empty space at top and bottom. In the exact center shine two glossy twin ruby-red 3D cherries connected by graceful green stems and a crisp leaf with sparkling bright highlights, surrounded by festive golden confetti, floating stars, and glowing sparkle bursts. At the bottom edges, tiny fluffy yellow duckling Pip (smaller than Milo) in a sky-blue sailor neck-scarf celebrates flapping joyfully, and cute spotted brown-and-white puppy Milo in a purple collar with a tiny gold bell leaps cheering with a big grin. No text, no labels, no watermarks.
+
+=== VOICEOVER SCRIPT ===
+Surprise finale! Look closely — there are TWO little buddies here!
+We are tiny, glossy, and bright ruby red, holding hands on green stems. We love to sit right on top of a yummy cupcake!
+3... 2... 1...
+They are Cherries! Double hooray! Twin cherries are sweet, shiny, and the cutest topper for any treat!
+Yay! You finished all 12 fruit puzzles! See you next time with Pip & Milo!

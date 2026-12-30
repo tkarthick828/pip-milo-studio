@@ -1,0 +1,1890 @@
+{
+  "duration": 333.35,
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.0,
+      "text": "Egg surprise, egg surprise, what is inside?",
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.92,
+          "word": "Egg"
+        },
+        {
+          "start": 0.92,
+          "end": 1.46,
+          "word": "surprise,"
+        },
+        {
+          "start": 1.8,
+          "end": 3.4,
+          "word": "egg"
+        },
+        {
+          "start": 3.4,
+          "end": 4.12,
+          "word": "surprise,"
+        },
+        {
+          "start": 4.14,
+          "end": 5.64,
+          "word": "what"
+        },
+        {
+          "start": 5.64,
+          "end": 6.0,
+          "word": "is"
+        },
+        {
+          "start": 6.0,
+          "end": 7.0,
+          "word": "inside?"
+        }
+      ]
+    },
+    {
+      "start": 7.38,
+      "end": 10.68,
+      "text": "Top, top crack, yummy fruits to find.",
+      "words": [
+        {
+          "start": 7.38,
+          "end": 7.72,
+          "word": "Top,"
+        },
+        {
+          "start": 7.72,
+          "end": 8.0,
+          "word": "top"
+        },
+        {
+          "start": 8.0,
+          "end": 8.38,
+          "word": "crack,"
+        },
+        {
+          "start": 8.86,
+          "end": 9.14,
+          "word": "yummy"
+        },
+        {
+          "start": 9.14,
+          "end": 9.54,
+          "word": "fruits"
+        },
+        {
+          "start": 9.54,
+          "end": 9.96,
+          "word": "to"
+        },
+        {
+          "start": 9.96,
+          "end": 10.68,
+          "word": "find."
+        }
+      ]
+    },
+    {
+      "start": 11.12,
+      "end": 17.94,
+      "text": "Here is a shiny, ready egg, top, top crack.",
+      "words": [
+        {
+          "start": 11.12,
+          "end": 11.76,
+          "word": "Here"
+        },
+        {
+          "start": 11.76,
+          "end": 12.34,
+          "word": "is"
+        },
+        {
+          "start": 12.34,
+          "end": 12.54,
+          "word": "a"
+        },
+        {
+          "start": 12.54,
+          "end": 13.08,
+          "word": "shiny,"
+        },
+        {
+          "start": 13.18,
+          "end": 13.64,
+          "word": "ready"
+        },
+        {
+          "start": 13.64,
+          "end": 14.62,
+          "word": "egg,"
+        },
+        {
+          "start": 15.48,
+          "end": 16.72,
+          "word": "top,"
+        },
+        {
+          "start": 16.96,
+          "end": 17.38,
+          "word": "top"
+        },
+        {
+          "start": 17.38,
+          "end": 17.94,
+          "word": "crack."
+        }
+      ]
+    },
+    {
+      "start": 20.4,
+      "end": 25.04,
+      "text": "It's a crunchy, apple, crunch, crunch, red sweet apple.",
+      "words": [
+        {
+          "start": 20.4,
+          "end": 21.24,
+          "word": "It's"
+        },
+        {
+          "start": 21.24,
+          "end": 21.36,
+          "word": "a"
+        },
+        {
+          "start": 21.36,
+          "end": 21.84,
+          "word": "crunchy,"
+        },
+        {
+          "start": 22.18,
+          "end": 22.5,
+          "word": "apple,"
+        },
+        {
+          "start": 22.74,
+          "end": 23.12,
+          "word": "crunch,"
+        },
+        {
+          "start": 23.24,
+          "end": 23.64,
+          "word": "crunch,"
+        },
+        {
+          "start": 23.92,
+          "end": 24.18,
+          "word": "red"
+        },
+        {
+          "start": 24.18,
+          "end": 24.52,
+          "word": "sweet"
+        },
+        {
+          "start": 24.52,
+          "end": 25.04,
+          "word": "apple."
+        }
+      ]
+    },
+    {
+      "start": 25.04,
+      "end": 33.08,
+      "text": "Yummy, here is a sunny yellow egg, top, top crack.",
+      "words": [
+        {
+          "start": 25.04,
+          "end": 25.66,
+          "word": "Yummy,"
+        },
+        {
+          "start": 26.08,
+          "end": 26.98,
+          "word": "here"
+        },
+        {
+          "start": 26.98,
+          "end": 27.5,
+          "word": "is"
+        },
+        {
+          "start": 27.5,
+          "end": 27.66,
+          "word": "a"
+        },
+        {
+          "start": 27.66,
+          "end": 28.26,
+          "word": "sunny"
+        },
+        {
+          "start": 28.26,
+          "end": 28.9,
+          "word": "yellow"
+        },
+        {
+          "start": 28.9,
+          "end": 29.98,
+          "word": "egg,"
+        },
+        {
+          "start": 29.98,
+          "end": 31.88,
+          "word": "top,"
+        },
+        {
+          "start": 32.1,
+          "end": 32.5,
+          "word": "top"
+        },
+        {
+          "start": 32.5,
+          "end": 33.08,
+          "word": "crack."
+        }
+      ]
+    },
+    {
+      "start": 35.42,
+      "end": 40.12,
+      "text": "It's a curvy banana, peel, peel, soft sweet banana.",
+      "words": [
+        {
+          "start": 35.42,
+          "end": 36.36,
+          "word": "It's"
+        },
+        {
+          "start": 36.36,
+          "end": 36.48,
+          "word": "a"
+        },
+        {
+          "start": 36.48,
+          "end": 37.12,
+          "word": "curvy"
+        },
+        {
+          "start": 37.12,
+          "end": 37.64,
+          "word": "banana,"
+        },
+        {
+          "start": 37.94,
+          "end": 38.2,
+          "word": "peel,"
+        },
+        {
+          "start": 38.52,
+          "end": 38.78,
+          "word": "peel,"
+        },
+        {
+          "start": 38.98,
+          "end": 39.36,
+          "word": "soft"
+        },
+        {
+          "start": 39.36,
+          "end": 39.66,
+          "word": "sweet"
+        },
+        {
+          "start": 39.66,
+          "end": 40.12,
+          "word": "banana."
+        }
+      ]
+    },
+    {
+      "start": 40.48,
+      "end": 48.32,
+      "text": "Yummy, here is a bright orange egg, top, top crack.",
+      "words": [
+        {
+          "start": 40.48,
+          "end": 40.84,
+          "word": "Yummy,"
+        },
+        {
+          "start": 41.74,
+          "end": 42.2,
+          "word": "here"
+        },
+        {
+          "start": 42.2,
+          "end": 42.68,
+          "word": "is"
+        },
+        {
+          "start": 42.68,
+          "end": 42.82,
+          "word": "a"
+        },
+        {
+          "start": 42.82,
+          "end": 43.26,
+          "word": "bright"
+        },
+        {
+          "start": 43.26,
+          "end": 44.16,
+          "word": "orange"
+        },
+        {
+          "start": 44.16,
+          "end": 44.9,
+          "word": "egg,"
+        },
+        {
+          "start": 45.4,
+          "end": 47.0,
+          "word": "top,"
+        },
+        {
+          "start": 47.38,
+          "end": 47.64,
+          "word": "top"
+        },
+        {
+          "start": 47.64,
+          "end": 48.32,
+          "word": "crack."
+        }
+      ]
+    },
+    {
+      "start": 50.56,
+      "end": 55.44,
+      "text": "It's a chosen orange pop, pop, around sweet orange.",
+      "words": [
+        {
+          "start": 50.56,
+          "end": 51.56,
+          "word": "It's"
+        },
+        {
+          "start": 51.56,
+          "end": 51.68,
+          "word": "a"
+        },
+        {
+          "start": 51.68,
+          "end": 52.2,
+          "word": "chosen"
+        },
+        {
+          "start": 52.2,
+          "end": 52.96,
+          "word": "orange"
+        },
+        {
+          "start": 52.96,
+          "end": 53.36,
+          "word": "pop,"
+        },
+        {
+          "start": 53.6,
+          "end": 53.84,
+          "word": "pop,"
+        },
+        {
+          "start": 54.0,
+          "end": 54.52,
+          "word": "around"
+        },
+        {
+          "start": 54.52,
+          "end": 54.88,
+          "word": "sweet"
+        },
+        {
+          "start": 54.88,
+          "end": 55.44,
+          "word": "orange."
+        }
+      ]
+    },
+    {
+      "start": 55.62,
+      "end": 62.6,
+      "text": "Yummy, here is a bright, egg surprise, what is inside?",
+      "words": [
+        {
+          "start": 55.62,
+          "end": 55.94,
+          "word": "Yummy,"
+        },
+        {
+          "start": 56.28,
+          "end": 56.42,
+          "word": "here"
+        },
+        {
+          "start": 56.42,
+          "end": 56.58,
+          "word": "is"
+        },
+        {
+          "start": 56.58,
+          "end": 56.74,
+          "word": "a"
+        },
+        {
+          "start": 56.74,
+          "end": 57.38,
+          "word": "bright,"
+        },
+        {
+          "start": 58.72,
+          "end": 58.98,
+          "word": "egg"
+        },
+        {
+          "start": 58.98,
+          "end": 59.5,
+          "word": "surprise,"
+        },
+        {
+          "start": 59.64,
+          "end": 61.2,
+          "word": "what"
+        },
+        {
+          "start": 61.2,
+          "end": 61.62,
+          "word": "is"
+        },
+        {
+          "start": 61.62,
+          "end": 62.6,
+          "word": "inside?"
+        }
+      ]
+    },
+    {
+      "start": 63.72,
+      "end": 69.94,
+      "text": "Top, top crack, let's open more fruits.",
+      "words": [
+        {
+          "start": 63.72,
+          "end": 64.72,
+          "word": "Top,"
+        },
+        {
+          "start": 65.0,
+          "end": 65.34,
+          "word": "top"
+        },
+        {
+          "start": 65.34,
+          "end": 65.96,
+          "word": "crack,"
+        },
+        {
+          "start": 66.72,
+          "end": 67.0,
+          "word": "let's"
+        },
+        {
+          "start": 67.0,
+          "end": 67.72,
+          "word": "open"
+        },
+        {
+          "start": 67.72,
+          "end": 68.84,
+          "word": "more"
+        },
+        {
+          "start": 68.84,
+          "end": 69.94,
+          "word": "fruits."
+        }
+      ]
+    },
+    {
+      "start": 71.42,
+      "end": 75.14,
+      "text": "Here is a big green egg.",
+      "words": [
+        {
+          "start": 71.42,
+          "end": 72.42,
+          "word": "Here"
+        },
+        {
+          "start": 72.42,
+          "end": 72.98,
+          "word": "is"
+        },
+        {
+          "start": 72.98,
+          "end": 73.18,
+          "word": "a"
+        },
+        {
+          "start": 73.18,
+          "end": 73.68,
+          "word": "big"
+        },
+        {
+          "start": 73.68,
+          "end": 74.2,
+          "word": "green"
+        },
+        {
+          "start": 74.2,
+          "end": 75.14,
+          "word": "egg."
+        }
+      ]
+    },
+    {
+      "start": 76.32,
+      "end": 85.64,
+      "text": "Top, top crack, it's a giant watermelon splash, splash, sweet, juicy melon.",
+      "words": [
+        {
+          "start": 76.32,
+          "end": 77.28,
+          "word": "Top,"
+        },
+        {
+          "start": 77.58,
+          "end": 77.92,
+          "word": "top"
+        },
+        {
+          "start": 77.92,
+          "end": 78.56,
+          "word": "crack,"
+        },
+        {
+          "start": 78.88,
+          "end": 79.36,
+          "word": "it's"
+        },
+        {
+          "start": 79.36,
+          "end": 79.48,
+          "word": "a"
+        },
+        {
+          "start": 79.48,
+          "end": 80.06,
+          "word": "giant"
+        },
+        {
+          "start": 80.06,
+          "end": 80.84,
+          "word": "watermelon"
+        },
+        {
+          "start": 80.84,
+          "end": 82.36,
+          "word": "splash,"
+        },
+        {
+          "start": 82.68,
+          "end": 83.08,
+          "word": "splash,"
+        },
+        {
+          "start": 83.1,
+          "end": 84.18,
+          "word": "sweet,"
+        },
+        {
+          "start": 84.38,
+          "end": 85.08,
+          "word": "juicy"
+        },
+        {
+          "start": 85.08,
+          "end": 85.64,
+          "word": "melon."
+        }
+      ]
+    },
+    {
+      "start": 85.98,
+      "end": 93.72,
+      "text": "Yummy, here is a glossy purple egg, top, top crack.",
+      "words": [
+        {
+          "start": 85.98,
+          "end": 86.34,
+          "word": "Yummy,"
+        },
+        {
+          "start": 87.04,
+          "end": 87.66,
+          "word": "here"
+        },
+        {
+          "start": 87.66,
+          "end": 88.14,
+          "word": "is"
+        },
+        {
+          "start": 88.14,
+          "end": 88.36,
+          "word": "a"
+        },
+        {
+          "start": 88.36,
+          "end": 88.82,
+          "word": "glossy"
+        },
+        {
+          "start": 88.82,
+          "end": 89.46,
+          "word": "purple"
+        },
+        {
+          "start": 89.46,
+          "end": 90.36,
+          "word": "egg,"
+        },
+        {
+          "start": 90.4,
+          "end": 92.5,
+          "word": "top,"
+        },
+        {
+          "start": 92.76,
+          "end": 93.14,
+          "word": "top"
+        },
+        {
+          "start": 93.14,
+          "end": 93.72,
+          "word": "crack."
+        }
+      ]
+    },
+    {
+      "start": 96.32,
+      "end": 101.66,
+      "text": "It's a bunch of grapes, one, one, tiny sweet grape yummy.",
+      "words": [
+        {
+          "start": 96.32,
+          "end": 97.2,
+          "word": "It's"
+        },
+        {
+          "start": 97.2,
+          "end": 97.28,
+          "word": "a"
+        },
+        {
+          "start": 97.28,
+          "end": 97.52,
+          "word": "bunch"
+        },
+        {
+          "start": 97.52,
+          "end": 97.88,
+          "word": "of"
+        },
+        {
+          "start": 97.88,
+          "end": 98.3,
+          "word": "grapes,"
+        },
+        {
+          "start": 98.48,
+          "end": 98.8,
+          "word": "one,"
+        },
+        {
+          "start": 99.12,
+          "end": 99.44,
+          "word": "one,"
+        },
+        {
+          "start": 99.6,
+          "end": 100.26,
+          "word": "tiny"
+        },
+        {
+          "start": 100.26,
+          "end": 100.66,
+          "word": "sweet"
+        },
+        {
+          "start": 100.66,
+          "end": 100.98,
+          "word": "grape"
+        },
+        {
+          "start": 100.98,
+          "end": 101.66,
+          "word": "yummy."
+        }
+      ]
+    },
+    {
+      "start": 102.36,
+      "end": 108.82,
+      "text": "Here is a cute pink egg, top, top crack.",
+      "words": [
+        {
+          "start": 102.36,
+          "end": 102.8,
+          "word": "Here"
+        },
+        {
+          "start": 102.8,
+          "end": 103.32,
+          "word": "is"
+        },
+        {
+          "start": 103.32,
+          "end": 103.52,
+          "word": "a"
+        },
+        {
+          "start": 103.52,
+          "end": 103.86,
+          "word": "cute"
+        },
+        {
+          "start": 103.86,
+          "end": 104.38,
+          "word": "pink"
+        },
+        {
+          "start": 104.38,
+          "end": 105.54,
+          "word": "egg,"
+        },
+        {
+          "start": 106.06,
+          "end": 107.64,
+          "word": "top,"
+        },
+        {
+          "start": 108.0,
+          "end": 108.32,
+          "word": "top"
+        },
+        {
+          "start": 108.32,
+          "end": 108.82,
+          "word": "crack."
+        }
+      ]
+    },
+    {
+      "start": 109.38,
+      "end": 116.72,
+      "text": "It's a bright, strong berry, pop, pop, sweet, little berry yummy.",
+      "words": [
+        {
+          "start": 109.38,
+          "end": 109.66,
+          "word": "It's"
+        },
+        {
+          "start": 109.66,
+          "end": 109.76,
+          "word": "a"
+        },
+        {
+          "start": 109.76,
+          "end": 110.22,
+          "word": "bright,"
+        },
+        {
+          "start": 110.38,
+          "end": 110.82,
+          "word": "strong"
+        },
+        {
+          "start": 110.82,
+          "end": 111.74,
+          "word": "berry,"
+        },
+        {
+          "start": 112.22,
+          "end": 112.7,
+          "word": "pop,"
+        },
+        {
+          "start": 113.22,
+          "end": 113.24,
+          "word": "pop,"
+        },
+        {
+          "start": 113.7,
+          "end": 113.96,
+          "word": "sweet,"
+        },
+        {
+          "start": 114.08,
+          "end": 114.84,
+          "word": "little"
+        },
+        {
+          "start": 114.84,
+          "end": 116.02,
+          "word": "berry"
+        },
+        {
+          "start": 116.02,
+          "end": 116.72,
+          "word": "yummy."
+        }
+      ]
+    },
+    {
+      "start": 116.72,
+      "end": 123.2,
+      "text": "Egg surprise, egg surprise, what is inside?",
+      "words": [
+        {
+          "start": 116.72,
+          "end": 117.14,
+          "word": "Egg"
+        },
+        {
+          "start": 117.14,
+          "end": 117.66,
+          "word": "surprise,"
+        },
+        {
+          "start": 118.5,
+          "end": 119.6,
+          "word": "egg"
+        },
+        {
+          "start": 119.6,
+          "end": 120.24,
+          "word": "surprise,"
+        },
+        {
+          "start": 121.04,
+          "end": 121.84,
+          "word": "what"
+        },
+        {
+          "start": 121.84,
+          "end": 122.24,
+          "word": "is"
+        },
+        {
+          "start": 122.24,
+          "end": 123.2,
+          "word": "inside?"
+        }
+      ]
+    },
+    {
+      "start": 124.02,
+      "end": 130.54,
+      "text": "Top, top crack, let's open more fruits.",
+      "words": [
+        {
+          "start": 124.02,
+          "end": 125.38,
+          "word": "Top,"
+        },
+        {
+          "start": 125.68,
+          "end": 125.94,
+          "word": "top"
+        },
+        {
+          "start": 125.94,
+          "end": 126.62,
+          "word": "crack,"
+        },
+        {
+          "start": 127.3,
+          "end": 127.62,
+          "word": "let's"
+        },
+        {
+          "start": 127.62,
+          "end": 128.36,
+          "word": "open"
+        },
+        {
+          "start": 128.36,
+          "end": 129.54,
+          "word": "more"
+        },
+        {
+          "start": 129.54,
+          "end": 130.54,
+          "word": "fruits."
+        }
+      ]
+    },
+    {
+      "start": 152.08,
+      "end": 160.6,
+      "text": "Six yummy fruits, hip, hip rain, six more eggs are on the way.",
+      "words": [
+        {
+          "start": 152.08,
+          "end": 153.08,
+          "word": "Six"
+        },
+        {
+          "start": 153.08,
+          "end": 153.74,
+          "word": "yummy"
+        },
+        {
+          "start": 153.74,
+          "end": 154.46,
+          "word": "fruits,"
+        },
+        {
+          "start": 154.5,
+          "end": 155.74,
+          "word": "hip,"
+        },
+        {
+          "start": 155.9,
+          "end": 156.24,
+          "word": "hip"
+        },
+        {
+          "start": 156.24,
+          "end": 156.86,
+          "word": "rain,"
+        },
+        {
+          "start": 157.3,
+          "end": 158.26,
+          "word": "six"
+        },
+        {
+          "start": 158.26,
+          "end": 159.02,
+          "word": "more"
+        },
+        {
+          "start": 159.02,
+          "end": 159.52,
+          "word": "eggs"
+        },
+        {
+          "start": 159.52,
+          "end": 159.72,
+          "word": "are"
+        },
+        {
+          "start": 159.72,
+          "end": 160.08,
+          "word": "on"
+        },
+        {
+          "start": 160.08,
+          "end": 160.28,
+          "word": "the"
+        },
+        {
+          "start": 160.28,
+          "end": 160.6,
+          "word": "way."
+        }
+      ]
+    },
+    {
+      "start": 184.54,
+      "end": 189.1,
+      "text": "Egg surprise, egg surprise, what is inside?",
+      "words": [
+        {
+          "start": 184.54,
+          "end": 185.64,
+          "word": "Egg"
+        },
+        {
+          "start": 185.64,
+          "end": 186.2,
+          "word": "surprise,"
+        },
+        {
+          "start": 186.74,
+          "end": 186.88,
+          "word": "egg"
+        },
+        {
+          "start": 186.88,
+          "end": 187.64,
+          "word": "surprise,"
+        },
+        {
+          "start": 187.98,
+          "end": 188.14,
+          "word": "what"
+        },
+        {
+          "start": 188.14,
+          "end": 188.32,
+          "word": "is"
+        },
+        {
+          "start": 188.32,
+          "end": 189.1,
+          "word": "inside?"
+        }
+      ]
+    },
+    {
+      "start": 189.64,
+      "end": 195.52,
+      "text": "Top, top crack, more yummy fruits to find.",
+      "words": [
+        {
+          "start": 189.64,
+          "end": 190.72,
+          "word": "Top,"
+        },
+        {
+          "start": 191.24,
+          "end": 191.28,
+          "word": "top"
+        },
+        {
+          "start": 191.28,
+          "end": 191.96,
+          "word": "crack,"
+        },
+        {
+          "start": 192.28,
+          "end": 192.9,
+          "word": "more"
+        },
+        {
+          "start": 192.9,
+          "end": 193.42,
+          "word": "yummy"
+        },
+        {
+          "start": 193.42,
+          "end": 193.96,
+          "word": "fruits"
+        },
+        {
+          "start": 193.96,
+          "end": 194.58,
+          "word": "to"
+        },
+        {
+          "start": 194.58,
+          "end": 195.52,
+          "word": "find."
+        }
+      ]
+    },
+    {
+      "start": 195.92,
+      "end": 205.66,
+      "text": "Here is a shiny golden egg, top, top crack, it's a juicy mango.",
+      "words": [
+        {
+          "start": 195.92,
+          "end": 196.58,
+          "word": "Here"
+        },
+        {
+          "start": 196.58,
+          "end": 197.1,
+          "word": "is"
+        },
+        {
+          "start": 197.1,
+          "end": 197.28,
+          "word": "a"
+        },
+        {
+          "start": 197.28,
+          "end": 197.78,
+          "word": "shiny"
+        },
+        {
+          "start": 197.78,
+          "end": 198.48,
+          "word": "golden"
+        },
+        {
+          "start": 198.48,
+          "end": 199.54,
+          "word": "egg,"
+        },
+        {
+          "start": 200.48,
+          "end": 200.82,
+          "word": "top,"
+        },
+        {
+          "start": 201.12,
+          "end": 201.42,
+          "word": "top"
+        },
+        {
+          "start": 201.42,
+          "end": 202.04,
+          "word": "crack,"
+        },
+        {
+          "start": 202.84,
+          "end": 203.48,
+          "word": "it's"
+        },
+        {
+          "start": 203.48,
+          "end": 203.62,
+          "word": "a"
+        },
+        {
+          "start": 203.62,
+          "end": 204.2,
+          "word": "juicy"
+        },
+        {
+          "start": 204.2,
+          "end": 205.66,
+          "word": "mango."
+        }
+      ]
+    },
+    {
+      "start": 206.66,
+      "end": 209.94,
+      "text": "Sweet, golden mango, yummy.",
+      "words": [
+        {
+          "start": 206.66,
+          "end": 207.64,
+          "word": "Sweet,"
+        },
+        {
+          "start": 207.9,
+          "end": 208.46,
+          "word": "golden"
+        },
+        {
+          "start": 208.46,
+          "end": 209.1,
+          "word": "mango,"
+        },
+        {
+          "start": 209.44,
+          "end": 209.94,
+          "word": "yummy."
+        }
+      ]
+    },
+    {
+      "start": 211.3,
+      "end": 220.9,
+      "text": "Here is a spiky brown egg, top, top crack, it's a sunny pineapple.",
+      "words": [
+        {
+          "start": 211.3,
+          "end": 211.7,
+          "word": "Here"
+        },
+        {
+          "start": 211.7,
+          "end": 212.24,
+          "word": "is"
+        },
+        {
+          "start": 212.24,
+          "end": 212.42,
+          "word": "a"
+        },
+        {
+          "start": 212.42,
+          "end": 213.1,
+          "word": "spiky"
+        },
+        {
+          "start": 213.1,
+          "end": 213.58,
+          "word": "brown"
+        },
+        {
+          "start": 213.58,
+          "end": 214.94,
+          "word": "egg,"
+        },
+        {
+          "start": 215.4,
+          "end": 215.98,
+          "word": "top,"
+        },
+        {
+          "start": 216.42,
+          "end": 216.64,
+          "word": "top"
+        },
+        {
+          "start": 216.64,
+          "end": 217.18,
+          "word": "crack,"
+        },
+        {
+          "start": 217.96,
+          "end": 218.64,
+          "word": "it's"
+        },
+        {
+          "start": 218.64,
+          "end": 218.76,
+          "word": "a"
+        },
+        {
+          "start": 218.76,
+          "end": 219.72,
+          "word": "sunny"
+        },
+        {
+          "start": 219.72,
+          "end": 220.9,
+          "word": "pineapple."
+        }
+      ]
+    },
+    {
+      "start": 222.62,
+      "end": 224.92,
+      "text": "Cool crown pineapple, yummy.",
+      "words": [
+        {
+          "start": 222.62,
+          "end": 222.86,
+          "word": "Cool"
+        },
+        {
+          "start": 222.86,
+          "end": 223.2,
+          "word": "crown"
+        },
+        {
+          "start": 223.2,
+          "end": 223.78,
+          "word": "pineapple,"
+        },
+        {
+          "start": 224.56,
+          "end": 224.92,
+          "word": "yummy."
+        }
+      ]
+    },
+    {
+      "start": 226.44,
+      "end": 232.36,
+      "text": "Here is a bright blue egg, top, top crack.",
+      "words": [
+        {
+          "start": 226.44,
+          "end": 226.82,
+          "word": "Here"
+        },
+        {
+          "start": 226.82,
+          "end": 227.4,
+          "word": "is"
+        },
+        {
+          "start": 227.4,
+          "end": 227.6,
+          "word": "a"
+        },
+        {
+          "start": 227.6,
+          "end": 228.1,
+          "word": "bright"
+        },
+        {
+          "start": 228.1,
+          "end": 228.68,
+          "word": "blue"
+        },
+        {
+          "start": 228.68,
+          "end": 230.24,
+          "word": "egg,"
+        },
+        {
+          "start": 230.56,
+          "end": 231.14,
+          "word": "top,"
+        },
+        {
+          "start": 231.5,
+          "end": 231.82,
+          "word": "top"
+        },
+        {
+          "start": 231.82,
+          "end": 232.36,
+          "word": "crack."
+        }
+      ]
+    },
+    {
+      "start": 233.36,
+      "end": 240.72,
+      "text": "It's a tiny blue berry, little berry yummy.",
+      "words": [
+        {
+          "start": 233.16,
+          "end": 233.78,
+          "word": "It's"
+        },
+        {
+          "start": 233.78,
+          "end": 233.94,
+          "word": "a"
+        },
+        {
+          "start": 233.94,
+          "end": 234.68,
+          "word": "tiny"
+        },
+        {
+          "start": 234.68,
+          "end": 235.58,
+          "word": "blue"
+        },
+        {
+          "start": 235.58,
+          "end": 236.9,
+          "word": "berry,"
+        },
+        {
+          "start": 237.22,
+          "end": 238.72,
+          "word": "little"
+        },
+        {
+          "start": 238.72,
+          "end": 239.9,
+          "word": "berry"
+        },
+        {
+          "start": 239.9,
+          "end": 240.72,
+          "word": "yummy."
+        }
+      ]
+    },
+    {
+      "start": 245.02,
+      "end": 249.76,
+      "text": "Egg surprise, egg surprise, what is inside?",
+      "words": [
+        {
+          "start": 245.02,
+          "end": 246.26,
+          "word": "Egg"
+        },
+        {
+          "start": 246.26,
+          "end": 246.88,
+          "word": "surprise,"
+        },
+        {
+          "start": 247.36,
+          "end": 247.56,
+          "word": "egg"
+        },
+        {
+          "start": 247.56,
+          "end": 248.08,
+          "word": "surprise,"
+        },
+        {
+          "start": 248.6,
+          "end": 248.78,
+          "word": "what"
+        },
+        {
+          "start": 248.78,
+          "end": 248.94,
+          "word": "is"
+        },
+        {
+          "start": 248.94,
+          "end": 249.76,
+          "word": "inside?"
+        }
+      ]
+    },
+    {
+      "start": 251.1,
+      "end": 260.18,
+      "text": "Top, top crack, almost done, here is a soft green egg.",
+      "words": [
+        {
+          "start": 251.1,
+          "end": 251.36,
+          "word": "Top,"
+        },
+        {
+          "start": 251.88,
+          "end": 251.96,
+          "word": "top"
+        },
+        {
+          "start": 251.96,
+          "end": 252.58,
+          "word": "crack,"
+        },
+        {
+          "start": 253.14,
+          "end": 254.08,
+          "word": "almost"
+        },
+        {
+          "start": 254.08,
+          "end": 254.8,
+          "word": "done,"
+        },
+        {
+          "start": 255.26,
+          "end": 255.46,
+          "word": "here"
+        },
+        {
+          "start": 255.46,
+          "end": 257.66,
+          "word": "is"
+        },
+        {
+          "start": 257.66,
+          "end": 257.88,
+          "word": "a"
+        },
+        {
+          "start": 257.88,
+          "end": 258.48,
+          "word": "soft"
+        },
+        {
+          "start": 258.48,
+          "end": 258.96,
+          "word": "green"
+        },
+        {
+          "start": 258.96,
+          "end": 260.18,
+          "word": "egg."
+        }
+      ]
+    },
+    {
+      "start": 261.18,
+      "end": 266.66,
+      "text": "Top, top crack, it's a smiling pink orange.",
+      "words": [
+        {
+          "start": 260.78,
+          "end": 261.42,
+          "word": "Top,"
+        },
+        {
+          "start": 261.8,
+          "end": 262.0,
+          "word": "top"
+        },
+        {
+          "start": 262.0,
+          "end": 262.66,
+          "word": "crack,"
+        },
+        {
+          "start": 263.04,
+          "end": 264.1,
+          "word": "it's"
+        },
+        {
+          "start": 264.1,
+          "end": 264.22,
+          "word": "a"
+        },
+        {
+          "start": 264.22,
+          "end": 265.12,
+          "word": "smiling"
+        },
+        {
+          "start": 265.12,
+          "end": 265.94,
+          "word": "pink"
+        },
+        {
+          "start": 265.94,
+          "end": 266.66,
+          "word": "orange."
+        }
+      ]
+    },
+    {
+      "start": 267.76,
+      "end": 270.36,
+      "text": "Sweet, crunchy pear yummy.",
+      "words": [
+        {
+          "start": 267.76,
+          "end": 268.34,
+          "word": "Sweet,"
+        },
+        {
+          "start": 268.64,
+          "end": 269.18,
+          "word": "crunchy"
+        },
+        {
+          "start": 269.18,
+          "end": 269.8,
+          "word": "pear"
+        },
+        {
+          "start": 269.8,
+          "end": 270.36,
+          "word": "yummy."
+        }
+      ]
+    },
+    {
+      "start": 271.7,
+      "end": 281.06,
+      "text": "Here is a warm peach egg, top, top crack, it's a fuzzy peach.",
+      "words": [
+        {
+          "start": 271.7,
+          "end": 272.34,
+          "word": "Here"
+        },
+        {
+          "start": 272.34,
+          "end": 272.88,
+          "word": "is"
+        },
+        {
+          "start": 272.88,
+          "end": 273.12,
+          "word": "a"
+        },
+        {
+          "start": 273.12,
+          "end": 273.64,
+          "word": "warm"
+        },
+        {
+          "start": 273.64,
+          "end": 274.38,
+          "word": "peach"
+        },
+        {
+          "start": 274.38,
+          "end": 275.72,
+          "word": "egg,"
+        },
+        {
+          "start": 276.1,
+          "end": 276.58,
+          "word": "top,"
+        },
+        {
+          "start": 276.96,
+          "end": 277.34,
+          "word": "top"
+        },
+        {
+          "start": 277.34,
+          "end": 277.9,
+          "word": "crack,"
+        },
+        {
+          "start": 278.6,
+          "end": 279.26,
+          "word": "it's"
+        },
+        {
+          "start": 279.26,
+          "end": 279.42,
+          "word": "a"
+        },
+        {
+          "start": 279.42,
+          "end": 280.34,
+          "word": "fuzzy"
+        },
+        {
+          "start": 280.34,
+          "end": 281.06,
+          "word": "peach."
+        }
+      ]
+    },
+    {
+      "start": 282.34,
+      "end": 285.6,
+      "text": "Soft, sweet peach yummy.",
+      "words": [
+        {
+          "start": 282.34,
+          "end": 282.34,
+          "word": "Soft,"
+        },
+        {
+          "start": 283.32,
+          "end": 283.66,
+          "word": "sweet"
+        },
+        {
+          "start": 283.66,
+          "end": 284.6,
+          "word": "peach"
+        },
+        {
+          "start": 284.6,
+          "end": 285.6,
+          "word": "yummy."
+        }
+      ]
+    },
+    {
+      "start": 286.6,
+      "end": 296.72,
+      "text": "Here is a sparkling red egg, top, top, top crack, it's twin cherry.",
+      "words": [
+        {
+          "start": 286.6,
+          "end": 287.4,
+          "word": "Here"
+        },
+        {
+          "start": 287.4,
+          "end": 288.02,
+          "word": "is"
+        },
+        {
+          "start": 288.02,
+          "end": 288.22,
+          "word": "a"
+        },
+        {
+          "start": 288.22,
+          "end": 288.82,
+          "word": "sparkling"
+        },
+        {
+          "start": 288.82,
+          "end": 289.32,
+          "word": "red"
+        },
+        {
+          "start": 289.32,
+          "end": 290.9,
+          "word": "egg,"
+        },
+        {
+          "start": 291.24,
+          "end": 291.74,
+          "word": "top,"
+        },
+        {
+          "start": 292.02,
+          "end": 292.5,
+          "word": "top,"
+        },
+        {
+          "start": 292.82,
+          "end": 293.06,
+          "word": "top"
+        },
+        {
+          "start": 293.06,
+          "end": 293.48,
+          "word": "crack,"
+        },
+        {
+          "start": 293.48,
+          "end": 294.6,
+          "word": "it's"
+        },
+        {
+          "start": 294.6,
+          "end": 295.2,
+          "word": "twin"
+        },
+        {
+          "start": 295.2,
+          "end": 296.72,
+          "word": "cherry."
+        }
+      ]
+    },
+    {
+      "start": 298.88,
+      "end": 301.3,
+      "text": "To sweet cherry yummy.",
+      "words": [
+        {
+          "start": 298.88,
+          "end": 299.24,
+          "word": "To"
+        },
+        {
+          "start": 299.24,
+          "end": 299.6,
+          "word": "sweet"
+        },
+        {
+          "start": 299.6,
+          "end": 300.48,
+          "word": "cherry"
+        },
+        {
+          "start": 300.48,
+          "end": 301.3,
+          "word": "yummy."
+        }
+      ]
+    },
+    {
+      "start": 317.06,
+      "end": 324.66,
+      "text": "Apple, banana, orange, melon, grapes, strawberry, mango, pineapple, blue berry pear, peach and cherry.",
+      "words": [
+        {
+          "start": 317.06,
+          "end": 317.74,
+          "word": "Apple,"
+        },
+        {
+          "start": 318.04,
+          "end": 318.22,
+          "word": "banana,"
+        },
+        {
+          "start": 318.78,
+          "end": 318.96,
+          "word": "orange,"
+        },
+        {
+          "start": 319.4,
+          "end": 319.56,
+          "word": "melon,"
+        },
+        {
+          "start": 319.86,
+          "end": 320.16,
+          "word": "grapes,"
+        },
+        {
+          "start": 320.36,
+          "end": 320.9,
+          "word": "strawberry,"
+        },
+        {
+          "start": 321.24,
+          "end": 321.5,
+          "word": "mango,"
+        },
+        {
+          "start": 321.76,
+          "end": 322.06,
+          "word": "pineapple,"
+        },
+        {
+          "start": 322.44,
+          "end": 322.66,
+          "word": "blue"
+        },
+        {
+          "start": 322.66,
+          "end": 323.02,
+          "word": "berry"
+        },
+        {
+          "start": 323.02,
+          "end": 323.48,
+          "word": "pear,"
+        },
+        {
+          "start": 323.52,
+          "end": 324.02,
+          "word": "peach"
+        },
+        {
+          "start": 324.02,
+          "end": 324.28,
+          "word": "and"
+        },
+        {
+          "start": 324.28,
+          "end": 324.66,
+          "word": "cherry."
+        }
+      ]
+    },
+    {
+      "start": 325.02,
+      "end": 329.68,
+      "text": "Well, yummy, fruits hooray, egg surprise, bye bye.",
+      "words": [
+        {
+          "start": 325.02,
+          "end": 325.2,
+          "word": "Well,"
+        },
+        {
+          "start": 325.7,
+          "end": 325.8,
+          "word": "yummy,"
+        },
+        {
+          "start": 326.26,
+          "end": 326.48,
+          "word": "fruits"
+        },
+        {
+          "start": 326.48,
+          "end": 327.04,
+          "word": "hooray,"
+        },
+        {
+          "start": 327.56,
+          "end": 327.76,
+          "word": "egg"
+        },
+        {
+          "start": 327.76,
+          "end": 328.16,
+          "word": "surprise,"
+        },
+        {
+          "start": 329.08,
+          "end": 329.34,
+          "word": "bye"
+        },
+        {
+          "start": 329.34,
+          "end": 329.68,
+          "word": "bye."
+        }
+      ]
+    }
+  ]
+}

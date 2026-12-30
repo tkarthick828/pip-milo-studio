@@ -1,0 +1,22 @@
+EPISODE: fruits_07_mango — Guess the Golden Tropical Fruit! #7
+TARGET: Mango | COLOR HINT: Shiny Golden | EGG: Shiny Golden Surprise Egg
+SOUND CUE: Warm tropical steel-drum ding + golden shimmer SFX
+
+=== PLACE THESE FILES IN THIS FOLDER ===
+- silhouette.png  (required, 9:16 vertical)
+- reveal.png      (required, 9:16 vertical)
+- voiceover.mp3   (required, ~18-24s English VO)
+- bgm.mp3         (optional light music bed)
+
+=== SILHOUETTE IMAGE PROMPT ===
+Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, bright soft studio lighting with gentle shadows, vibrant pastel colors, expressive eyes with natural catchlights, vertical 9:16 composition, clean solid soft pastel golden-peach background (#FFF3CD) with generous empty space at top and bottom. In the center floats a bold rich-amber shadow silhouette of a smooth teardrop-oval tropical fruit with one slender curved leaf, stamped with a glowing bright sun-yellow 3D question mark '?' right in the middle. Peeking curiously upward from the bottom-left and bottom-right corners are tiny fluffy yellow duckling Pip (smaller than Milo) with a tiny head feather tuft, orange beak, and sky-blue sailor neck-scarf, and cute spotted brown-and-white puppy Milo with floppy ears and a purple collar with a tiny gold bell, peeking eagerly. No words, no labels, no watermarks.
+
+=== REVEAL IMAGE PROMPT ===
+Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, bright soft studio lighting with gentle shadows, vibrant pastel colors, expressive eyes with natural catchlights, vertical 9:16 composition, exact same clean solid soft pastel golden-peach background (#FFF3CD) with generous empty space at top and bottom. In the exact center glows a plump glossy golden-orange 3D mango with a subtle rosy blush and a sleek green leaf, surrounded by sparkling tropical sunbeams, golden diamond sparkles, and warm shimmer rings. At the bottom edges, tiny fluffy yellow duckling Pip (smaller than Milo) in a sky-blue sailor neck-scarf does a happy tropical wiggle, and cute spotted brown-and-white puppy Milo in a purple collar with a tiny gold bell cheers excitedly. No text, no labels, no watermarks.
+
+=== VOICEOVER SCRIPT ===
+Aloha friends! Who is glowing inside this golden puzzle?
+I am smooth, golden, and juicy from warm sunny places. Inside I hide one big flat seed and taste like summer sunshine!
+3... 2... 1...
+It is a Mango! Yummy! People call the mango the King of Fruits because it is so sweet and delicious!
+Way to go, superstar! See you next time with Pip & Milo!

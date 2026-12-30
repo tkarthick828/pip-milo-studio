@@ -1,0 +1,22 @@
+EPISODE: fruits_01_apple — Guess the Red Crunchy Fruit! #1
+TARGET: Apple | COLOR HINT: Red | EGG: Glossy Red Surprise Egg
+SOUND CUE: Crisp crunchy bite SFX (crunch-crunch!) + cheerful chime
+
+=== PLACE THESE FILES IN THIS FOLDER ===
+- silhouette.png  (required, 9:16 vertical)
+- reveal.png      (required, 9:16 vertical)
+- voiceover.mp3   (required, ~18-24s English VO)
+- bgm.mp3         (optional light music bed)
+
+=== SILHOUETTE IMAGE PROMPT ===
+Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, bright soft studio lighting with gentle shadows, vibrant pastel colors, expressive eyes with natural catchlights, vertical 9:16 composition, clean solid soft pastel blush-pink background (#FFE4E1) with generous empty space at top and bottom. In the center floats a bold dark-ruby shadow silhouette of a round fruit with a tiny curved stem and leaf, stamped with a glowing bright golden-yellow 3D question mark '?' right in the middle of the silhouette, surrounded by faint floating white sparkles. Peeking curiously upward from the bottom-left and bottom-right corners are tiny fluffy yellow duckling Pip (smaller than Milo) with a tiny head feather tuft, orange beak, and sky-blue sailor neck-scarf, and cute spotted brown-and-white puppy Milo with floppy ears and a purple collar with a tiny gold bell, wide-eyed and wondering. No words, no labels, no watermarks.
+
+=== REVEAL IMAGE PROMPT ===
+Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, bright soft studio lighting with gentle shadows, vibrant pastel colors, expressive eyes with natural catchlights, vertical 9:16 composition, exact same clean solid soft pastel blush-pink background (#FFE4E1) with generous empty space at top and bottom. In the exact center pops a big glossy bright-red 3D apple with tiny water droplets, a crisp brown stem, and a shiny green leaf, surrounded by bursting golden stars, tiny red heart confetti, and magical sparkle rings. At the bottom-left and bottom-right edges, tiny fluffy yellow duckling Pip (smaller than Milo) in a sky-blue sailor neck-scarf flaps his wings cheering, and cute spotted brown-and-white puppy Milo in a purple collar with a tiny gold bell jumps happily with a huge smile. No text, no labels, no watermarks.
+
+=== VOICEOVER SCRIPT ===
+Hi friends! Who is hiding inside this red puzzle shadow?
+I am round, shiny, and red with a little green leaf on top. When you take a big bite, I go crunch, crunch, crunch!
+3... 2... 1...
+It is an Apple! Yum, yum! Apples grow on sunny orchard trees and make a happy crunchy snack!
+Yay! High-five! See you in the next puzzle with Pip & Milo!

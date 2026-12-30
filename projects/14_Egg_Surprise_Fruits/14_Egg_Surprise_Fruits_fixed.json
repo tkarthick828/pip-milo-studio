@@ -1,0 +1,675 @@
+{
+  "project_id": "14_Egg_Surprise_Fruits",
+  "title": "Egg Surprise! 12 Dancing Fruits for Kids (Apple, Banana, Mango & More) | Pip & Milo",
+  "resolution": "1920x1080",
+  "fps": 30,
+  "cast_locked": [
+    "Teacher",
+    "Magi",
+    "Ini",
+    "Milo",
+    "Pip"
+  ],
+  "prop_locks": {
+    "egg_size": "The giant glossy surprise egg stands the EXACT same height as tiny 2-year-old toddler Ini (about waist-high to Teacher) — identical consistent egg scale across every clip.",
+    "hammer": "Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers)",
+    "egg_size_zones_1_3": "The giant glossy surprise egg stands the EXACT same height as tiny 2-year-old toddler Ini (about waist-high to Teacher) — identical consistent egg scale across every clip.",
+    "egg_size_zones_2_4": "The giant glossy surprise egg stands about waist-high to Teacher (and slightly taller than puppy Milo) — identical consistent egg scale across every clip."
+  },
+  "generation_plan": "16 Gemini 10s clips (2 Pro accounts, free) + 8 Veo 3.1 Fast 8s clips (80 credits)",
+  "estimated_total_credits": 80,
+  "audio_file": "Audio_Tracks/14_Egg_Surprise_Fruits/egg_surprise_fruits_combined.mp3",
+  "total_duration_sec": 333.35,
+  "keyframes": [
+    {
+      "id": "KF_01",
+      "filename": "kf_01_morning_orchard.png",
+      "zone": "ZONE 1 — Sunny Morning Apple Orchard (Teacher, Magi, Ini)",
+      "ingredients": [
+        "Character_Refs/Teacher.png",
+        "Character_Refs/Magi.png",
+        "Character_Refs/Ini.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, wide 16:9 outdoor shot in a bright sunny morning apple orchard with lush green grass, blooming apple trees, wooden garden fence, bright blue sky with fluffy white clouds, and a sturdy low rounded cream-wooden picnic landing table draped with a cheerful red-and-white checkered runner in the foreground center (table starts EMPTY with no eggs yet). Center-left stands smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied back, wearing a solid coral-pink crew-neck cotton t-shirt, medium-wash blue denim jeans, and white sneakers; Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers), resting playfully on her shoulder. On the right stands 5-year-old boy Magi (tallest kid, reaching Teacher's shoulder) with warm brown eyes, short wavy black hair, wearing a solid royal-blue crew-neck cotton t-shirt, bright yellow shorts, and blue sneakers, smiling warmly beside tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with coral-pink ribbon bows, wearing a coral-pink cotton dress and white Mary Jane shoes. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference images. No text, no labels, no watermarks. [KF 01]"
+    },
+    {
+      "id": "KF_02",
+      "filename": "kf_02_berry_garden.png",
+      "zone": "ZONE 2 — Berry & Melon Garden Gazebo (Teacher, Milo, Pip)",
+      "ingredients": [
+        "Character_Refs/Teacher.png",
+        "Character_Refs/Milo.png",
+        "Character_Refs/Pip.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, wide 16:9 outdoor shot in a vibrant pastel berry and watermelon garden with a cute painted wooden gazebo draped in leafy green vines, raised flower beds, sunny rolling hills, blue sky with soft white clouds, and the same low rounded cream-wooden picnic landing table draped with a bright mint-and-white checkered runner in the foreground center (table starts EMPTY). Center-left stands smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied back, wearing a solid coral-pink crew-neck cotton t-shirt, medium-wash blue denim jeans, and white sneakers; Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers), resting playfully on her shoulder. On the right sit knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell and tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf looking eagerly toward the table. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference images. No text, no labels, no watermarks. [KF 02]"
+    },
+    {
+      "id": "KF_03",
+      "filename": "kf_03_tropical_island.png",
+      "zone": "ZONE 3 — Tropical Sunny Island Fruit Stand (Teacher, Magi, Ini)",
+      "ingredients": [
+        "Character_Refs/Teacher.png",
+        "Character_Refs/Magi.png",
+        "Character_Refs/Ini.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, wide 16:9 outdoor shot at a joyful tropical sunny island fruit stand with a cute bamboo canopy, pastel bunting flags, swaying palm leaves, sparkling turquoise ocean in the soft bokeh background, golden sand, and the low rounded cream-wooden picnic landing table draped with a sunny yellow-and-white striped runner (table starts EMPTY). Center-left stands smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied back, wearing a solid coral-pink crew-neck cotton t-shirt, medium-wash blue denim jeans, and white sneakers; Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers), resting playfully on her shoulder. On the right stands 5-year-old boy Magi (tallest kid, reaching Teacher's shoulder) with warm brown eyes, short wavy black hair, wearing a solid royal-blue crew-neck cotton t-shirt, bright yellow shorts, and blue sneakers, smiling excitedly beside tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with coral-pink ribbon bows, wearing a coral-pink cotton dress and white Mary Jane shoes. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference images. No text, no labels, no watermarks. [KF 03]"
+    },
+    {
+      "id": "KF_04",
+      "filename": "kf_04_sunset_orchard.png",
+      "zone": "ZONE 4 — Golden Sunset Sweet Orchard Arch (Teacher, Milo, Pip)",
+      "ingredients": [
+        "Character_Refs/Teacher.png",
+        "Character_Refs/Milo.png",
+        "Character_Refs/Pip.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, wide 16:9 outdoor shot under a magical warm golden-sunset sweet orchard wooden arch wrapped with glowing soft fairy lights, pastel fruit trees, scattered daisies on a green lawn, peach-gold sky, and the low rounded cream-wooden picnic landing table draped with a lavender-and-white checkered runner (table starts EMPTY). Center-left stands smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied back, wearing a solid coral-pink crew-neck cotton t-shirt, medium-wash blue denim jeans, and white sneakers; Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers), resting playfully on her shoulder. On the right sit knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell and tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf wagging and flapping excitedly. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference images. No text, no labels, no watermarks. [KF 04]"
+    },
+    {
+      "id": "KF_05",
+      "filename": "kf_05_rainbow_dance_stage.png",
+      "zone": "DANCE STAGE & FINALE — Rainbow Fruit Picnic Meadow (Magi, Ini, Pip)",
+      "ingredients": [
+        "Character_Refs/Magi.png",
+        "Character_Refs/Ini.png",
+        "Character_Refs/Pip.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, wide 16:9 outdoor celebration shot on a bright sunny rainbow fruit picnic meadow with a wide curved pastel wooden dance stage, colorful pennant banners, flower bushes, golden sunshine, and a giant empty woven picnic basket at the far left edge. Standing cheerfully behind the wide open dance stage center are 5-year-old boy Magi (tallest kid, reaching Teacher's shoulder) with warm brown eyes, short wavy black hair, wearing a solid royal-blue crew-neck cotton t-shirt, bright yellow shorts, and blue sneakers, tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with coral-pink ribbon bows, wearing a coral-pink cotton dress and white Mary Jane shoes, and tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf, leaving plenty of open wooden stage space in the center foreground for funny dancing cartoon fruits to perform. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference images. No text, no labels, no watermarks. [KF 05]"
+    }
+  ],
+  "clips": [
+    {
+      "id": "CLIP_01",
+      "filename": "01_000s_intro_hook_orchard.mp4",
+      "type": "Veo 8s · hook",
+      "engine": "Veo 8s",
+      "duration_sec": 8,
+      "camera_move": "Wide establishing -> gentle push-in",
+      "ingredients": [
+        "keyframes/kf_01_morning_orchard.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, Starting from the sunny morning apple orchard keyframe, from 0 to 4 seconds Teacher, 5-year-old Magi, and tiny 2-year-old Ini look directly at the camera with big joyful smiles, waving both hands enthusiastically and bouncing happily on their toes; Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers). From 4 to 8 seconds the camera pushes in smoothly toward the waist-up trio as Teacher playfully taps the empty checkered landing table with her big rainbow toy hammer while Magi and Ini lean forward in wide-eyed curious excitement. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [VEO 8s | CLIP 01]"
+    },
+    {
+      "id": "CLIP_02",
+      "filename": "02_011s_red_egg_apple_dance.mp4",
+      "type": "Gemini 10s · fruit_reveal_10s",
+      "engine": "Gemini 10s",
+      "duration_sec": 10,
+      "camera_move": "Medium side 3/4 -> close-up bounce reveal",
+      "ingredients": [
+        "keyframes/kf_01_morning_orchard.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, [10-SECOND CLIP] In the sunny morning apple orchard, a giant glossy shiny RED surprise egg bounces onto the checkered table. The giant glossy surprise egg stands the EXACT same height as tiny 2-year-old toddler Ini (about waist-high to Teacher) — identical consistent egg scale across every clip. Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers). From 0 to 5 seconds Teacher raises the big rainbow toy hammer high and gently breaks the top of the red egg ('tap, tap, crack!') with bright sparkle puffs while Magi and Ini gasp happily; from 5 to 10 seconds out pops a bouncy RED APPLE as a cute anthropomorphic 3D cartoon fruit character with big sparkling eyes, a joyful smiling mouth, little stubby cartoon arms and hands, and tiny dancing feet, wearing a tiny green leaf cap! The smiling red apple takes a funny crunch-bounce, pumps both little arms side to side, wiggles its hips, and kicks its tiny feet in a joyful crunchy dance as the kids clap. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [GEMINI 10s | CLIP 02]"
+    },
+    {
+      "id": "CLIP_03",
+      "filename": "03_025s_yellow_egg_banana_dance.mp4",
+      "type": "Gemini 10s · fruit_reveal_10s",
+      "engine": "Gemini 10s",
+      "duration_sec": 10,
+      "camera_move": "Low-angle wide -> playful upward tilt",
+      "ingredients": [
+        "keyframes/kf_01_morning_orchard.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, [10-SECOND CLIP] In the sunny morning apple orchard, a giant glossy SUNNY YELLOW surprise egg wobbles onto the checkered table. The giant glossy surprise egg stands the EXACT same height as tiny 2-year-old toddler Ini (about waist-high to Teacher) — identical consistent egg scale across every clip. Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers). From 0 to 5 seconds Teacher lifts the big rainbow toy hammer high with both hands and playfully breaks the top of the yellow egg open in a burst of golden sparkles while Magi and tiny 2-year-old Ini bounce in excitement; from 5 to 10 seconds out pops a cheerful curvy YELLOW BANANA as a cute anthropomorphic 3D cartoon fruit character with big sparkling eyes, a joyful smiling mouth, little stubby cartoon arms and hands, and tiny dancing feet. The banana playfully waves its peel like a collar, does a goofy disco-point left and right with its cartoon hands, bends side to side with a big silly grin, and taps its dancing feet while Magi and Ini copy the banana wiggle. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [GEMINI 10s | CLIP 03]"
+    },
+    {
+      "id": "CLIP_04",
+      "filename": "04_040s_orange_egg_orange_dance.mp4",
+      "type": "Gemini 10s · fruit_reveal_10s",
+      "engine": "Gemini 10s",
+      "duration_sec": 10,
+      "camera_move": "Gentle slow arc left-to-right",
+      "ingredients": [
+        "keyframes/kf_01_morning_orchard.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, [10-SECOND CLIP] In the sunny morning apple orchard, a giant glossy BRIGHT ORANGE surprise egg rolls onto the checkered table. The giant glossy surprise egg stands the EXACT same height as tiny 2-year-old toddler Ini (about waist-high to Teacher) — identical consistent egg scale across every clip. Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers). From 0 to 5 seconds Teacher swings the big rainbow toy hammer cleanly onto the top of the orange egg and cracks it open in shiny orange bubbles and sparkles; from 5 to 10 seconds out pops a plump round ORANGE as a cute anthropomorphic 3D cartoon fruit character with big sparkling eyes, a joyful smiling mouth, little stubby cartoon arms and hands, and tiny dancing feet. The giggling orange does a bouncy spin-jump, shakes both little hands high above its head, pops up and down on its stubby feet, and flashes a big cheeky wink while Magi and Ini giggle. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [GEMINI 10s | CLIP 04]",
+      "playback_policy": {
+        "mode": "intro_slow_then_loop_dance",
+        "slot_duration_sec": 15.14,
+        "source_duration_sec": 10.0,
+        "intro_split_sec": 5.0,
+        "intro_stretch": 1.25,
+        "min_speed": 0.8,
+        "dance_loop_mode": "pingpong",
+        "note": "Holds/slows ONLY the 0–5s egg-wobble intro at 1.25x (6.25s, 0.80x speed), then seamlessly ping-pongs/loops the 5–10s orange dancing reveal at 1.0x speed to fill remaining 8.89s."
+      }
+    },
+    {
+      "id": "CLIP_05",
+      "filename": "05_055s_zone1_chorus_bridge.mp4",
+      "type": "Gemini 10s · chorus_10s",
+      "engine": "Gemini 10s",
+      "duration_sec": 10,
+      "camera_move": "Centered medium wide -> lively rhythm zoom",
+      "ingredients": [
+        "keyframes/kf_01_morning_orchard.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, [10-SECOND CLIP] In the sunny morning apple orchard, the three cute dancing fruits—red Apple, curvy yellow Banana, and round Orange (each with big smiling eyes, happy mouths, little cartoon arms/hands, and tiny dancing feet)—stand side by side on the checkered table. Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers) rested lightly on Teacher's shoulder. From 0 to 5 seconds Teacher, Magi, Ini, and all three dancing fruits reach both hands high toward the sky and sway smiling at the camera; from 5 to 10 seconds everyone does a fun hip-wiggle, little spin, and joyful jump with confetti sparkles. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [GEMINI 10s | CLIP 05]"
+    },
+    {
+      "id": "CLIP_06",
+      "filename": "06_071s_green_egg_watermelon_dance.mp4",
+      "type": "Gemini 10s · fruit_reveal_10s",
+      "engine": "Gemini 10s",
+      "duration_sec": 10,
+      "camera_move": "High-angle top-3/4 -> dramatic pop zoom-out",
+      "ingredients": [
+        "keyframes/kf_02_berry_garden.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, [10-SECOND CLIP] In the pastel berry garden gazebo, a giant glossy BIG GREEN striped surprise egg lands on the mint-checkered table. The giant glossy surprise egg stands about waist-high to Teacher (and slightly taller than puppy Milo) — identical consistent egg scale across every clip. Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers). From 0 to 5 seconds Teacher lifts the big rainbow toy hammer and playfully breaks open the green egg with bright pink-and-green water-droplet sparkles; from 5 to 10 seconds out pops a huge round striped WATERMELON as a cute anthropomorphic 3D cartoon fruit character with big sparkling eyes, a joyful smiling mouth, little stubby cartoon arms and hands, and tiny dancing feet. The silly watermelon does a big goofy belly-bounce, splashes imaginary water droplets playfully with its little hands, and stomps side to side while Milo wags his tail laughing and tiny duckling Pip tries to copy the watermelon's goofy belly-bounce, wobbles playfully like a little bowling pin, and lands softly on his fluffy tail giggling! Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [GEMINI 10s | CLIP 06]",
+      "egg_scale_lock": "waist-high to Teacher (slightly taller than puppy Milo)"
+    },
+    {
+      "id": "CLIP_07",
+      "filename": "07_085s_purple_egg_grapes_dance.mp4",
+      "type": "Gemini 10s · fruit_reveal_10s",
+      "engine": "Gemini 10s",
+      "duration_sec": 10,
+      "camera_move": "Lateral tracking right-to-left -> medium lock",
+      "ingredients": [
+        "keyframes/kf_02_berry_garden.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, [10-SECOND CLIP] In the pastel berry garden gazebo, a giant glossy PURPLE surprise egg wobbles onto the mint-checkered table. The giant glossy surprise egg stands about waist-high to Teacher (and slightly taller than puppy Milo) — identical consistent egg scale across every clip. Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers). From 0 to 5 seconds Teacher raises the big rainbow toy hammer high and cracks open the purple egg in shimmering lavender sparkles while puppy Milo bows eagerly and tiny yellow duckling Pip hops; from 5 to 10 seconds out pops a plump bouncy BUNCH OF PURPLE GRAPES as a cute anthropomorphic 3D cartoon fruit character with big sparkling eyes, a joyful smiling mouth, little stubby cartoon arms and hands, and tiny dancing feet, with a curly green stem leaf on top. The grapes jiggle all their round purple berries happily, wave both little hands in silly jazz-hands circles, and shuffle-step left and right on their tiny feet while one tiny bouncy purple sparkle lands on Milo's nose—Milo crosses his eyes looking at it, does a cute playful puppy sneeze and ear-shake as tiny duckling Pip hops laughing! Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [GEMINI 10s | CLIP 07]",
+      "egg_scale_lock": "waist-high to Teacher (slightly taller than puppy Milo)"
+    },
+    {
+      "id": "CLIP_08",
+      "filename": "08_102s_pink_egg_strawberry_dance.mp4",
+      "type": "Gemini 10s · fruit_reveal_10s",
+      "engine": "Gemini 10s",
+      "duration_sec": 10,
+      "camera_move": "Tight table close-up -> pull-back reveal",
+      "ingredients": [
+        "keyframes/kf_02_berry_garden.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, [10-SECOND CLIP] In the pastel berry garden gazebo, a cute glossy PINK surprise egg bounces onto the mint-checkered table. The giant glossy surprise egg stands about waist-high to Teacher (and slightly taller than puppy Milo) — identical consistent egg scale across every clip. Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers). From 0 to 5 seconds Teacher swings the big rainbow toy hammer down to gently break the pink egg open with soft heart-shaped pink sparkles; from 5 to 10 seconds out pops a bright adorable red STRAWBERRY with golden seeds and a leafy green crown as a cute anthropomorphic 3D cartoon fruit character with big sparkling eyes, a joyful smiling mouth, little stubby cartoon arms and hands, and tiny dancing feet. The strawberry blows a cute happy kiss, pops up in a playful twirl, shimmies its shoulders, and lands in a superhero pose while Milo barks happily and tiny duckling Pip marches proudly forward in silly slow motion, then jumps straight up in playful cartoon surprise when the strawberry blows a kiss! Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [GEMINI 10s | CLIP 08]",
+      "egg_scale_lock": "waist-high to Teacher (slightly taller than puppy Milo)"
+    },
+    {
+      "id": "CLIP_09",
+      "filename": "09_116s_zone2_chorus_bridge.mp4",
+      "type": "Veo 8s · chorus",
+      "engine": "Veo 8s",
+      "duration_sec": 8,
+      "camera_move": "Wide garden frame -> gentle tilt-in",
+      "ingredients": [
+        "keyframes/kf_02_berry_garden.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, In the pastel berry garden gazebo, the three cute dancing fruits—big green Watermelon, bouncy purple Grapes, and bright Strawberry (each with expressive eyes, smiling mouths, little cartoon hands, and tiny dancing feet)—stand happily on the mint-checkered table. Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers) rested on Teacher's shoulder. From 0 to 4 seconds Teacher, Milo, Pip, and the three dancing fruits bounce to the beat looking toward the camera; from 4 to 8 seconds they do a cheerful half-twirl and happy bow together. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [VEO 8s | CLIP 09]"
+    },
+    {
+      "id": "CLIP_10",
+      "filename": "10_130s_zone2_fruits_boogie.mp4",
+      "type": "Gemini 10s · dance_break_10s",
+      "engine": "Gemini 10s",
+      "duration_sec": 10,
+      "camera_move": "Playful low table-level POV -> gentle orbit",
+      "ingredients": [
+        "keyframes/kf_02_berry_garden.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, [10-SECOND CLIP] Fun instrumental dance break in the sunny berry garden gazebo! On the mint-checkered table, cute anthropomorphic Watermelon, purple Grapes, and Strawberry (with big sparkling eyes, big joyful smiling mouths, stubby arms/hands, and tiny feet) perform a goofy conga-line boogie dance. From 0 to 5 seconds they link little hands and kick left-right-left in silly sync; from 5 to 10 seconds Watermelon spins around happily while Grapes and Strawberry hop in a circle and high-five each other while in the background Teacher claps laughing as puppy Milo leads a goofy butt-wiggle conga line and tiny duckling Pip waddles right behind him copying every wiggle hilariously out of sync! Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [GEMINI 10s | CLIP 10]",
+      "playback_policy": {
+        "mode": "pingpong_zoomcut",
+        "slot_duration_sec": 21.54,
+        "source_duration_sec": 10.0,
+        "min_speed": 1.0,
+        "segments": [
+          {
+            "direction": "forward",
+            "start": 0.0,
+            "end": 10.0,
+            "zoom": 1.0,
+            "speed": 1.0
+          },
+          {
+            "direction": "reverse",
+            "start": 0.0,
+            "end": 10.0,
+            "zoom": 1.08,
+            "speed": 1.0
+          },
+          {
+            "direction": "forward",
+            "start": 0.0,
+            "end": 1.54,
+            "zoom": 1.0,
+            "speed": 1.0
+          }
+        ],
+        "note": "Plays forward (10s), reverse/ping-pong with subtle 1.08x zoom-cut (10s), and forward tail (1.54s) at normal 1.0x speed to fill 21.54s cleanly."
+      }
+    },
+    {
+      "id": "CLIP_11",
+      "filename": "11_152s_midpoint_six_fruits_hooray.mp4",
+      "type": "Veo 8s · celebration",
+      "engine": "Veo 8s",
+      "duration_sec": 8,
+      "camera_move": "Hero wide stage -> joyful push-in",
+      "ingredients": [
+        "keyframes/kf_05_rainbow_dance_stage.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, On the bright sunny rainbow fruit picnic meadow stage, ALL SIX cute dancing fruits from Part 1 (red Apple, yellow Banana, Orange, green Watermelon, purple Grapes, and Strawberry—each with big cartoon eyes, joyful smiling mouths, little hands, and dancing feet) stand in a neat semicircle in front of Magi, Ini, and tiny duckling Pip. From 0 to 4 seconds everyone throws both arms up cheering 'hooray!' as pastel confetti floats gently; from 4 to 8 seconds the 6 fruits jump in a synchronized bounce while Pip flaps his wings. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [VEO 8s | CLIP 11]"
+    },
+    {
+      "id": "CLIP_12",
+      "filename": "12_160s_funny_fruits_dance_1.mp4",
+      "type": "Veo 8s · funny_dance",
+      "engine": "Veo 8s",
+      "duration_sec": 8,
+      "camera_move": "Dynamic low-angle tracking left-to-right",
+      "ingredients": [
+        "keyframes/kf_05_rainbow_dance_stage.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, Hilarious FUNNY FRUITS DANCE on the sunny rainbow picnic meadow stage! In the foreground spotlight, cute anthropomorphic red Apple, curvy yellow Banana, and plump Orange (all with big expressive eyes, silly big joyful smiling mouths, little cartoon hands, and tiny dancing feet) dance crazily! From 0 to 4 seconds Banana does a goofy floppy noodle-arm dance while Apple does a funny robot walk and Orange spins like a bouncy top; from 4 to 8 seconds all three freeze mid-air on a silly jump and burst into giggling high-fives while Magi and Ini burst out giggling as tiny duckling Pip hilariously tries to copy Banana's floppy noodle-arm dance with his tiny yellow wings behind them! Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [VEO 8s | CLIP 12]"
+    },
+    {
+      "id": "CLIP_13",
+      "filename": "13_168s_funny_fruits_dance_2.mp4",
+      "type": "Veo 8s · funny_dance",
+      "engine": "Veo 8s",
+      "duration_sec": 8,
+      "camera_move": "Smooth side 3/4 -> playful bounce zoom",
+      "ingredients": [
+        "keyframes/kf_05_rainbow_dance_stage.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, Hilarious FUNNY FRUITS DANCE round two on the sunny rainbow picnic meadow stage! Cute anthropomorphic big green Watermelon, bouncy purple Grapes, and tiny red Strawberry (all with big sparkling eyes, silly smiling mouths, stubby cartoon hands, and tiny feet) steal the show! From 0 to 4 seconds Watermelon tries a funny belly-wiggle while Strawberry hops playfully; from 4 to 8 seconds purple Grapes wiggle doing a goofy duck-walk while Watermelon and Strawberry clap and bounce like rubber balls behind, and tiny duckling Pip tries to imitate the goofy duck-walk right beside them with big excited giggles! Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [VEO 8s | CLIP 13]"
+    },
+    {
+      "id": "CLIP_14",
+      "filename": "14_176s_funny_fruits_dance_3.mp4",
+      "type": "Veo 8s · funny_dance",
+      "engine": "Veo 8s",
+      "duration_sec": 8,
+      "camera_move": "Wide stage pullback -> sparkle freeze zoom",
+      "ingredients": [
+        "keyframes/kf_05_rainbow_dance_stage.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, Grand FUNNY FRUITS DANCE finale on the sunny rainbow picnic meadow stage! All 6 cute anthropomorphic fruits (Apple, Banana, Orange, Watermelon, Grapes, Strawberry—each with big cartoon eyes, joyful smiles, stubby hands, and dancing feet) dance together in a rainbow line! From 0 to 4 seconds they do a hilarious synchronized butt-wiggle, spin once, and kick their tiny feet forward; from 4 to 8 seconds they strike goofy superhero freeze poses as colorful confetti sparkles drift down around cheering Magi, Ini, and tiny duckling Pip who strikes an extra-silly one-foot flamingo freeze pose with his wings out! Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [VEO 8s | CLIP 14]"
+    },
+    {
+      "id": "CLIP_15",
+      "filename": "15_184s_part2_tropical_hook.mp4",
+      "type": "Veo 8s · hook",
+      "engine": "Veo 8s",
+      "duration_sec": 8,
+      "camera_move": "Tropical wide reveal -> smooth glide in",
+      "ingredients": [
+        "keyframes/kf_03_tropical_island.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, At the sunny tropical island fruit stand with bamboo canopy and turquoise sea, Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers). From 0 to 4 seconds Teacher, 5-year-old Magi, and tiny 2-year-old Ini smile brightly waving toward the camera as palm leaves sway gently; from 4 to 8 seconds the camera glides closer as Teacher taps the empty yellow-striped table playfully with her big rainbow toy hammer while Magi and Ini lean forward excitedly. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [VEO 8s | CLIP 15]"
+    },
+    {
+      "id": "CLIP_16",
+      "filename": "16_195s_golden_egg_mango_dance.mp4",
+      "type": "Gemini 10s · fruit_reveal_10s",
+      "engine": "Gemini 10s",
+      "duration_sec": 10,
+      "camera_move": "Medium front-left -> golden sparkle close-up",
+      "ingredients": [
+        "keyframes/kf_03_tropical_island.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, [10-SECOND CLIP] At the sunny tropical island fruit stand, a giant glossy SHINY GOLDEN surprise egg bounces onto the yellow-striped table. The giant glossy surprise egg stands the EXACT same height as tiny 2-year-old toddler Ini (about waist-high to Teacher) — identical consistent egg scale across every clip. Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers). From 0 to 5 seconds Teacher lifts the big rainbow toy hammer high and cracks open the golden egg with bright tropical sparkles while Magi and tiny 2-year-old Ini cheer; from 5 to 10 seconds out pops a smooth plump GOLDEN MANGO as a cute anthropomorphic 3D cartoon fruit character with big sparkling eyes, a joyful smiling mouth, little stubby cartoon arms and hands, and tiny dancing feet. The smiling mango does a silky tropical hula-hip sway, waves both little cartoon hands gracefully overhead, and performs a happy twirl while Magi and Ini mimic the hula dance laughing. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [GEMINI 10s | CLIP 16]"
+    },
+    {
+      "id": "CLIP_17",
+      "filename": "17_211s_spiky_egg_pineapple_dance.mp4",
+      "type": "Gemini 10s · fruit_reveal_10s",
+      "engine": "Gemini 10s",
+      "duration_sec": 10,
+      "camera_move": "Low-angle hero tilt -> playful bounce zoom",
+      "ingredients": [
+        "keyframes/kf_03_tropical_island.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, [10-SECOND CLIP] At the sunny tropical island fruit stand, a giant textured SPIKY BROWN surprise egg lands on the yellow-striped table. The giant glossy surprise egg stands the EXACT same height as tiny 2-year-old toddler Ini (about waist-high to Teacher) — identical consistent egg scale across every clip. Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers). From 0 to 5 seconds Teacher swings the big rainbow toy hammer gently to break open the spiky brown egg in bright sunshine sparkles; from 5 to 10 seconds out pops a cool sunny yellow PINEAPPLE with a spiky green leafy crown as a cute anthropomorphic 3D cartoon fruit character with big sparkling eyes, a joyful smiling mouth, little stubby cartoon arms and hands, and tiny dancing feet, sporting cute tiny round sunglasses! The pineapple does a funny cool-kid shuffle, points both hands sideways, and bobs its crown while Magi and Ini clap and cheer. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [GEMINI 10s | CLIP 17]"
+    },
+    {
+      "id": "CLIP_18",
+      "filename": "18_226s_blue_egg_blueberry_dance.mp4",
+      "type": "Gemini 10s · fruit_reveal_10s",
+      "engine": "Gemini 10s",
+      "duration_sec": 10,
+      "camera_move": "Gentle slow orbit right-to-left -> close-up",
+      "ingredients": [
+        "keyframes/kf_03_tropical_island.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, [10-SECOND CLIP] At the sunny tropical island fruit stand, a giant glossy BRIGHT BLUE surprise egg rolls onto the yellow-striped table. The giant glossy surprise egg stands the EXACT same height as tiny 2-year-old toddler Ini (about waist-high to Teacher) — identical consistent egg scale across every clip. Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers). From 0 to 5 seconds Teacher raises the big rainbow toy hammer high and breaks open the blue egg in shimmering blue bubble sparkles while Magi and tiny 2-year-old Ini gasp happily; from 5 to 10 seconds out pops a cute tiny round BLUEBERRY as a cute anthropomorphic 3D cartoon fruit character with big sparkling eyes, a joyful smiling mouth, little stubby cartoon arms and hands, and tiny dancing feet. The bouncy little blueberry hops straight up like a mini trampoline, waves its stubby arms excitedly, does a tiny speedy spin, and gives a huge cheerful wink while Magi and Ini hop along smiling. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [GEMINI 10s | CLIP 18]",
+      "playback_policy": {
+        "mode": "intro_slow_then_loop_dance",
+        "slot_duration_sec": 18.58,
+        "source_duration_sec": 10.0,
+        "intro_split_sec": 5.0,
+        "intro_stretch": 1.25,
+        "min_speed": 0.8,
+        "dance_loop_mode": "pingpong",
+        "note": "Holds/slows ONLY the 0–5s egg-wobble intro at 1.25x (6.25s, 0.80x speed), then seamlessly ping-pongs/loops the 5–10s blueberry dancing reveal at 1.0x speed to fill remaining 12.33s."
+      }
+    },
+    {
+      "id": "CLIP_19",
+      "filename": "19_245s_zone3_chorus_bridge.mp4",
+      "type": "Veo 8s · chorus",
+      "engine": "Veo 8s",
+      "duration_sec": 8,
+      "camera_move": "Tropical wide -> joyful waist-up push-in",
+      "ingredients": [
+        "keyframes/kf_03_tropical_island.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, At the sunny tropical island fruit stand, the three cute dancing tropical fruits—golden Mango, cool crown Pineapple with tiny sunglasses, and bouncy little Blueberry (each with expressive eyes, smiling mouths, stubby cartoon hands, and tiny dancing feet)—stand in a cheerful line on the yellow-striped table. Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers) rested on Teacher's shoulder. From 0 to 4 seconds Teacher, Magi, Ini, and all three dancing fruits sway smiling at the camera; from 4 to 8 seconds they clap, bounce, and wave excitedly. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [VEO 8s | CLIP 19]"
+    },
+    {
+      "id": "CLIP_20",
+      "filename": "20_255s_soft_green_egg_pear_dance.mp4",
+      "type": "Gemini 10s · fruit_reveal_10s",
+      "engine": "Gemini 10s",
+      "duration_sec": 10,
+      "camera_move": "Warm sunset 3/4 wide -> crisp medium zoom",
+      "ingredients": [
+        "keyframes/kf_04_sunset_orchard.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, [10-SECOND CLIP] Under the warm golden-sunset sweet orchard arch with glowing fairy lights, a giant glossy SOFT GREEN surprise egg wobbles onto the lavender-checkered table. The giant glossy surprise egg stands about waist-high to Teacher (and slightly taller than puppy Milo) — identical consistent egg scale across every clip. Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers). From 0 to 5 seconds Teacher raises the big rainbow toy hammer and playfully breaks open the soft green egg in golden-green sparkles while puppy Milo and duckling Pip watch eagerly; from 5 to 10 seconds out pops a cute crunchy pear-shaped GREEN PEAR as a cute anthropomorphic 3D cartoon fruit character with big sparkling eyes, a joyful smiling mouth, little stubby cartoon arms and hands, and tiny dancing feet. The cheerful pear does a gentle hip-bump dance left and right, pats its round tummy happily, and kicks one tiny foot forward with a crisp joyful grin as puppy Milo tilts his head sideways in curiosity so far he playfully rolls over into a happy belly-up tail-wag while tiny duckling Pip hops laughing! Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [GEMINI 10s | CLIP 20]",
+      "egg_scale_lock": "waist-high to Teacher (slightly taller than puppy Milo)"
+    },
+    {
+      "id": "CLIP_21",
+      "filename": "21_271s_warm_peach_egg_peach_dance.mp4",
+      "type": "Gemini 10s · fruit_reveal_10s",
+      "engine": "Gemini 10s",
+      "duration_sec": 10,
+      "camera_move": "Soft shallow-depth close-up -> warm pull-back",
+      "ingredients": [
+        "keyframes/kf_04_sunset_orchard.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, [10-SECOND CLIP] Under the warm golden-sunset sweet orchard arch, a giant glossy WARM PEACH surprise egg rests on the lavender-checkered table. The giant glossy surprise egg stands about waist-high to Teacher (and slightly taller than puppy Milo) — identical consistent egg scale across every clip. Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers). From 0 to 5 seconds Teacher gently breaks open the peach egg with her big rainbow toy hammer in soft coral-gold sparkles; from 5 to 10 seconds out pops a soft rosy fuzzy PEACH as a cute anthropomorphic 3D cartoon fruit character with big sparkling eyes, a joyful smiling mouth, little stubby cartoon arms and hands, and tiny dancing feet. The sweet peach gives itself a cute wiggle-hug, sways like a tiny ballerina, smiles shyly at the camera, and does a soft twirl while Milo bounces happily and a tiny golden fairy-light sparkle tickles Pip's little head-tuft feather, making Pip do a silly happy tip-toe twirl! Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [GEMINI 10s | CLIP 21]",
+      "egg_scale_lock": "waist-high to Teacher (slightly taller than puppy Milo)"
+    },
+    {
+      "id": "CLIP_22",
+      "filename": "22_286s_red_egg_twin_cherries_dance.mp4",
+      "type": "Gemini 10s · fruit_reveal_10s",
+      "engine": "Gemini 10s",
+      "duration_sec": 10,
+      "camera_move": "Playful pan left-to-right -> sparkle zoom-in",
+      "ingredients": [
+        "keyframes/kf_04_sunset_orchard.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, [10-SECOND CLIP] Under the warm golden-sunset sweet orchard arch, a giant glossy SPARKLING RED surprise egg bounces onto the lavender-checkered table. The giant glossy surprise egg stands about waist-high to Teacher (and slightly taller than puppy Milo) — identical consistent egg scale across every clip. Teacher holds strictly ONE oversized chunky rainbow-striped wooden toy hammer (cylindrical mallet head roughly as wide as a basketball, thick rounded bright-yellow handle, exact same size and colors in every clip — NO extra hammers). From 0 to 5 seconds Teacher breaks open the sparkling red egg with her big rainbow toy hammer in twinkling red-gold sparkles; from 5 to 10 seconds out pops a pair of adorable TWIN RED CHERRIES joined by one green leaf stem! Both cherries are matching cute anthropomorphic 3D cartoon fruits with big sparkling eyes, giggling mouths, little hands, and tiny dancing feet—they hold hands, do a funny synchronized jump-kick dance, and high-five each other while puppy Milo jumps to playfully high-five both Twin Cherries at once, gets adorably surprised when they jump even higher than him, and leaps in happy circles as Pip flaps laughing! Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [GEMINI 10s | CLIP 22]",
+      "egg_scale_lock": "waist-high to Teacher (slightly taller than puppy Milo)"
+    },
+    {
+      "id": "CLIP_23",
+      "filename": "23_301s_part2_fruits_dance_break.mp4",
+      "type": "Gemini 10s · dance_break_10s",
+      "engine": "Gemini 10s",
+      "duration_sec": 10,
+      "camera_move": "Energetic low tracking -> wide stage sweep",
+      "ingredients": [
+        "keyframes/kf_05_rainbow_dance_stage.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, [10-SECOND CLIP] Joyful Part 2 FUNNY FRUITS DANCE on the sunny rainbow picnic meadow stage! The six Part-2 cute anthropomorphic fruits—golden Mango, cool crown Pineapple, tiny Blueberry, green Pear, rosy Peach, and Twin Cherries (all with big expressive eyes, joyful big joyful smiling mouths, stubby cartoon arms/hands, and tiny dancing feet)—groove together! From 0 to 5 seconds Pineapple and Mango lead a silly side-step shimmy while Blueberry bounces high in the middle; from 5 to 10 seconds Pear, Peach, and Twin Cherries spin in a circle holding hands as Magi, Ini, and tiny duckling Pip clap happily behind them. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [GEMINI 10s | CLIP 23]"
+    },
+    {
+      "id": "CLIP_24",
+      "filename": "24_317s_finale_12_fruits_byebye.mp4",
+      "type": "Gemini 10s · finale_10s",
+      "engine": "Gemini 10s",
+      "duration_sec": 10,
+      "camera_move": "Grand wide hero pullback -> gentle slow fade wave",
+      "ingredients": [
+        "keyframes/kf_05_rainbow_dance_stage.png"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, [10-SECOND CLIP] Grand finale celebration on the warm golden rainbow fruit picnic meadow stage! ALL TWELVE cute anthropomorphic dancing fruits (Apple, Banana, Orange, Watermelon, Grapes, Strawberry, Mango, Pineapple, Blueberry, Pear, Peach, and Twin Cherries—each with big sparkling eyes, joyful smiling mouths, stubby cartoon hands, and dancing feet) stand in a joyful double rainbow semicircle across the wide stage in front of cheering 5-year-old Magi, tiny 2-year-old Ini, and tiny duckling Pip. From 0 to 5 seconds all 12 fruits wave, hop, and shimmy happily under floating golden confetti sparkles; from 5 to 10 seconds the camera gently pulls back wide as Magi, Ini, Pip, and all 12 smiling fruits wave warm happy bye-byes toward the camera. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No text, no labels, no watermarks. [GEMINI 10s | CLIP 24]",
+      "fallback_strategy": "Generate 2–3 takes because 12 tiny distinct fruits + 3 characters in one 10s shot can cause duplicate or missing fruits. If video takes drift or drop fruits, place a clean wide hero still plate at clips/24_317s_finale_hero_plate.png (or .jpg); assemble_fruits_egg_surprise.py will automatically apply a subtle Ken Burns pullback (1.06x -> 1.00x) + gentle golden sparkle/warmth grade to fill the 16.29s finale slot cleanly."
+    }
+  ],
+  "timeline_slots": [
+    {
+      "slot": 1,
+      "clip_id": "CLIP_01",
+      "engine": "Veo 8s",
+      "duration_sec": 8,
+      "start": 0.0,
+      "end": 11.12,
+      "slot_dur": 11.12,
+      "playback_mode": "auto_min_speed_0.75x"
+    },
+    {
+      "slot": 2,
+      "clip_id": "CLIP_02",
+      "engine": "Gemini 10s",
+      "duration_sec": 10,
+      "start": 11.12,
+      "end": 25.04,
+      "slot_dur": 13.92,
+      "playback_mode": "auto_min_speed_0.75x"
+    },
+    {
+      "slot": 3,
+      "clip_id": "CLIP_03",
+      "engine": "Gemini 10s",
+      "duration_sec": 10,
+      "start": 25.04,
+      "end": 40.48,
+      "slot_dur": 15.44,
+      "playback_mode": "auto_min_speed_0.75x"
+    },
+    {
+      "slot": 4,
+      "clip_id": "CLIP_04",
+      "engine": "Gemini 10s",
+      "duration_sec": 10,
+      "start": 40.48,
+      "end": 55.62,
+      "slot_dur": 15.14,
+      "playback_mode": "intro_slow_then_loop_dance"
+    },
+    {
+      "slot": 5,
+      "clip_id": "CLIP_05",
+      "engine": "Gemini 10s",
+      "duration_sec": 10,
+      "start": 55.62,
+      "end": 71.42,
+      "slot_dur": 15.8,
+      "playback_mode": "auto_min_speed_0.75x"
+    },
+    {
+      "slot": 6,
+      "clip_id": "CLIP_06",
+      "engine": "Gemini 10s",
+      "duration_sec": 10,
+      "start": 71.42,
+      "end": 85.98,
+      "slot_dur": 14.56,
+      "playback_mode": "auto_min_speed_0.75x"
+    },
+    {
+      "slot": 7,
+      "clip_id": "CLIP_07",
+      "engine": "Gemini 10s",
+      "duration_sec": 10,
+      "start": 85.98,
+      "end": 102.36,
+      "slot_dur": 16.38,
+      "playback_mode": "auto_min_speed_0.75x"
+    },
+    {
+      "slot": 8,
+      "clip_id": "CLIP_08",
+      "engine": "Gemini 10s",
+      "duration_sec": 10,
+      "start": 102.36,
+      "end": 116.72,
+      "slot_dur": 14.36,
+      "playback_mode": "auto_min_speed_0.75x"
+    },
+    {
+      "slot": 9,
+      "clip_id": "CLIP_09",
+      "engine": "Veo 8s",
+      "duration_sec": 8,
+      "start": 116.72,
+      "end": 130.54,
+      "slot_dur": 13.82,
+      "playback_mode": "auto_min_speed_0.75x"
+    },
+    {
+      "slot": 10,
+      "clip_id": "CLIP_10",
+      "engine": "Gemini 10s",
+      "duration_sec": 10,
+      "start": 130.54,
+      "end": 152.08,
+      "slot_dur": 21.54,
+      "playback_mode": "pingpong_zoomcut"
+    },
+    {
+      "slot": 11,
+      "clip_id": "CLIP_11",
+      "engine": "Veo 8s",
+      "duration_sec": 8,
+      "start": 152.08,
+      "end": 160.6,
+      "slot_dur": 8.52,
+      "playback_mode": "auto_min_speed_0.75x"
+    },
+    {
+      "slot": 12,
+      "clip_id": "CLIP_12",
+      "engine": "Veo 8s",
+      "duration_sec": 8,
+      "start": 160.6,
+      "end": 168.6,
+      "slot_dur": 8.0,
+      "playback_mode": "auto_min_speed_0.75x"
+    },
+    {
+      "slot": 13,
+      "clip_id": "CLIP_13",
+      "engine": "Veo 8s",
+      "duration_sec": 8,
+      "start": 168.6,
+      "end": 176.6,
+      "slot_dur": 8.0,
+      "playback_mode": "auto_min_speed_0.75x"
+    },
+    {
+      "slot": 14,
+      "clip_id": "CLIP_14",
+      "engine": "Veo 8s",
+      "duration_sec": 8,
+      "start": 176.6,
+      "end": 184.54,
+      "slot_dur": 7.94,
+      "playback_mode": "auto_min_speed_0.75x"
+    },
+    {
+      "slot": 15,
+      "clip_id": "CLIP_15",
+      "engine": "Veo 8s",
+      "duration_sec": 8,
+      "start": 184.54,
+      "end": 195.92,
+      "slot_dur": 11.38,
+      "playback_mode": "auto_min_speed_0.75x"
+    },
+    {
+      "slot": 16,
+      "clip_id": "CLIP_16",
+      "engine": "Gemini 10s",
+      "duration_sec": 10,
+      "start": 195.92,
+      "end": 211.3,
+      "slot_dur": 15.38,
+      "playback_mode": "auto_min_speed_0.75x"
+    },
+    {
+      "slot": 17,
+      "clip_id": "CLIP_17",
+      "engine": "Gemini 10s",
+      "duration_sec": 10,
+      "start": 211.3,
+      "end": 226.44,
+      "slot_dur": 15.14,
+      "playback_mode": "auto_min_speed_0.75x"
+    },
+    {
+      "slot": 18,
+      "clip_id": "CLIP_18",
+      "engine": "Gemini 10s",
+      "duration_sec": 10,
+      "start": 226.44,
+      "end": 245.02,
+      "slot_dur": 18.58,
+      "playback_mode": "intro_slow_then_loop_dance"
+    },
+    {
+      "slot": 19,
+      "clip_id": "CLIP_19",
+      "engine": "Veo 8s",
+      "duration_sec": 8,
+      "start": 245.02,
+      "end": 255.0,
+      "slot_dur": 9.98,
+      "playback_mode": "auto_min_speed_0.75x"
+    },
+    {
+      "slot": 20,
+      "clip_id": "CLIP_20",
+      "engine": "Gemini 10s",
+      "duration_sec": 10,
+      "start": 255.0,
+      "end": 271.7,
+      "slot_dur": 16.7,
+      "playback_mode": "auto_min_speed_0.75x"
+    },
+    {
+      "slot": 21,
+      "clip_id": "CLIP_21",
+      "engine": "Gemini 10s",
+      "duration_sec": 10,
+      "start": 271.7,
+      "end": 286.6,
+      "slot_dur": 14.9,
+      "playback_mode": "auto_min_speed_0.75x"
+    },
+    {
+      "slot": 22,
+      "clip_id": "CLIP_22",
+      "engine": "Gemini 10s",
+      "duration_sec": 10,
+      "start": 286.6,
+      "end": 301.3,
+      "slot_dur": 14.7,
+      "playback_mode": "auto_min_speed_0.75x"
+    },
+    {
+      "slot": 23,
+      "clip_id": "CLIP_23",
+      "engine": "Gemini 10s",
+      "duration_sec": 10,
+      "start": 301.3,
+      "end": 317.06,
+      "slot_dur": 15.76,
+      "playback_mode": "auto_min_speed_0.75x"
+    },
+    {
+      "slot": 24,
+      "clip_id": "CLIP_24",
+      "engine": "Gemini 10s",
+      "duration_sec": 10,
+      "start": 317.06,
+      "end": 333.35,
+      "slot_dur": 16.29,
+      "playback_mode": "auto_min_speed_0.75x"
+    }
+  ],
+  "playback_rules": {
+    "min_speed": 0.75,
+    "max_stretch_factor": 1.33,
+    "default_stretch_cap": 1.28,
+    "default_long_slot_strategy": "gentle_slowmo_1.20x_then_pingpong_tail"
+  }
+}

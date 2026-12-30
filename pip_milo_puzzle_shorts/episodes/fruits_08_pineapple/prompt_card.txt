@@ -1,0 +1,22 @@
+EPISODE: fruits_08_pineapple — Guess the Spiky Crown Fruit! #8
+TARGET: Pineapple | COLOR HINT: Spiky Brown & Gold | EGG: Spiky Brown Surprise Egg
+SOUND CUE: Cool boing-pop SFX + cheerful beach ukulele chord
+
+=== PLACE THESE FILES IN THIS FOLDER ===
+- silhouette.png  (required, 9:16 vertical)
+- reveal.png      (required, 9:16 vertical)
+- voiceover.mp3   (required, ~18-24s English VO)
+- bgm.mp3         (optional light music bed)
+
+=== SILHOUETTE IMAGE PROMPT ===
+Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, bright soft studio lighting with gentle shadows, vibrant pastel colors, expressive eyes with natural catchlights, vertical 9:16 composition, clean solid soft pastel sandy-cream background (#F8F1DA) with generous empty space at top and bottom. In the center floats a bold warm-bronze shadow silhouette of a plump oval fruit topped with a tall spiky leafy crown, marked with a glowing bright-gold 3D question mark '?' right in the middle of the body. Peeking curiously upward from the bottom-left and bottom-right corners are tiny fluffy yellow duckling Pip (smaller than Milo) with a tiny head feather tuft, orange beak, and sky-blue sailor neck-scarf, and cute spotted brown-and-white puppy Milo with floppy ears and a purple collar with a tiny gold bell, looking surprised at the spiky crown. No words, no labels, no watermarks.
+
+=== REVEAL IMAGE PROMPT ===
+Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, bright soft studio lighting with gentle shadows, vibrant pastel colors, expressive eyes with natural catchlights, vertical 9:16 composition, exact same clean solid soft pastel sandy-cream background (#F8F1DA) with generous empty space at top and bottom. In the exact center stands a glossy sunny golden-yellow 3D pineapple with neat diamond-patterned bumpy skin and a vibrant spiky green leafy crown, surrounded by bright sunburst sparkles and cheerful turquoise-and-gold stars. At the bottom edges, tiny fluffy yellow duckling Pip (smaller than Milo) in a sky-blue sailor neck-scarf bounces up cheering, and cute spotted brown-and-white puppy Milo in a purple collar with a tiny gold bell smiles big with paws raised. No text, no labels, no watermarks.
+
+=== VOICEOVER SCRIPT ===
+Whoa, look at that funny spiky hat! Can you guess who?
+I wear a bumpy golden jacket and a tall spiky green crown. Inside I am tangy, bright yellow, and super tasty!
+3... 2... 1...
+It is a Pineapple! Ta-da! Even though I look prickly outside, inside I am sweet, sunny, and juicy!
+You cracked it! See you in the next puzzle with Pip & Milo!
