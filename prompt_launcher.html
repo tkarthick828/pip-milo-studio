@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pip & Milo — One-Click Flow Prompt Launcher</title>
+<style>
+  :root { --bg: #0f172a; --card: #1e293b; --accent: #38bdf8; --green: #22c55e; --text: #f8fafc; --muted: #94a3b8; }
+  * { box-sizing: border-box; font-family: 'Segoe UI', system-ui, sans-serif; }
+  body { margin: 0; background: var(--bg); color: var(--text); padding: 24px; display: flex; flex-direction: column; align-items: center; }
+  .container { width: 100%; max-width: 920px; }
+  .header { display: flex; justify-content: space-between; align-items: center; background: var(--card); padding: 16px 20px; border-radius: 12px; margin-bottom: 16px; border: 1px solid #334155; }
+  .header h1 { margin: 0; font-size: 18px; color: var(--accent); }
+  .file-btn { background: #334155; color: #fff; padding: 8px 14px; border-radius: 8px; cursor: pointer; font-size: 13px; border: 1px solid #475569; }
+  .file-btn:hover { background: #475569; }
+  input[type="file"] { display: none; }
+  .progress-bar { width: 100%; height: 8px; background: #334155; border-radius: 99px; overflow: hidden; margin-bottom: 16px; }
+  .progress-fill { height: 100%; background: var(--green); width: 0%; transition: width 0.25s; }
+  .card { background: var(--card); border: 1px solid #334155; border-radius: 14px; padding: 24px; }
+  .meta { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; flex-wrap: wrap; gap: 8px; }
+  .badge { background: #0284c7; padding: 4px 10px; border-radius: 6px; font-weight: 700; font-size: 13px; }
+  .filename { font-family: monospace; color: #fde047; font-size: 14px; }
+  .lyric { background: #0f172a; border-left: 4px solid #f59e0b; padding: 10px 14px; border-radius: 6px; font-size: 15px; margin-bottom: 14px; color: #fef3c7; }
+  .chars { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; align-items: center; }
+  .char-tag { background: #312e81; border: 1px solid #6366f1; color: #e0e7ff; padding: 4px 10px; border-radius: 99px; font-size: 12px; font-weight: 600; }
+  textarea { width: 100%; height: 150px; background: #0f172a; color: #e2e8f0; border: 1px solid #475569; border-radius: 10px; padding: 14px; font-size: 14px; line-height: 1.5; resize: vertical; }
+  .actions { display: flex; gap: 12px; margin-top: 16px; flex-wrap: wrap; }
+  button { border: none; border-radius: 10px; padding: 12px 18px; font-size: 14px; font-weight: 600; cursor: pointer; transition: transform 0.1s, opacity 0.2s; }
+  button:active { transform: scale(0.98); }
+  .btn-primary { background: var(--green); color: #052e16; flex: 2; font-size: 16px; }
+  .btn-copy { background: var(--accent); color: #082f49; flex: 1; }
+  .btn-nav { background: #334155; color: #fff; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(42px, 1fr)); gap: 6px; margin-top: 18px; }
+  .dot { padding: 8px 0; text-align: center; border-radius: 6px; background: #1e293b; border: 1px solid #334155; font-size: 12px; cursor: pointer; color: var(--muted); }
+  .dot.done { background: #14532d; border-color: #22c55e; color: #bbf7d0; }
+  .dot.active { outline: 2px solid var(--accent); color: #fff; font-weight: 700; }
+  .toast { position: fixed; bottom: 24px; right: 24px; background: #22c55e; color: #052e16; padding: 10px 18px; border-radius: 8px; font-weight: 700; opacity: 0; transition: opacity 0.2s; pointer-events: none; }
+  .toast.show { opacity: 1; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <div>
+      <h1>Pip &amp; Milo — Flow Prompt Launcher</h1>
+      <div id="projectTitle" style="font-size:12px;color:#94a3b8;margin-top:3px;">Load any Projects/&lt;Song&gt;/prompts.json file to start</div>
+    </div>
+    <div style="display:flex;gap:8px;">
+      <label class="file-btn">📂 Load prompts.json<input type="file" id="fileInput" accept=".json"></label>
+      <button class="file-btn" onclick="resetProgress()">Reset</button>
+    </div>
+  </div>
+
+  <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+
+  <div class="card" id="mainCard" style="display:none;">
+    <div class="meta">
+      <div><span class="badge" id="clipCounter">Clip 01 / 26</span> &nbsp; <span class="filename" id="clipFilename"></span> &nbsp; <span class="badge" id="repeatBadge"></span></div>
+      <div id="clipTime" style="color:#94a3b8;font-size:13px;"></div>
+    </div>
+    <div class="lyric" id="clipLyric"></div>
+    <div class="chars" id="charList"></div>
+    <textarea id="promptBox" readonly></textarea>
+    <div class="actions">
+      <button class="btn-nav" onclick="go(-1)">← Prev</button>
+      <button class="btn-copy" onclick="copyCurrent(false)">📋 Copy Only</button>
+      <button class="btn-primary" onclick="copyCurrent(true)">⚡ Copy Prompt &amp; Next →</button>
+      <button class="btn-nav" onclick="go(1)">Next →</button>
+    </div>
+  </div>
+
+  <div class="grid" id="clipGrid"></div>
+</div>
+<div class="toast" id="toast">Copied to Clipboard!</div>
+
+<script>
+let clips = [], idx = 0, doneSet = new Set(), storageKey = "pipmilo_default";
+const KNOWN_CHARS = ["Pip", "Milo", "Magi", "Ini", "Aarav", "Zoe", "Barnaby", "Tilly", "Santa"];
+
+document.getElementById("fileInput").addEventListener("change", e => {
+  const file = e.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = ev => {
+    const data = JSON.parse(ev.target.result.replace(/^\uFEFF/, ""));
+    clips = data.clips || data;
+    storageKey = "pipmilo_" + (data.project || file.name);
+    doneSet = new Set(JSON.parse(localStorage.getItem(storageKey) || "[]"));
+    idx = 0;
+    document.getElementById("projectTitle").textContent = `${data.project || file.name} (${clips.length} clips)`;
+    document.getElementById("mainCard").style.display = "block";
+    render();
+  };
+  reader.readAsText(file);
+});
+
+function render() {
+  if (!clips.length) return;
+  const c = clips[idx];
+  const promptText = c.prompt || c.video_prompt || "";
+  document.getElementById("clipCounter").textContent = `Clip ${String(idx + 1).padStart(2, "0")} / ${clips.length}`;
+  document.getElementById("clipFilename").textContent = c.filename || `clip_${String(idx + 1).padStart(2, "0")}.mp4`;
+  const rb = document.getElementById("repeatBadge");
+  if (c.punch_in) {
+    rb.textContent = "♻️ REPEAT (Skip)";
+    rb.style.background = "#475569";
+    rb.style.color = "#f8fafc";
+  } else {
+    rb.textContent = "✨ NEW";
+    rb.style.background = "#16a34a";
+    rb.style.color = "#ffffff";
+  }
+  const timeText = c.timestamp || (c.start_sec !== undefined ? `${c.start_sec}s – ${c.end_sec}s` : `${idx * 8}s – ${(idx + 1) * 8}s`);
+  document.getElementById("clipTime").textContent = timeText;
+  document.getElementById("clipLyric").textContent = c.lyric || c.section || "(Instrumental / Visual Action)";
+  document.getElementById("promptBox").value = promptText;
+
+  // Detect Character Ingredients
+  const rawChars = Array.isArray(c.characters) ? c.characters : (Array.isArray(c.ingredients) ? c.ingredients : []);
+  const explicit = rawChars.map(x => String(x).replace(/\.png$/i, ""));
+  const detected = KNOWN_CHARS.filter(name => new RegExp("\\b" + name + "\\b", "i").test(promptText));
+  const chars = [...new Set([...explicit, ...detected])];
+  const charDiv = document.getElementById("charList");
+  charDiv.innerHTML = `<span style="font-size:12px;color:#94a3b8;">Ingredients:</span>` +
+    (chars.length ? chars.map(ch => `<span class="char-tag">📎 ${ch}.png</span>`).join("") : `<span style="font-size:12px;color:#64748b;">Background / Theme only</span>`);
+
+  // Progress & Grid
+  document.getElementById("progressFill").style.width = `${Math.round((doneSet.size / clips.length) * 100)}%`;
+  const grid = document.getElementById("clipGrid");
+  grid.innerHTML = clips.map((_, i) =>
+    `<div class="dot ${doneSet.has(i) ? "done" : ""} ${i === idx ? "active" : ""}" onclick="jump(${i})">${String(i + 1).padStart(2, "0")}</div>`
+  ).join("");
+}
+
+function copyCurrent(advance) {
+  const text = document.getElementById("promptBox").value;
+  navigator.clipboard.writeText(text);
+  doneSet.add(idx);
+  localStorage.setItem(storageKey, JSON.stringify([...doneSet]));
+  showToast(`Copied Clip ${String(idx + 1).padStart(2, "0")}!`);
+  if (advance && idx < clips.length - 1) idx++;
+  render();
+}
+
+function go(delta) {
+  idx = Math.max(0, Math.min(clips.length - 1, idx + delta));
+  render();
+}
+function jump(i) { idx = i; render(); }
+function resetProgress() { doneSet.clear(); localStorage.removeItem(storageKey); idx = 0; render(); }
+function showToast(msg) {
+  const t = document.getElementById("toast");
+  t.textContent = msg; t.classList.add("show");
+  setTimeout(() => t.classList.remove("show"), 1400);
+}
+</script>
+</body>
+</html>

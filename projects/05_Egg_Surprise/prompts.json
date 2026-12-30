@@ -1,0 +1,278 @@
+{
+  "project_id": "05_Egg_Surprise",
+  "title": "Classroom Egg Surprise! 12 Wild Animals Pop Out | Pip & Milo",
+  "audio_file": "Egg_Surprise_Narration_196s.mp3",
+  "subtitle_file": "05_egg_surprise.srt",
+  "resolution": "1920x1080",
+  "fps": 30,
+  "outro": "Outro_01_Milo_Clean.mp4",
+  "unique_clips_count": 21,
+  "total_slots": 21,
+  "total_duration_sec": 196.8,
+  "clips": [
+    {
+      "filename": "01_000s_school_arrival.mp4",
+      "slot_sec": 0.0,
+      "duration_sec": 8.0,
+      "punch_in": false,
+      "ingredients": [
+        "Magi.png",
+        "Ini.png",
+        "Aarav.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft individual animal fur and downy feathers, warm natural golden-hour daylight with soft shadows, shot on 35mm cinema lens with shallow depth of field and soft background bokeh, rich organic color palette, subtle film grain, expressive eyes with natural catchlights, wide shot inside a sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug. 5-year-old boy Magi (tallest kid, reaching Teacher's shoulder) with warm brown eyes, short wavy black hair, wearing a solid royal-blue crew-neck cotton t-shirt, bright yellow shorts, and blue sneakers, 4-year-old boy Aarav (slightly shorter than Magi) with neat short black hair, round blue-framed glasses, wearing a blue-and-white striped cotton hoodie and dark blue pants, and tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with coral-pink ribbon bows, wearing a coral-pink cotton dress and white Mary Jane shoes walk in with huge joyful smiles and bright wide eyes; at 4 seconds, medium push-in as they giggle and wave at camera. Maintain exact facial features, hairstyles, and outfits from the reference images. No text, no labels, no watermarks."
+    },
+    {
+      "filename": "02_008s_teacher_intro.mp4",
+      "slot_sec": 8.0,
+      "duration_sec": 8.0,
+      "punch_in": false,
+      "ingredients": [
+        "Teacher.png",
+        "Magi.png",
+        "Ini.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft individual animal fur and downy feathers, warm natural golden-hour daylight with soft shadows, shot on 35mm cinema lens with shallow depth of field and soft background bokeh, rich organic color palette, subtle film grain, expressive eyes with natural catchlights, medium shot inside the sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug. smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied back, wearing a solid coral-pink crew-neck cotton t-shirt, medium-wash blue denim jeans, and white sneakers beams with an excited smile holding a colorful toy hammer beside a basket of oversized, toddler-tall polka-dot surprise eggs standing as tall as 2-year-old Ini in the center, with 5-year-old boy Magi (tallest kid, reaching Teacher's shoulder) with warm brown eyes, short wavy black hair, wearing a solid royal-blue crew-neck cotton t-shirt, bright yellow shorts, and blue sneakers standing on one side of Teacher and tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with coral-pink ribbon bows, wearing a coral-pink cotton dress and white Mary Jane shoes standing on the other side; at 4 seconds, close-up push-in as both look and clap toward camera at their proper relative heights. Maintain exact facial features, hairstyles, and outfits from the reference images. No text, no labels, no watermarks."
+    },
+    {
+      "filename": "03_024s_egg_lion.mp4",
+      "slot_sec": 16.0,
+      "duration_sec": 10.4,
+      "punch_in": false,
+      "ingredients": [
+        "Teacher.png",
+        "Magi.png",
+        "Ini.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft individual animal fur and downy feathers, warm natural golden-hour daylight with soft shadows, shot on 35mm cinema lens with shallow depth of field and soft background bokeh, rich organic color palette, subtle film grain, expressive eyes with natural catchlights, medium center-framed shot in the sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug keeping all action in the center third for vertical crop. smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied back, wearing a solid coral-pink crew-neck cotton t-shirt, medium-wash blue denim jeans, and white sneakers grins excitedly and repeatedly lifts her colorful toy hammer high above her head and swings it down in big rhythmic 'tap, tap, crack!' hits onto the top of an oversized, toddler-tall bright RED surprise egg standing as tall as 2-year-old Ini; at 4 seconds, close-up push-in, framing Teacher, kids, and the hatching animal from waist-up as a fuzzy baby Lion cub with soft golden fur pops out roaring playfully while 5-year-old boy Magi (tallest kid, reaching Teacher's shoulder) with warm brown eyes, short wavy black hair, wearing a solid royal-blue crew-neck cotton t-shirt, bright yellow shorts, and blue sneakers and tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with coral-pink ribbon bows, wearing a coral-pink cotton dress and white Mary Jane shoes laugh with wide-eyed wonder. Maintain exact facial features, hairstyles, and outfits from the reference images. No text, no labels, no watermarks.",
+      "post_hatch_slowmo": 1.6
+    },
+    {
+      "filename": "04_040s_egg_monkey.mp4",
+      "slot_sec": 26.4,
+      "duration_sec": 10.4,
+      "punch_in": false,
+      "ingredients": [
+        "Teacher.png",
+        "Milo.png",
+        "Pip.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft individual animal fur and downy feathers, warm natural golden-hour daylight with soft shadows, shot on 35mm cinema lens with shallow depth of field and soft background bokeh, rich organic color palette, subtle film grain, expressive eyes with natural catchlights, medium center-framed shot in the sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug keeping all action in the center third. smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied back, wearing a solid coral-pink crew-neck cotton t-shirt, medium-wash blue denim jeans, and white sneakers giggles and repeatedly lifts her colorful toy hammer high above her head and swings it down in big rhythmic 'tap, tap, crack!' hits onto the top of an oversized, toddler-tall bright YELLOW surprise egg standing as tall as 2-year-old Ini; at 4 seconds, close-up push-in, framing Teacher, pets, and the hatching animal from waist-up as a silly baby Monkey with soft brown fur pops out swinging and giggling while knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell and tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf bounce happily. Maintain exact facial features, hairstyles, and outfits from the reference images. No text, no labels, no watermarks.",
+      "post_hatch_slowmo": 1.6
+    },
+    {
+      "filename": "05_056s_egg_elephant.mp4",
+      "slot_sec": 36.8,
+      "duration_sec": 10.4,
+      "punch_in": false,
+      "ingredients": [
+        "Teacher.png",
+        "Aarav.png",
+        "Zoe.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft individual animal fur and downy feathers, warm natural golden-hour daylight with soft shadows, shot on 35mm cinema lens with shallow depth of field and soft background bokeh, rich organic color palette, subtle film grain, expressive eyes with natural catchlights, medium center-framed shot in the sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug keeping all action in the center third. smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied back, wearing a solid coral-pink crew-neck cotton t-shirt, medium-wash blue denim jeans, and white sneakers smiles warmly and repeatedly lifts her colorful toy hammer high above her head and swings it down in big rhythmic 'tap, tap, crack!' hits onto the top of an oversized, toddler-tall shiny BLUE surprise egg standing as tall as 2-year-old Ini; at 4 seconds, close-up push-in, framing Teacher, kids, and the hatching animal from waist-up as a cute baby Elephant pops out waving its trunk while 4-year-old boy Aarav (slightly shorter than Magi) with neat short black hair, round blue-framed glasses, wearing a blue-and-white striped cotton hoodie and dark blue pants and 4-year-old girl Zoe (same height as Aarav) with curly dark brown hair and a pastel mint headband, wearing a white t-shirt under mint-green denim shortalls gasp and cheer with huge smiles. Maintain exact facial features, hairstyles, and outfits from the reference images. No text, no labels, no watermarks.",
+      "post_hatch_slowmo": 1.6
+    },
+    {
+      "filename": "17_072s_chorus_kids_clapping.mp4",
+      "slot_sec": 47.2,
+      "duration_sec": 8.0,
+      "punch_in": false,
+      "ingredients": [
+        "Magi.png",
+        "Ini.png",
+        "Aarav.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft individual animal fur and downy feathers, warm natural golden-hour daylight with soft shadows, shot on 35mm cinema lens with shallow depth of field and soft background bokeh, rich organic color palette, subtle film grain, expressive eyes with natural catchlights, medium center-framed shot inside the sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug keeping all action in the center third. 5-year-old boy Magi (tallest kid, reaching Teacher's shoulder) with warm brown eyes, short wavy black hair, wearing a solid royal-blue crew-neck cotton t-shirt, bright yellow shorts, and blue sneakers, tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with coral-pink ribbon bows, wearing a coral-pink cotton dress and white Mary Jane shoes, and 4-year-old boy Aarav (slightly shorter than Magi) with neat short black hair, round blue-framed glasses, wearing a blue-and-white striped cotton hoodie and dark blue pants sit on the rainbow circle rug clapping and singing joyfully; at 4 seconds, close-up push-in on their beaming faces toward camera. Maintain exact facial features, hairstyles, and outfits from the reference images. No text, no labels, no watermarks."
+    },
+    {
+      "filename": "06_088s_egg_crocodile.mp4",
+      "slot_sec": 55.2,
+      "duration_sec": 10.4,
+      "punch_in": false,
+      "ingredients": [
+        "Teacher.png",
+        "Magi.png",
+        "Aarav.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft individual animal fur and downy feathers, warm natural golden-hour daylight with soft shadows, shot on 35mm cinema lens with shallow depth of field and soft background bokeh, rich organic color palette, subtle film grain, expressive eyes with natural catchlights, medium center-framed shot in the sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug keeping all action in the center third. smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied back, wearing a solid coral-pink crew-neck cotton t-shirt, medium-wash blue denim jeans, and white sneakers smiles brightly and repeatedly lifts her colorful toy hammer high above her head and swings it down in big rhythmic 'tap, tap, crack!' hits onto the top of an oversized, toddler-tall bright GREEN surprise egg standing as tall as 2-year-old Ini; at 4 seconds, close-up push-in, framing Teacher, kids, and the hatching animal from waist-up as a friendly green baby Crocodile pops out snapping playfully while 5-year-old boy Magi (tallest kid, reaching Teacher's shoulder) with warm brown eyes, short wavy black hair, wearing a solid royal-blue crew-neck cotton t-shirt, bright yellow shorts, and blue sneakers and 4-year-old boy Aarav (slightly shorter than Magi) with neat short black hair, round blue-framed glasses, wearing a blue-and-white striped cotton hoodie and dark blue pants gasp in happy surprise. Maintain exact facial features, hairstyles, and outfits from the reference images. No text, no labels, no watermarks.",
+      "post_hatch_slowmo": 1.6
+    },
+    {
+      "filename": "07_104s_egg_giraffe.mp4",
+      "slot_sec": 65.6,
+      "duration_sec": 10.4,
+      "punch_in": false,
+      "ingredients": [
+        "Teacher.png",
+        "Magi.png",
+        "Zoe.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft individual animal fur and downy feathers, warm natural golden-hour daylight with soft shadows, shot on 35mm cinema lens with shallow depth of field and soft background bokeh, rich organic color palette, subtle film grain, expressive eyes with natural catchlights, medium center-framed shot in the sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug keeping all action in the center third. smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied back, wearing a solid coral-pink crew-neck cotton t-shirt, medium-wash blue denim jeans, and white sneakers smiles in delight and repeatedly lifts her colorful toy hammer high above her head and swings it down in big rhythmic 'tap, tap, crack!' hits onto the top of an oversized, toddler-tall sweet ORANGE surprise egg standing as tall as 2-year-old Ini; at 4 seconds, close-up push-in, framing Teacher, kids, and the hatching animal from waist-up as a tall baby Giraffe pops out stretching its neck while 5-year-old boy Magi (tallest kid, reaching Teacher's shoulder) with warm brown eyes, short wavy black hair, wearing a solid royal-blue crew-neck cotton t-shirt, bright yellow shorts, and blue sneakers and 4-year-old girl Zoe (same height as Aarav) with curly dark brown hair and a pastel mint headband, wearing a white t-shirt under mint-green denim shortalls look up with amazed open-mouth smiles. Maintain exact facial features, hairstyles, and outfits from the reference images. No text, no labels, no watermarks.",
+      "post_hatch_slowmo": 1.6
+    },
+    {
+      "filename": "08_120s_egg_zebra.mp4",
+      "slot_sec": 76.0,
+      "duration_sec": 10.4,
+      "punch_in": false,
+      "ingredients": [
+        "Teacher.png",
+        "Zoe.png",
+        "Barnaby.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft individual animal fur and downy feathers, warm natural golden-hour daylight with soft shadows, shot on 35mm cinema lens with shallow depth of field and soft background bokeh, rich organic color palette, subtle film grain, expressive eyes with natural catchlights, medium center-framed shot in the sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug keeping all action in the center third. smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied back, wearing a solid coral-pink crew-neck cotton t-shirt, medium-wash blue denim jeans, and white sneakers smiles warmly and repeatedly lifts her colorful toy hammer high above her head and swings it down in big rhythmic 'tap, tap, crack!' hits onto the top of an oversized, toddler-tall sparkly PURPLE surprise egg standing as tall as 2-year-old Ini; at 4 seconds, close-up push-in, framing Teacher, kids, and the hatching animal from waist-up as a striped baby Zebra pops out prancing while 4-year-old girl Zoe (same height as Aarav) with curly dark brown hair and a pastel mint headband, wearing a white t-shirt under mint-green denim shortalls and waist-high plush brown teddy bear Barnaby wearing a red bow tie clap with big happy smiles. Maintain exact facial features, hairstyles, and outfits from the reference images. No text, no labels, no watermarks.",
+      "post_hatch_slowmo": 1.6
+    },
+    {
+      "filename": "19_136s_kids_animal_dance.mp4",
+      "slot_sec": 86.4,
+      "duration_sec": 8.0,
+      "punch_in": false,
+      "ingredients": [
+        "Aarav.png",
+        "Zoe.png",
+        "Milo.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft individual animal fur and downy feathers, warm natural golden-hour daylight with soft shadows, shot on 35mm cinema lens with shallow depth of field and soft background bokeh, rich organic color palette, subtle film grain, expressive eyes with natural catchlights, medium center-framed shot inside the sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug keeping all action in the center third. 4-year-old boy Aarav (slightly shorter than Magi) with neat short black hair, round blue-framed glasses, wearing a blue-and-white striped cotton hoodie and dark blue pants, 4-year-old girl Zoe (same height as Aarav) with curly dark brown hair and a pastel mint headband, wearing a white t-shirt under mint-green denim shortalls, and knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell do playful animal dance moves hopping, flapping arms, and laughing on the rainbow rug; at 4 seconds, medium push-in toward camera. Maintain exact facial features, hairstyles, and outfits from the reference images. No text, no labels, no watermarks."
+    },
+    {
+      "filename": "09_160s_egg_hippo.mp4",
+      "slot_sec": 94.4,
+      "duration_sec": 10.4,
+      "punch_in": false,
+      "ingredients": [
+        "Teacher.png",
+        "Ini.png",
+        "Milo.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft individual animal fur and downy feathers, warm natural golden-hour daylight with soft shadows, shot on 35mm cinema lens with shallow depth of field and soft background bokeh, rich organic color palette, subtle film grain, expressive eyes with natural catchlights, medium center-framed shot in the sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug keeping all action in the center third. smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied back, wearing a solid coral-pink crew-neck cotton t-shirt, medium-wash blue denim jeans, and white sneakers laughs softly and repeatedly lifts her colorful toy hammer high above her head and swings it down in big rhythmic 'tap, tap, crack!' hits onto the top of an oversized, toddler-tall cute PINK surprise egg standing as tall as 2-year-old Ini; at 4 seconds, close-up push-in, framing Teacher, kids, and the hatching animal from waist-up as a cute baby Hippo pops out wiggling its ears while tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with coral-pink ribbon bows, wearing a coral-pink cotton dress and white Mary Jane shoes and knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell giggle with delight. Maintain exact facial features, hairstyles, and outfits from the reference images. No text, no labels, no watermarks.",
+      "post_hatch_slowmo": 1.6
+    },
+    {
+      "filename": "10_176s_egg_panda.mp4",
+      "slot_sec": 104.8,
+      "duration_sec": 10.4,
+      "punch_in": false,
+      "ingredients": [
+        "Teacher.png",
+        "Ini.png",
+        "Barnaby.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft individual animal fur and downy feathers, warm natural golden-hour daylight with soft shadows, shot on 35mm cinema lens with shallow depth of field and soft background bokeh, rich organic color palette, subtle film grain, expressive eyes with natural catchlights, medium center-framed shot in the sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug keeping all action in the center third. smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied back, wearing a solid coral-pink crew-neck cotton t-shirt, medium-wash blue denim jeans, and white sneakers smiles sweetly and repeatedly lifts her colorful toy hammer high above her head and swings it down in big rhythmic 'tap, tap, crack!' hits onto the top of an oversized, toddler-tall snowy WHITE surprise egg standing as tall as 2-year-old Ini; at 4 seconds, close-up push-in, framing Teacher, kids, and the hatching animal from waist-up as a fluffy baby Panda pops out waving happily while tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with coral-pink ribbon bows, wearing a coral-pink cotton dress and white Mary Jane shoes and waist-high plush brown teddy bear Barnaby wearing a red bow tie beam with joy. Maintain exact facial features, hairstyles, and outfits from the reference images. No text, no labels, no watermarks.",
+      "post_hatch_slowmo": 1.6
+    },
+    {
+      "filename": "11_184s_egg_kangaroo.mp4",
+      "slot_sec": 115.2,
+      "duration_sec": 10.4,
+      "punch_in": false,
+      "ingredients": [
+        "Teacher.png",
+        "Magi.png",
+        "Barnaby.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft individual animal fur and downy feathers, warm natural golden-hour daylight with soft shadows, shot on 35mm cinema lens with shallow depth of field and soft background bokeh, rich organic color palette, subtle film grain, expressive eyes with natural catchlights, medium center-framed shot in the sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug keeping all action in the center third. smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied back, wearing a solid coral-pink crew-neck cotton t-shirt, medium-wash blue denim jeans, and white sneakers grins happily and repeatedly lifts her colorful toy hammer high above her head and swings it down in big rhythmic 'tap, tap, crack!' hits onto the top of an oversized, toddler-tall warm BROWN surprise egg standing as tall as 2-year-old Ini; at 4 seconds, close-up push-in, framing Teacher, kids, and the hatching animal from waist-up as a bouncy baby Kangaroo pops out hopping while 5-year-old boy Magi (tallest kid, reaching Teacher's shoulder) with warm brown eyes, short wavy black hair, wearing a solid royal-blue crew-neck cotton t-shirt, bright yellow shorts, and blue sneakers and waist-high plush brown teddy bear Barnaby wearing a red bow tie cheer. Maintain exact facial features, hairstyles, and outfits from the reference images. No text, no labels, no watermarks.",
+      "post_hatch_slowmo": 1.6
+    },
+    {
+      "filename": "20_200s_egg_basket_wobble.mp4",
+      "slot_sec": 125.6,
+      "duration_sec": 8.0,
+      "punch_in": false,
+      "ingredients": [
+        "Teacher.png",
+        "Zoe.png",
+        "Ini.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft individual animal fur and downy feathers, warm natural golden-hour daylight with soft shadows, shot on 35mm cinema lens with shallow depth of field and soft background bokeh, rich organic color palette, subtle film grain, expressive eyes with natural catchlights, medium center-framed shot inside the sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug keeping all action in the center third. smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied back, wearing a solid coral-pink crew-neck cotton t-shirt, medium-wash blue denim jeans, and white sneakers kneels beside the woven basket of wobbling oversized, toddler-tall polka-dot surprise eggs standing as tall as 2-year-old Ini on the rainbow rug while 4-year-old girl Zoe (same height as Aarav) with curly dark brown hair and a pastel mint headband, wearing a white t-shirt under mint-green denim shortalls and tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with coral-pink ribbon bows, wearing a coral-pink cotton dress and white Mary Jane shoes lean in with wide-eyed excitement; at 4 seconds, close-up push-in on the wobbling eggs and smiling faces. Maintain exact facial features, hairstyles, and outfits from the reference images. No text, no labels, no watermarks."
+    },
+    {
+      "filename": "12_216s_egg_penguin.mp4",
+      "slot_sec": 133.6,
+      "duration_sec": 10.4,
+      "punch_in": false,
+      "ingredients": [
+        "Teacher.png",
+        "Ini.png",
+        "Pip.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft individual animal fur and downy feathers, warm natural golden-hour daylight with soft shadows, shot on 35mm cinema lens with shallow depth of field and soft background bokeh, rich organic color palette, subtle film grain, expressive eyes with natural catchlights, medium center-framed shot in the sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug keeping all action in the center third. smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied back, wearing a solid coral-pink crew-neck cotton t-shirt, medium-wash blue denim jeans, and white sneakers beams and repeatedly lifts her colorful toy hammer high above her head and swings it down in big rhythmic 'tap, tap, crack!' hits onto the top of an oversized, toddler-tall glossy AQUA BLUE surprise egg standing as tall as 2-year-old Ini; at 4 seconds, close-up push-in, framing Teacher, kids, and the hatching animal from waist-up as a little baby Penguin pops out waddling and flapping while tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with coral-pink ribbon bows, wearing a coral-pink cotton dress and white Mary Jane shoes giggles and tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf flaps. Maintain exact facial features, hairstyles, and outfits from the reference images. No text, no labels, no watermarks.",
+      "post_hatch_slowmo": 1.6
+    },
+    {
+      "filename": "13_232s_egg_parrot.mp4",
+      "slot_sec": 144.0,
+      "duration_sec": 10.4,
+      "punch_in": false,
+      "ingredients": [
+        "Teacher.png",
+        "Zoe.png",
+        "Ini.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft individual animal fur and downy feathers, warm natural golden-hour daylight with soft shadows, shot on 35mm cinema lens with shallow depth of field and soft background bokeh, rich organic color palette, subtle film grain, expressive eyes with natural catchlights, medium center-framed shot in the sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug keeping all action in the center third. smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied back, wearing a solid coral-pink crew-neck cotton t-shirt, medium-wash blue denim jeans, and white sneakers beams with wonder and repeatedly lifts her colorful toy hammer high above her head and swings it down in big rhythmic 'tap, tap, crack!' hits onto the top of an oversized, toddler-tall bright RAINBOW-striped surprise egg standing as tall as 2-year-old Ini; at 4 seconds, close-up push-in, framing Teacher, kids, and the hatching animal from waist-up as a colorful Parrot pops out flapping rainbow wings while 4-year-old girl Zoe (same height as Aarav) with curly dark brown hair and a pastel mint headband, wearing a white t-shirt under mint-green denim shortalls and tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with coral-pink ribbon bows, wearing a coral-pink cotton dress and white Mary Jane shoes smile in amazement. Maintain exact facial features, hairstyles, and outfits from the reference images. No text, no labels, no watermarks.",
+      "post_hatch_slowmo": 1.6
+    },
+    {
+      "filename": "14_248s_egg_tiger.mp4",
+      "slot_sec": 154.4,
+      "duration_sec": 10.4,
+      "punch_in": false,
+      "ingredients": [
+        "Teacher.png",
+        "Magi.png",
+        "Aarav.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft individual animal fur and downy feathers, warm natural golden-hour daylight with soft shadows, shot on 35mm cinema lens with shallow depth of field and soft background bokeh, rich organic color palette, subtle film grain, expressive eyes with natural catchlights, medium center-framed shot in the sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug keeping all action in the center third. smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied back, wearing a solid coral-pink crew-neck cotton t-shirt, medium-wash blue denim jeans, and white sneakers grins playfully and repeatedly lifts her colorful toy hammer high above her head and swings it down in big rhythmic 'tap, tap, crack!' hits onto the top of an oversized, toddler-tall shiny GOLDEN surprise egg standing as tall as 2-year-old Ini; at 4 seconds, close-up push-in, framing Teacher, kids, and the hatching animal from waist-up as a striped baby Tiger cub pops out leaping playfully while 5-year-old boy Magi (tallest kid, reaching Teacher's shoulder) with warm brown eyes, short wavy black hair, wearing a solid royal-blue crew-neck cotton t-shirt, bright yellow shorts, and blue sneakers and 4-year-old boy Aarav (slightly shorter than Magi) with neat short black hair, round blue-framed glasses, wearing a blue-and-white striped cotton hoodie and dark blue pants cheer with excited wide eyes. Maintain exact facial features, hairstyles, and outfits from the reference images. No text, no labels, no watermarks.",
+      "post_hatch_slowmo": 1.6
+    },
+    {
+      "filename": "21_256s_bridge_kids_parade.mp4",
+      "slot_sec": 164.8,
+      "duration_sec": 8.0,
+      "punch_in": false,
+      "ingredients": [
+        "Magi.png",
+        "Ini.png",
+        "Zoe.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft individual animal fur and downy feathers, warm natural golden-hour daylight with soft shadows, shot on 35mm cinema lens with shallow depth of field and soft background bokeh, rich organic color palette, subtle film grain, expressive eyes with natural catchlights, medium center-framed shot inside the sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug keeping all action in the center third. Energetic classroom celebration march around the rainbow circle rug with 5-year-old boy Magi (tallest kid, reaching Teacher's shoulder) with warm brown eyes, short wavy black hair, wearing a solid royal-blue crew-neck cotton t-shirt, bright yellow shorts, and blue sneakers, tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with coral-pink ribbon bows, wearing a coral-pink cotton dress and white Mary Jane shoes, and 4-year-old girl Zoe (same height as Aarav) with curly dark brown hair and a pastel mint headband, wearing a white t-shirt under mint-green denim shortalls clapping and hopping to the fast beat; at 4 seconds, medium push-in as they cheer toward camera. Maintain exact facial features, hairstyles, and outfits from the reference images. No text, no labels, no watermarks."
+    },
+    {
+      "filename": "22_272s_bridge_pets_party.mp4",
+      "slot_sec": 172.8,
+      "duration_sec": 8.0,
+      "punch_in": false,
+      "ingredients": [
+        "Barnaby.png",
+        "Milo.png",
+        "Pip.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft individual animal fur and downy feathers, warm natural golden-hour daylight with soft shadows, shot on 35mm cinema lens with shallow depth of field and soft background bokeh, rich organic color palette, subtle film grain, expressive eyes with natural catchlights, medium center-framed shot inside the sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug keeping all action in the center third. waist-high plush brown teddy bear Barnaby wearing a red bow tie, knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell, and tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf dance happily together on the rainbow rug surrounded by soft floating confetti; at 4 seconds, close-up push-in on their joyful faces. Maintain exact facial features, hairstyles, and outfits from the reference images. No text, no labels, no watermarks."
+    },
+    {
+      "filename": "23_312s_classroom_confetti_dance.mp4",
+      "slot_sec": 180.8,
+      "duration_sec": 8.0,
+      "punch_in": false,
+      "ingredients": [
+        "Teacher.png",
+        "Aarav.png",
+        "Zoe.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft individual animal fur and downy feathers, warm natural golden-hour daylight with soft shadows, shot on 35mm cinema lens with shallow depth of field and soft background bokeh, rich organic color palette, subtle film grain, expressive eyes with natural catchlights, medium center-framed shot inside the sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug keeping all action in the center third. smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied back, wearing a solid coral-pink crew-neck cotton t-shirt, medium-wash blue denim jeans, and white sneakers dances and claps with 4-year-old boy Aarav (slightly shorter than Magi) with neat short black hair, round blue-framed glasses, wearing a blue-and-white striped cotton hoodie and dark blue pants and 4-year-old girl Zoe (same height as Aarav) with curly dark brown hair and a pastel mint headband, wearing a white t-shirt under mint-green denim shortalls in the center of the classroom under falling colorful paper confetti; at 4 seconds, medium push-in as they wave and laugh toward camera. Maintain exact facial features, hairstyles, and outfits from the reference images. No text, no labels, no watermarks."
+    },
+    {
+      "filename": "15_352s_classroom_goodbye_wave.mp4",
+      "slot_sec": 188.8,
+      "duration_sec": 8.0,
+      "punch_in": false,
+      "ingredients": [
+        "Teacher.png",
+        "Magi.png",
+        "Ini.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft individual animal fur and downy feathers, warm natural golden-hour daylight with soft shadows, shot on 35mm cinema lens with shallow depth of field and soft background bokeh, rich organic color palette, subtle film grain, expressive eyes with natural catchlights, wide group shot inside the sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug. smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied back, wearing a solid coral-pink crew-neck cotton t-shirt, medium-wash blue denim jeans, and white sneakers, 5-year-old boy Magi (tallest kid, reaching Teacher's shoulder) with warm brown eyes, short wavy black hair, wearing a solid royal-blue crew-neck cotton t-shirt, bright yellow shorts, and blue sneakers, and tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with coral-pink ribbon bows, wearing a coral-pink cotton dress and white Mary Jane shoes stand together in the foreground beaming and waving goodbye; at 4 seconds, medium push-in as they wave warmly toward camera. Maintain exact facial features, hairstyles, and outfits from the reference images. No text, no labels, no watermarks."
+    }
+  ]
+}

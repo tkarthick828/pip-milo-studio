@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>06_Color_Vehicles_25min — Hybrid 3D Prompt Launcher</title>
+  <style>
+    :root { --bg: #0f172a; --card: #1e293b; --text: #f8fafc; --muted: #94a3b8; --accent: #22c55e; --ok: #38bdf8; }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 24px; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+    .container { max-width: 1100px; margin: 0 auto; }
+    .section { margin-top: 28px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+    .card { background: var(--card); border: 1px solid #334155; border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+    .badge { display: inline-block; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: #16a34a; color: #fff; width: fit-content; }
+    .prompt-text { font-size: 13px; color: #cbd5e1; background: #0f172a; padding: 10px; border-radius: 8px; border: 1px solid #334155; max-height: 140px; overflow-y: auto; }
+    .meta { font-size: 12px; color: var(--muted); }
+    button { cursor: pointer; border: none; border-radius: 8px; padding: 10px 14px; font-weight: 600; background: var(--accent); color: #0f172a; }
+    button.copied { background: var(--ok); }
+    .notice { background: #1e293b; border-left: 4px solid var(--accent); padding: 12px 16px; border-radius: 8px; margin-bottom: 20px; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>06_Color_Vehicles_25min — Hybrid 3D Color-Shift Launcher (~100 Credits)</h1>
+    <div class="notice">
+      <strong>Workflow:</strong> 1) Generate the <strong>5 Chroma-Green Keyframes (16:9, Imagen 4)</strong>.
+      2) Generate the <strong>5 Base Veo 3.1 Fast Clips (8.0s, 20 credits each = 100 credits)</strong> in <code>raw_clips/</code>.
+      3) Run <code>py build_compilation.py</code> to hue-shift into 25 colored clips and assemble the 25-minute master.
+      <div id="file-loader" style="display:none; margin-top:8px;">
+        Opened via <code>file://</code>? Select <code>prompts.json</code>:
+        <input type="file" id="jsonFileInput" accept=".json" />
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Part 1: 5 Master Chroma-Green Keyframe Prompts (Imagen 4, 16:9)</h2>
+      <div id="keyframes-grid" class="grid"></div>
+    </div>
+
+    <div class="section">
+      <h2>Part 2: 5 Base Veo 3.1 Fast Prompts (8.0s, 100 Credits Total)</h2>
+      <div id="clips-grid" class="grid"></div>
+    </div>
+  </div>
+
+  <script>
+    function makeCard(item, isKeyframe) {
+      const card = document.createElement('div');
+      card.className = 'card';
+      const badge = document.createElement('span');
+      badge.className = 'badge';
+      badge.textContent = isKeyframe ? `KEYFRAME • CH ${item.chapter}` : `VEO BASE • CH ${item.chapter}`;
+      const title = document.createElement('strong');
+      title.textContent = isKeyframe ? item.title : `${item.vehicle} (${item.filename})`;
+      const meta = document.createElement('div');
+      meta.className = 'meta';
+      meta.textContent = isKeyframe ? `Save as: ${item.filename}` : `Attach: ${item.keyframe} → Save as: raw_clips/${item.filename}`;
+      const promptBox = document.createElement('div');
+      promptBox.className = 'prompt-text';
+      promptBox.textContent = item.prompt;
+      const btn = document.createElement('button');
+      btn.textContent = 'Copy Prompt';
+      btn.onclick = async () => {
+        await navigator.clipboard.writeText(item.prompt);
+        btn.textContent = 'Copied!';
+        btn.classList.add('copied');
+        setTimeout(() => { btn.textContent = 'Copy Prompt'; btn.classList.remove('copied'); }, 1500);
+      };
+      card.append(badge, title, meta, promptBox, btn);
+      return card;
+    }
+
+    function renderData(data) {
+      const kfGrid = document.getElementById('keyframes-grid');
+      const clipsGrid = document.getElementById('clips-grid');
+      kfGrid.innerHTML = '';
+      clipsGrid.innerHTML = '';
+      (data.keyframes || []).forEach(kf => kfGrid.appendChild(makeCard(kf, true)));
+      (data.base_clips || []).forEach(clip => clipsGrid.appendChild(makeCard(clip, false)));
+    }
+
+    const EMBEDDED_DATA = {
+  "project": "06_Color_Vehicles_25min",
+  "pipeline": "Hybrid 3D Color-Shift (5 Imagen Keyframes + 5 Veo Base Clips -> 25 Colored Clips)",
+  "style_token": "3D Pixar-style tactile toy world animation, glossy tactile plastic and die-cast metal textures, soft studio sunlight, bright green grass, clear blue sky with fluffy white clouds, zero human characters, shot on 35mm cinema lens with shallow depth of field. No text, no labels, no watermarks.",
+  "keyframes": [
+    {
+      "id": "keyframe_ch1_pools",
+      "chapter": 1,
+      "title": "Chapter 1: Chroma-Green Paint Pool",
+      "aspect_ratio": "16:9",
+      "filename": "keyframe_ch1_pools.png",
+      "prompt": "3D Pixar-style tactile toy world animation, glossy tactile plastic and die-cast metal textures, soft studio sunlight, bright green grass, clear blue sky with fluffy white clouds, zero human characters, shot on 35mm cinema lens with shallow depth of field. Wide 16:9 shot of a large circular pool filled with glossy bright pure chroma-green (#00FF00) paint beside a clean light-gray toy road on a sunny lawn. No text, no labels, no watermarks."
+    },
+    {
+      "id": "keyframe_ch2_slides",
+      "chapter": 2,
+      "title": "Chapter 2: Chroma-Green Curved Slide",
+      "aspect_ratio": "16:9",
+      "filename": "keyframe_ch2_slides.png",
+      "prompt": "3D Pixar-style tactile toy world animation, glossy tactile plastic and die-cast metal textures, soft studio sunlight, bright green grass, clear blue sky with fluffy white clouds, zero human characters, shot on 35mm cinema lens with shallow depth of field. Wide 16:9 shot of a tall glossy bright pure chroma-green (#00FF00) curved water slide landing into a splash pool on a sunny green lawn. No text, no labels, no watermarks."
+    },
+    {
+      "id": "keyframe_ch3_carwash",
+      "chapter": 3,
+      "title": "Chapter 3: Chroma-Green Bubble Car Wash",
+      "aspect_ratio": "16:9",
+      "filename": "keyframe_ch3_carwash.png",
+      "prompt": "3D Pixar-style tactile toy world animation, glossy tactile plastic and die-cast metal textures, soft studio sunlight, bright green grass, clear blue sky with fluffy white clouds, zero human characters, shot on 35mm cinema lens with shallow depth of field. Wide 16:9 shot of a cute toy tunnel car wash glowing bright pure chroma-green (#00FF00) with foamy green bubbles along a clean toy road. No text, no labels, no watermarks."
+    },
+    {
+      "id": "keyframe_ch4_fountains",
+      "chapter": 4,
+      "title": "Chapter 4: Chroma-Green Paint Fountain",
+      "aspect_ratio": "16:9",
+      "filename": "keyframe_ch4_fountains.png",
+      "prompt": "3D Pixar-style tactile toy world animation, glossy tactile plastic and die-cast metal textures, soft studio sunlight, bright green grass, clear blue sky with fluffy white clouds, zero human characters, shot on 35mm cinema lens with shallow depth of field. Wide 16:9 shot of a playful stone fountain spraying bright pure chroma-green (#00FF00) paint streams over a toy bridge. No text, no labels, no watermarks."
+    },
+    {
+      "id": "keyframe_ch5_eggs",
+      "chapter": 5,
+      "title": "Chapter 5: Chroma-Green Surprise Egg + Mallet",
+      "aspect_ratio": "16:9",
+      "filename": "keyframe_ch5_eggs.png",
+      "prompt": "3D Pixar-style tactile toy world animation, glossy tactile plastic and die-cast metal textures, soft studio sunlight, bright green grass, clear blue sky with fluffy white clouds, zero human characters, shot on 35mm cinema lens with shallow depth of field. Wide 16:9 shot of a giant glossy bright pure chroma-green (#00FF00) surprise egg standing on a green lawn with a cute wooden toy mallet beside it. No text, no labels, no watermarks."
+    }
+  ],
+  "base_clips": [
+    {
+      "id": "ch1_base_firetruck",
+      "chapter": 1,
+      "vehicle": "Firetruck",
+      "keyframe": "keyframe_ch1_pools.png",
+      "filename": "ch1_base_firetruck.mp4",
+      "prompt": "3D Pixar-style tactile toy world animation, glossy tactile plastic and die-cast metal textures, soft studio sunlight, zero human characters. From 0.0s-4.0s, a plain matte-white 3D toy firetruck drives into the bright chroma-green paint pool with a big glossy green liquid splash. From 4.0s-8.0s, the firetruck emerges completely painted glossy bright green, bouncing happily on its suspension, flashing its roof siren, and driving forward toward the camera. Continuous motion throughout all 8 seconds. No text, no labels, no watermarks."
+    },
+    {
+      "id": "ch2_base_schoolbus",
+      "chapter": 2,
+      "vehicle": "School Bus",
+      "keyframe": "keyframe_ch2_slides.png",
+      "filename": "ch2_base_schoolbus.mp4",
+      "prompt": "3D Pixar-style tactile toy world animation, glossy tactile plastic and die-cast metal textures, soft studio sunlight, zero human characters. From 0.0s-4.0s, a plain matte-white 3D toy school bus slides down the bright chroma-green slide into a big green splash. From 4.0s-8.0s, it drives out glossy bright green, wiggling happily with headlights blinking. Continuous motion throughout all 8 seconds. No text, no labels, no watermarks."
+    },
+    {
+      "id": "ch3_base_tractor",
+      "chapter": 3,
+      "vehicle": "Tractor",
+      "keyframe": "keyframe_ch3_carwash.png",
+      "filename": "ch3_base_tractor.mp4",
+      "prompt": "3D Pixar-style tactile toy world animation, glossy tactile plastic and die-cast metal textures, soft studio sunlight, zero human characters. From 0.0s-4.0s, a plain matte-white 3D toy farm tractor drives into the chroma-green bubble car wash tunnel. From 4.0s-8.0s, it rolls out glossy bright green with spinning big rear wheels and bouncy joy. Continuous motion throughout all 8 seconds. No text, no labels, no watermarks."
+    },
+    {
+      "id": "ch4_base_policecar",
+      "chapter": 4,
+      "vehicle": "Police Car",
+      "keyframe": "keyframe_ch4_fountains.png",
+      "filename": "ch4_base_policecar.mp4",
+      "prompt": "3D Pixar-style tactile toy world animation, glossy tactile plastic and die-cast metal textures, soft studio sunlight, zero human characters. From 0.0s-4.0s, a plain matte-white 3D toy police car drives under the bright chroma-green paint fountain in a sparkling shower. From 4.0s-8.0s, it speeds forward glossy bright green with flashing lights. Continuous motion throughout all 8 seconds. No text, no labels, no watermarks."
+    },
+    {
+      "id": "ch5_base_dumptruck",
+      "chapter": 5,
+      "vehicle": "Dump Truck",
+      "keyframe": "keyframe_ch5_eggs.png",
+      "filename": "ch5_base_dumptruck.mp4",
+      "prompt": "3D Pixar-style tactile toy world animation, glossy tactile plastic and die-cast metal textures, soft studio sunlight, zero human characters. From 0.0s-4.0s, a wooden toy mallet swings down and shatters the giant bright chroma-green surprise egg in a burst of sparkles. From 4.0s-8.0s, a glossy bright green 3D toy dump truck drives out of the broken shell, raising and lowering its dump bed happily. Continuous motion throughout all 8 seconds. No text, no labels, no watermarks."
+    }
+  ],
+  "colors": [
+    {"name": "RED", "hex": "#FF2A2A", "hue_shift": -120},
+    {"name": "YELLOW", "hex": "#FFD600", "hue_shift": -60},
+    {"name": "GREEN", "hex": "#18C93E", "hue_shift": 0},
+    {"name": "BLUE", "hex": "#1E88FF", "hue_shift": 100},
+    {"name": "PURPLE", "hex": "#9C27B0", "hue_shift": 160}
+  ]
+}
+;
+    renderData(EMBEDDED_DATA);
+    if (false) fetch('prompts.json').then(r => r.json()).then(renderData).catch(() => {
+      document.getElementById('file-loader').style.display = 'block';
+    });
+    document.getElementById('jsonFileInput').addEventListener('change', (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => renderData(JSON.parse(ev.target.result));
+      reader.readAsText(file);
+    });
+  </script>
+</body>
+</html>

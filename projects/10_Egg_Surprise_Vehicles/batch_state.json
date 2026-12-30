@@ -1,0 +1,40 @@
+{
+  "project_id": "10_Egg_Surprise_Vehicles",
+  "stage": "keyframes",
+  "model": "Veo 3.1 Fast (8s, 1080p Upscaled)",
+  "batch_size_limit": 4,
+  "current_batch": 1,
+  "completed_keyframes": [],
+  "pending_keyframes": [
+    "KF_01",
+    "KF_02",
+    "KF_03",
+    "KF_04"
+  ],
+  "completed_clips": [],
+  "pending_clips": [
+    "01_000s_city_opening.mp4",
+    "02_012s_zone1_chorus.mp4",
+    "03_022s_egg01_red_fire_truck.mp4",
+    "04_042s_egg02_yellow_school_bus.mp4",
+    "05_062s_egg03_blue_police_car.mp4",
+    "06_082s_egg04_white_ambulance.mp4",
+    "07_092s_zone2_farm_welcome.mp4",
+    "08_102s_zone2_chorus.mp4",
+    "09_112s_egg05_green_tractor.mp4",
+    "10_132s_egg06_orange_dump_truck.mp4",
+    "11_151s_egg07_gold_jcb_digger.mp4",
+    "12_162s_zone3_harbor_welcome.mp4",
+    "13_177s_zone3_chorus.mp4",
+    "14_189s_egg08_purple_train.mp4",
+    "15_211s_egg09_pink_scooter.mp4",
+    "16_234s_egg10_teal_bicycle.mp4",
+    "17_244s_zone4_sky_welcome.mp4",
+    "18_254s_zone4_chorus.mp4",
+    "19_264s_egg11_skyblue_airplane.mp4",
+    "20_284s_egg12_silver_helicopter.mp4",
+    "21_294s_finale_city_recap.mp4",
+    "22_304s_finale_all_worlds_party.mp4",
+    "23_316s_finale_goodbye_wave.mp4"
+  ]
+}

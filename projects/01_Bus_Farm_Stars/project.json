@@ -1,0 +1,797 @@
+{
+  "project_id": "01_Bus_Farm_Stars",
+  "title": "Wheels on the Bus, Old MacDonald & Twinkle Twinkle Little Star | Pip & Milo",
+  "theme": "Everyday Adventures: Ride, Farm & Bedtime",
+  "resolution": "1920x1080",
+  "fps": 30,
+  "made_for_kids_coppa": true,
+  "watermark_path": "Brand_Assets/Pip_Milo_Watermark.png",
+  "output_video": "Output_Videos/01_Bus_Farm_Stars_final.mp4",
+  "output_metadata": "Output_Videos/01_Bus_Farm_Stars_youtube_metadata.txt",
+  "intro": {
+    "video_path": "Brand_Assets/Channel_Intro_Bumper_Clean.mp4",
+    "audio_path": null,
+    "duration_sec": 4.5
+  },
+  "segments": [
+    {
+      "id": "rhyme_01_wheels_bus",
+      "type": "rhyme",
+      "title": "The Wheels on the Bus",
+      "public_domain": true,
+      "estimated_duration_sec": 85.0,
+      "audio_path": "Audio_Tracks/01_Bus_Farm_Stars/01_wheels_on_the_bus.mp3",
+      "srt_path": "Projects/01_Bus_Farm_Stars/01_wheels_on_the_bus.srt",
+      "suno_prompt": "Infectious, super-catchy upbeat kids nursery rhyme hit (Cocomelon/Super Simple style), bouncy marimba, xylophone, bright ukulele strums, crisp handclaps, playful brass horn toot-toot and windshield swish effects, 110 BPM, joyful smiling female lead with lively children's sing-along chorus, crystal-clear enunciation, high replay value",
+      "lyrics": "The wheels on the bus go round and round, round and round, round and round! The wheels on the bus go round and round, all through the town!\nCome along Mah-gee and Ee-nee too, Pip and Milo wave at you!\nThe wipers on the bus go swish, swish, swish, swish, swish, swish, swish, swish, swish! The wipers on the bus go swish, swish, swish, all through the town!\nThe horn on the bus goes beep, beep, beep, beep, beep, beep, beep, beep, beep! The horn on the bus goes beep, beep, beep, all through the town!\nThe doors on the bus go open and shut, open and shut, open and shut! The doors on the bus go open and shut, all through the town!\nThe babies on the bus go wah, wah, wah... and Mah-gee and Ee-nee go shh, shh, shh, all through the town!\nThe wheels on the bus go round and round, round and round, round and round! All through the town!",
+      "clips": [
+        {
+          "id": "bus_01_wheels",
+          "is_chorus": true,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/bus_01_wheels.mp4",
+          "ingredients": [
+            "Character_Refs/Barnaby.png",
+            "Character_Refs/Magi.png",
+            "Character_Refs/Ini.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Side-angle tracking shot of a cute rounded bright yellow toy school bus rolling happily down a sunny pastel neighborhood street, waist-high chubby honey-brown teddy bear Barnaby wearing his tiny bright red bow tie smiling at the steering wheel, while 5-year-old Magi in his royal-blue sun-emblem t-shirt and tiny toddler sister Ini (reaching only up to Magi's chest) in coral-pink bows look out the big window waving joyfully, big bouncy black wheels spinning round and round."
+        },
+        {
+          "id": "bus_04_sing_bounce",
+          "is_chorus": false,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/bus_04_sing_bounce.mp4",
+          "ingredients": [
+            "Character_Refs/Magi.png",
+            "Character_Refs/Ini.png",
+            "Character_Refs/Milo.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Warm interior shot inside the bright yellow school bus, 5-year-old Magi in his royal-blue sun shirt and yellow shorts bounces gently on the seat clapping to the beat while tiny 2-year-old toddler sister Ini (reaching Magi's chest) in her coral-pink pinafore dress and coral-pink bows giggles and claps along, small knee-high cream spotted puppy Milo sitting on the floor beside them tilting his head and wagging his tail."
+        },
+        {
+          "id": "bus_01_wheels",
+          "is_chorus": true,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/bus_01_wheels.mp4",
+          "ingredients": [
+            "Character_Refs/Barnaby.png",
+            "Character_Refs/Magi.png",
+            "Character_Refs/Ini.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Side-angle tracking shot of a cute rounded bright yellow toy school bus rolling happily down a sunny pastel neighborhood street, waist-high chubby honey-brown teddy bear Barnaby wearing his tiny bright red bow tie smiling at the steering wheel, while 5-year-old Magi in his royal-blue sun-emblem t-shirt and tiny toddler sister Ini (reaching only up to Magi's chest) in coral-pink bows look out the big window waving joyfully, big bouncy black wheels spinning round and round."
+        },
+        {
+          "id": "bus_04_sing_bounce",
+          "is_chorus": false,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/bus_04_sing_bounce.mp4",
+          "ingredients": [
+            "Character_Refs/Magi.png",
+            "Character_Refs/Ini.png",
+            "Character_Refs/Milo.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Warm interior shot inside the bright yellow school bus, 5-year-old Magi in his royal-blue sun shirt and yellow shorts bounces gently on the seat clapping to the beat while tiny 2-year-old toddler sister Ini (reaching Magi's chest) in her coral-pink pinafore dress and coral-pink bows giggles and claps along, small knee-high cream spotted puppy Milo sitting on the floor beside them tilting his head and wagging his tail."
+        },
+        {
+          "id": "bus_01_wheels",
+          "is_chorus": true,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/bus_01_wheels.mp4",
+          "ingredients": [
+            "Character_Refs/Barnaby.png",
+            "Character_Refs/Magi.png",
+            "Character_Refs/Ini.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Side-angle tracking shot of a cute rounded bright yellow toy school bus rolling happily down a sunny pastel neighborhood street, waist-high chubby honey-brown teddy bear Barnaby wearing his tiny bright red bow tie smiling at the steering wheel, while 5-year-old Magi in his royal-blue sun-emblem t-shirt and tiny toddler sister Ini (reaching only up to Magi's chest) in coral-pink bows look out the big window waving joyfully, big bouncy black wheels spinning round and round."
+        },
+        {
+          "id": "bus_04_sing_bounce",
+          "is_chorus": false,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/bus_04_sing_bounce.mp4",
+          "ingredients": [
+            "Character_Refs/Magi.png",
+            "Character_Refs/Ini.png",
+            "Character_Refs/Milo.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Warm interior shot inside the bright yellow school bus, 5-year-old Magi in his royal-blue sun shirt and yellow shorts bounces gently on the seat clapping to the beat while tiny 2-year-old toddler sister Ini (reaching Magi's chest) in her coral-pink pinafore dress and coral-pink bows giggles and claps along, small knee-high cream spotted puppy Milo sitting on the floor beside them tilting his head and wagging his tail."
+        },
+        {
+          "id": "bus_01_wheels",
+          "is_chorus": true,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/bus_01_wheels.mp4",
+          "ingredients": [
+            "Character_Refs/Barnaby.png",
+            "Character_Refs/Magi.png",
+            "Character_Refs/Ini.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Side-angle tracking shot of a cute rounded bright yellow toy school bus rolling happily down a sunny pastel neighborhood street, waist-high chubby honey-brown teddy bear Barnaby wearing his tiny bright red bow tie smiling at the steering wheel, while 5-year-old Magi in his royal-blue sun-emblem t-shirt and tiny toddler sister Ini (reaching only up to Magi's chest) in coral-pink bows look out the big window waving joyfully, big bouncy black wheels spinning round and round."
+        },
+        {
+          "id": "bus_04_sing_bounce",
+          "is_chorus": false,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/bus_04_sing_bounce.mp4",
+          "ingredients": [
+            "Character_Refs/Magi.png",
+            "Character_Refs/Ini.png",
+            "Character_Refs/Milo.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Warm interior shot inside the bright yellow school bus, 5-year-old Magi in his royal-blue sun shirt and yellow shorts bounces gently on the seat clapping to the beat while tiny 2-year-old toddler sister Ini (reaching Magi's chest) in her coral-pink pinafore dress and coral-pink bows giggles and claps along, small knee-high cream spotted puppy Milo sitting on the floor beside them tilting his head and wagging his tail."
+        },
+        {
+          "id": "bus_01_wheels",
+          "is_chorus": true,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/bus_01_wheels.mp4",
+          "ingredients": [
+            "Character_Refs/Barnaby.png",
+            "Character_Refs/Magi.png",
+            "Character_Refs/Ini.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Side-angle tracking shot of a cute rounded bright yellow toy school bus rolling happily down a sunny pastel neighborhood street, waist-high chubby honey-brown teddy bear Barnaby wearing his tiny bright red bow tie smiling at the steering wheel, while 5-year-old Magi in his royal-blue sun-emblem t-shirt and tiny toddler sister Ini (reaching only up to Magi's chest) in coral-pink bows look out the big window waving joyfully, big bouncy black wheels spinning round and round."
+        },
+        {
+          "id": "bus_04_sing_bounce",
+          "is_chorus": false,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/bus_04_sing_bounce.mp4",
+          "ingredients": [
+            "Character_Refs/Magi.png",
+            "Character_Refs/Ini.png",
+            "Character_Refs/Milo.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Warm interior shot inside the bright yellow school bus, 5-year-old Magi in his royal-blue sun shirt and yellow shorts bounces gently on the seat clapping to the beat while tiny 2-year-old toddler sister Ini (reaching Magi's chest) in her coral-pink pinafore dress and coral-pink bows giggles and claps along, small knee-high cream spotted puppy Milo sitting on the floor beside them tilting his head and wagging his tail."
+        },
+        {
+          "id": "bus_02_wipers",
+          "is_chorus": false,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/bus_02_wipers.mp4",
+          "ingredients": [
+            "Character_Refs/Barnaby.png",
+            "Character_Refs/Pip.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Front-three-quarter view of the bright yellow toy school bus passing through a gentle sparkling sun-shower of oversized glossy raindrops, giant windshield wipers going swish swish swish rhythmically, waist-high honey-brown teddy bear Barnaby with red bow tie giggling at the wheel while tiny duckling Pip (much smaller than Barnaby) in a sky-blue sailor scarf perches happily on the dashboard mimicking the wipers."
+        },
+        {
+          "id": "bus_02_wipers",
+          "is_chorus": false,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/bus_02_wipers.mp4",
+          "ingredients": [
+            "Character_Refs/Barnaby.png",
+            "Character_Refs/Pip.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Front-three-quarter view of the bright yellow toy school bus passing through a gentle sparkling sun-shower of oversized glossy raindrops, giant windshield wipers going swish swish swish rhythmically, waist-high honey-brown teddy bear Barnaby with red bow tie giggling at the wheel while tiny duckling Pip (much smaller than Barnaby) in a sky-blue sailor scarf perches happily on the dashboard mimicking the wipers."
+        },
+        {
+          "id": "bus_02_wipers",
+          "is_chorus": false,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/bus_02_wipers.mp4",
+          "ingredients": [
+            "Character_Refs/Barnaby.png",
+            "Character_Refs/Pip.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Front-three-quarter view of the bright yellow toy school bus passing through a gentle sparkling sun-shower of oversized glossy raindrops, giant windshield wipers going swish swish swish rhythmically, waist-high honey-brown teddy bear Barnaby with red bow tie giggling at the wheel while tiny duckling Pip (much smaller than Barnaby) in a sky-blue sailor scarf perches happily on the dashboard mimicking the wipers."
+        },
+        {
+          "id": "bus_01_wheels",
+          "is_chorus": true,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/bus_01_wheels.mp4",
+          "ingredients": [
+            "Character_Refs/Barnaby.png",
+            "Character_Refs/Magi.png",
+            "Character_Refs/Ini.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Side-angle tracking shot of a cute rounded bright yellow toy school bus rolling happily down a sunny pastel neighborhood street, waist-high chubby honey-brown teddy bear Barnaby wearing his tiny bright red bow tie smiling at the steering wheel, while 5-year-old Magi in his royal-blue sun-emblem t-shirt and tiny toddler sister Ini (reaching only up to Magi's chest) in coral-pink bows look out the big window waving joyfully, big bouncy black wheels spinning round and round."
+        },
+        {
+          "id": "bus_04_sing_bounce",
+          "is_chorus": false,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/bus_04_sing_bounce.mp4",
+          "ingredients": [
+            "Character_Refs/Magi.png",
+            "Character_Refs/Ini.png",
+            "Character_Refs/Milo.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Warm interior shot inside the bright yellow school bus, 5-year-old Magi in his royal-blue sun shirt and yellow shorts bounces gently on the seat clapping to the beat while tiny 2-year-old toddler sister Ini (reaching Magi's chest) in her coral-pink pinafore dress and coral-pink bows giggles and claps along, small knee-high cream spotted puppy Milo sitting on the floor beside them tilting his head and wagging his tail."
+        },
+        {
+          "id": "bus_01_wheels",
+          "is_chorus": true,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/bus_01_wheels.mp4",
+          "ingredients": [
+            "Character_Refs/Barnaby.png",
+            "Character_Refs/Magi.png",
+            "Character_Refs/Ini.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Side-angle tracking shot of a cute rounded bright yellow toy school bus rolling happily down a sunny pastel neighborhood street, waist-high chubby honey-brown teddy bear Barnaby wearing his tiny bright red bow tie smiling at the steering wheel, while 5-year-old Magi in his royal-blue sun-emblem t-shirt and tiny toddler sister Ini (reaching only up to Magi's chest) in coral-pink bows look out the big window waving joyfully, big bouncy black wheels spinning round and round."
+        },
+        {
+          "id": "bus_04_sing_bounce",
+          "is_chorus": false,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/bus_04_sing_bounce.mp4",
+          "ingredients": [
+            "Character_Refs/Magi.png",
+            "Character_Refs/Ini.png",
+            "Character_Refs/Milo.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Warm interior shot inside the bright yellow school bus, 5-year-old Magi in his royal-blue sun shirt and yellow shorts bounces gently on the seat clapping to the beat while tiny 2-year-old toddler sister Ini (reaching Magi's chest) in her coral-pink pinafore dress and coral-pink bows giggles and claps along, small knee-high cream spotted puppy Milo sitting on the floor beside them tilting his head and wagging his tail."
+        },
+        {
+          "id": "bus_01_wheels",
+          "is_chorus": true,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/bus_01_wheels.mp4",
+          "ingredients": [
+            "Character_Refs/Barnaby.png",
+            "Character_Refs/Magi.png",
+            "Character_Refs/Ini.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Side-angle tracking shot of a cute rounded bright yellow toy school bus rolling happily down a sunny pastel neighborhood street, waist-high chubby honey-brown teddy bear Barnaby wearing his tiny bright red bow tie smiling at the steering wheel, while 5-year-old Magi in his royal-blue sun-emblem t-shirt and tiny toddler sister Ini (reaching only up to Magi's chest) in coral-pink bows look out the big window waving joyfully, big bouncy black wheels spinning round and round."
+        },
+        {
+          "id": "bus_03_horn_doors",
+          "is_chorus": true,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/bus_03_horn_doors.mp4",
+          "ingredients": [
+            "Character_Refs/Barnaby.png",
+            "Character_Refs/Aarav.png",
+            "Character_Refs/Milo.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Cheerful medium shot at the yellow school bus stop, waist-high teddy bear Barnaby honks the big red steering-wheel horn with bouncy musical notes popping out, the folding bus doors swing open and shut smoothly as 4-year-old Aarav wearing round oversized blue glasses and a sky-blue striped hoodie steps aboard beside small knee-high spotted puppy Milo in his purple bell collar."
+        },
+        {
+          "id": "bus_03_horn_doors",
+          "is_chorus": true,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/bus_03_horn_doors.mp4",
+          "ingredients": [
+            "Character_Refs/Barnaby.png",
+            "Character_Refs/Aarav.png",
+            "Character_Refs/Milo.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Cheerful medium shot at the yellow school bus stop, waist-high teddy bear Barnaby honks the big red steering-wheel horn with bouncy musical notes popping out, the folding bus doors swing open and shut smoothly as 4-year-old Aarav wearing round oversized blue glasses and a sky-blue striped hoodie steps aboard beside small knee-high spotted puppy Milo in his purple bell collar."
+        },
+        {
+          "id": "bus_01_wheels",
+          "is_chorus": true,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/bus_01_wheels.mp4",
+          "ingredients": [
+            "Character_Refs/Barnaby.png",
+            "Character_Refs/Magi.png",
+            "Character_Refs/Ini.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Side-angle tracking shot of a cute rounded bright yellow toy school bus rolling happily down a sunny pastel neighborhood street, waist-high chubby honey-brown teddy bear Barnaby wearing his tiny bright red bow tie smiling at the steering wheel, while 5-year-old Magi in his royal-blue sun-emblem t-shirt and tiny toddler sister Ini (reaching only up to Magi's chest) in coral-pink bows look out the big window waving joyfully, big bouncy black wheels spinning round and round."
+        },
+        {
+          "id": "bus_04_sing_bounce",
+          "is_chorus": false,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/bus_04_sing_bounce.mp4",
+          "ingredients": [
+            "Character_Refs/Magi.png",
+            "Character_Refs/Ini.png",
+            "Character_Refs/Milo.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Warm interior shot inside the bright yellow school bus, 5-year-old Magi in his royal-blue sun shirt and yellow shorts bounces gently on the seat clapping to the beat while tiny 2-year-old toddler sister Ini (reaching Magi's chest) in her coral-pink pinafore dress and coral-pink bows giggles and claps along, small knee-high cream spotted puppy Milo sitting on the floor beside them tilting his head and wagging his tail."
+        }
+      ]
+    },
+    {
+      "id": "bridge_01_to_farm",
+      "type": "bridge",
+      "duration_sec": 7.5,
+      "generate_clip": true,
+      "model": "Veo 3.1 Fast",
+      "credits": 20,
+      "video_path": "Raw_Clips/01_Bus_Farm_Stars/farm_00_barn_walk.mp4",
+      "voiceover_path": "Audio_Tracks/01_Bus_Farm_Stars/bridge_01_to_farm.mp3",
+      "voiceover_script": "Yay! Look Mah-gee and Ee-nee, the bus arrived at the sunny farm! Let's sing Old MacDonald!",
+      "ingredients": [
+        "Character_Refs/Magi.png",
+        "Character_Refs/Ini.png",
+        "Character_Refs/Pip.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Bright sunny transition scene, 5-year-old Magi in his royal-blue sun-emblem t-shirt and yellow shorts holds tiny 2-year-old toddler sister Ini's hand (she reaches only up to Magi's chest) in her coral-pink dress as they excitedly point toward a colorful red toy barn and green meadow ahead, tiny duckling Pip (smaller than a puppy and well below Magi's knees) in a sky-blue sailor scarf hopping happily in front of them."
+    },
+    {
+      "id": "rhyme_02_old_macdonald",
+      "type": "rhyme",
+      "title": "Old MacDonald Had a Farm",
+      "public_domain": true,
+      "estimated_duration_sec": 85.0,
+      "audio_path": "Audio_Tracks/01_Bus_Farm_Stars/02_old_macdonald.mp3",
+      "srt_path": "Projects/01_Bus_Farm_Stars/02_old_macdonald.srt",
+      "suno_prompt": "Irresistibly bouncy acoustic country-folk kids sing-along, cheerful banjo, playful fiddle, snappy handclaps, expressive cute cow moo, duck quack, sheep baa, and puppy woof sound effects, 108 BPM, warm joyful female lead and giggly children's chorus, crystal-clear lyrics, high replay value",
+      "lyrics": "Old MacDonald had a farm, E-I-E-I-O!\nAnd on his farm he had a cow, E-I-E-I-O! With a moo-moo here, and a moo-moo there, here a moo, there a moo, everywhere a moo-moo!\nOld MacDonald had a farm, E-I-E-I-O!\nAnd on his farm he had a duck, E-I-E-I-O! Pip says quack-quack here, and a quack-quack there! Mah-gee and Ee-nee laugh and clap, E-I-E-I-O!\nAnd on his farm he had a sheep, E-I-E-I-O! With a baa-baa here, and a baa-baa there!\nAnd on his farm he had a pup, E-I-E-I-O! Milo goes woof-woof here, and a woof-woof there! Old MacDonald had a farm, E-I-E-I-O!",
+      "clips": [
+        {
+          "id": "farm_04_puppy_dance",
+          "is_chorus": false,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/farm_04_puppy_dance.mp4",
+          "ingredients": [
+            "Character_Refs/Magi.png",
+            "Character_Refs/Ini.png",
+            "Character_Refs/Milo.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Golden-hour farmyard celebration, 5-year-old Magi in his royal-blue sun t-shirt and tiny 2-year-old toddler sister Ini (reaching only up to Magi's chest) in her coral-pink dress dance in a joyful circle while small knee-high cream spotted puppy Milo in his purple bell collar jumps playfully beside their knees barking to the rhythm."
+        },
+        {
+          "id": "farm_04_puppy_dance",
+          "is_chorus": false,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/farm_04_puppy_dance.mp4",
+          "ingredients": [
+            "Character_Refs/Magi.png",
+            "Character_Refs/Ini.png",
+            "Character_Refs/Milo.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Golden-hour farmyard celebration, 5-year-old Magi in his royal-blue sun t-shirt and tiny 2-year-old toddler sister Ini (reaching only up to Magi's chest) in her coral-pink dress dance in a joyful circle while small knee-high cream spotted puppy Milo in his purple bell collar jumps playfully beside their knees barking to the rhythm."
+        },
+        {
+          "id": "farm_04_puppy_dance",
+          "is_chorus": false,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/farm_04_puppy_dance.mp4",
+          "ingredients": [
+            "Character_Refs/Magi.png",
+            "Character_Refs/Ini.png",
+            "Character_Refs/Milo.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Golden-hour farmyard celebration, 5-year-old Magi in his royal-blue sun t-shirt and tiny 2-year-old toddler sister Ini (reaching only up to Magi's chest) in her coral-pink dress dance in a joyful circle while small knee-high cream spotted puppy Milo in his purple bell collar jumps playfully beside their knees barking to the rhythm."
+        },
+        {
+          "id": "farm_01_cow",
+          "is_chorus": true,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/farm_01_cow.mp4",
+          "ingredients": [
+            "Character_Refs/Magi.png",
+            "Character_Refs/Zoe.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Sunny green meadow beside a cheerful red toy barn, 5-year-old Magi in his royal-blue sun shirt and yellow shorts counts excitedly while slightly shorter 4-year-old Zoe (shoulder-height to Magi) with her brown bob haircut, mint-green headband, and mint-green shortalls gently feeds hay to a cute round black-and-white spotted toy cow that says moo with a big friendly smile."
+        },
+        {
+          "id": "farm_01_cow",
+          "is_chorus": true,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/farm_01_cow.mp4",
+          "ingredients": [
+            "Character_Refs/Magi.png",
+            "Character_Refs/Zoe.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Sunny green meadow beside a cheerful red toy barn, 5-year-old Magi in his royal-blue sun shirt and yellow shorts counts excitedly while slightly shorter 4-year-old Zoe (shoulder-height to Magi) with her brown bob haircut, mint-green headband, and mint-green shortalls gently feeds hay to a cute round black-and-white spotted toy cow that says moo with a big friendly smile."
+        },
+        {
+          "id": "farm_01_cow",
+          "is_chorus": true,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/farm_01_cow.mp4",
+          "ingredients": [
+            "Character_Refs/Magi.png",
+            "Character_Refs/Zoe.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Sunny green meadow beside a cheerful red toy barn, 5-year-old Magi in his royal-blue sun shirt and yellow shorts counts excitedly while slightly shorter 4-year-old Zoe (shoulder-height to Magi) with her brown bob haircut, mint-green headband, and mint-green shortalls gently feeds hay to a cute round black-and-white spotted toy cow that says moo with a big friendly smile."
+        },
+        {
+          "id": "farm_01_cow",
+          "is_chorus": true,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/farm_01_cow.mp4",
+          "ingredients": [
+            "Character_Refs/Magi.png",
+            "Character_Refs/Zoe.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Sunny green meadow beside a cheerful red toy barn, 5-year-old Magi in his royal-blue sun shirt and yellow shorts counts excitedly while slightly shorter 4-year-old Zoe (shoulder-height to Magi) with her brown bob haircut, mint-green headband, and mint-green shortalls gently feeds hay to a cute round black-and-white spotted toy cow that says moo with a big friendly smile."
+        },
+        {
+          "id": "farm_02_duck_pond",
+          "is_chorus": true,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/farm_02_duck_pond.mp4",
+          "ingredients": [
+            "Character_Refs/Ini.png",
+            "Character_Refs/Pip.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Tiny 2-year-old toddler Ini with two curly puffs, coral-pink bows, and coral-pink pinafore dress kneels playfully by a sparkling blue farm pond clapping and giggling as tiny duckling Pip (well below Ini's knees) in a sky-blue sailor scarf splashes water droplets and flaps his wings quacking happily."
+        },
+        {
+          "id": "farm_02_duck_pond",
+          "is_chorus": true,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/farm_02_duck_pond.mp4",
+          "ingredients": [
+            "Character_Refs/Ini.png",
+            "Character_Refs/Pip.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Tiny 2-year-old toddler Ini with two curly puffs, coral-pink bows, and coral-pink pinafore dress kneels playfully by a sparkling blue farm pond clapping and giggling as tiny duckling Pip (well below Ini's knees) in a sky-blue sailor scarf splashes water droplets and flaps his wings quacking happily."
+        },
+        {
+          "id": "farm_02_duck_pond",
+          "is_chorus": true,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/farm_02_duck_pond.mp4",
+          "ingredients": [
+            "Character_Refs/Ini.png",
+            "Character_Refs/Pip.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Tiny 2-year-old toddler Ini with two curly puffs, coral-pink bows, and coral-pink pinafore dress kneels playfully by a sparkling blue farm pond clapping and giggling as tiny duckling Pip (well below Ini's knees) in a sky-blue sailor scarf splashes water droplets and flaps his wings quacking happily."
+        },
+        {
+          "id": "farm_02_duck_pond",
+          "is_chorus": true,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/farm_02_duck_pond.mp4",
+          "ingredients": [
+            "Character_Refs/Ini.png",
+            "Character_Refs/Pip.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Tiny 2-year-old toddler Ini with two curly puffs, coral-pink bows, and coral-pink pinafore dress kneels playfully by a sparkling blue farm pond clapping and giggling as tiny duckling Pip (well below Ini's knees) in a sky-blue sailor scarf splashes water droplets and flaps his wings quacking happily."
+        },
+        {
+          "id": "farm_02_duck_pond",
+          "is_chorus": true,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/farm_02_duck_pond.mp4",
+          "ingredients": [
+            "Character_Refs/Ini.png",
+            "Character_Refs/Pip.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Tiny 2-year-old toddler Ini with two curly puffs, coral-pink bows, and coral-pink pinafore dress kneels playfully by a sparkling blue farm pond clapping and giggling as tiny duckling Pip (well below Ini's knees) in a sky-blue sailor scarf splashes water droplets and flaps his wings quacking happily."
+        },
+        {
+          "id": "farm_03_sheep_meadow",
+          "is_chorus": false,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/farm_03_sheep_meadow.mp4",
+          "ingredients": [
+            "Character_Refs/Zoe.png",
+            "Character_Refs/Tilly.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Sunlit farm pasture with white wooden fences, 4-year-old Zoe in her mint-green headband and mint-green shortalls dances happily beside small knee-high white plush bunny Tilly in her pastel lavender knitted vest as two fluffy white toy sheep bounce playfully beside them."
+        },
+        {
+          "id": "farm_03_sheep_meadow",
+          "is_chorus": false,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/farm_03_sheep_meadow.mp4",
+          "ingredients": [
+            "Character_Refs/Zoe.png",
+            "Character_Refs/Tilly.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Sunlit farm pasture with white wooden fences, 4-year-old Zoe in her mint-green headband and mint-green shortalls dances happily beside small knee-high white plush bunny Tilly in her pastel lavender knitted vest as two fluffy white toy sheep bounce playfully beside them."
+        },
+        {
+          "id": "farm_03_sheep_meadow",
+          "is_chorus": false,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/farm_03_sheep_meadow.mp4",
+          "ingredients": [
+            "Character_Refs/Zoe.png",
+            "Character_Refs/Tilly.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Sunlit farm pasture with white wooden fences, 4-year-old Zoe in her mint-green headband and mint-green shortalls dances happily beside small knee-high white plush bunny Tilly in her pastel lavender knitted vest as two fluffy white toy sheep bounce playfully beside them."
+        },
+        {
+          "id": "farm_03_sheep_meadow",
+          "is_chorus": false,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/farm_03_sheep_meadow.mp4",
+          "ingredients": [
+            "Character_Refs/Zoe.png",
+            "Character_Refs/Tilly.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Sunlit farm pasture with white wooden fences, 4-year-old Zoe in her mint-green headband and mint-green shortalls dances happily beside small knee-high white plush bunny Tilly in her pastel lavender knitted vest as two fluffy white toy sheep bounce playfully beside them."
+        },
+        {
+          "id": "farm_03_sheep_meadow",
+          "is_chorus": false,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/farm_03_sheep_meadow.mp4",
+          "ingredients": [
+            "Character_Refs/Zoe.png",
+            "Character_Refs/Tilly.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Sunlit farm pasture with white wooden fences, 4-year-old Zoe in her mint-green headband and mint-green shortalls dances happily beside small knee-high white plush bunny Tilly in her pastel lavender knitted vest as two fluffy white toy sheep bounce playfully beside them."
+        },
+        {
+          "id": "farm_04_puppy_dance",
+          "is_chorus": false,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/farm_04_puppy_dance.mp4",
+          "ingredients": [
+            "Character_Refs/Magi.png",
+            "Character_Refs/Ini.png",
+            "Character_Refs/Milo.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Golden-hour farmyard celebration, 5-year-old Magi in his royal-blue sun t-shirt and tiny 2-year-old toddler sister Ini (reaching only up to Magi's chest) in her coral-pink dress dance in a joyful circle while small knee-high cream spotted puppy Milo in his purple bell collar jumps playfully beside their knees barking to the rhythm."
+        },
+        {
+          "id": "farm_04_puppy_dance",
+          "is_chorus": false,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/farm_04_puppy_dance.mp4",
+          "ingredients": [
+            "Character_Refs/Magi.png",
+            "Character_Refs/Ini.png",
+            "Character_Refs/Milo.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Golden-hour farmyard celebration, 5-year-old Magi in his royal-blue sun t-shirt and tiny 2-year-old toddler sister Ini (reaching only up to Magi's chest) in her coral-pink dress dance in a joyful circle while small knee-high cream spotted puppy Milo in his purple bell collar jumps playfully beside their knees barking to the rhythm."
+        },
+        {
+          "id": "farm_04_puppy_dance",
+          "is_chorus": false,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/farm_04_puppy_dance.mp4",
+          "ingredients": [
+            "Character_Refs/Magi.png",
+            "Character_Refs/Ini.png",
+            "Character_Refs/Milo.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Golden-hour farmyard celebration, 5-year-old Magi in his royal-blue sun t-shirt and tiny 2-year-old toddler sister Ini (reaching only up to Magi's chest) in her coral-pink dress dance in a joyful circle while small knee-high cream spotted puppy Milo in his purple bell collar jumps playfully beside their knees barking to the rhythm."
+        },
+        {
+          "id": "farm_04_puppy_dance",
+          "is_chorus": false,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/farm_04_puppy_dance.mp4",
+          "ingredients": [
+            "Character_Refs/Magi.png",
+            "Character_Refs/Ini.png",
+            "Character_Refs/Milo.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Golden-hour farmyard celebration, 5-year-old Magi in his royal-blue sun t-shirt and tiny 2-year-old toddler sister Ini (reaching only up to Magi's chest) in her coral-pink dress dance in a joyful circle while small knee-high cream spotted puppy Milo in his purple bell collar jumps playfully beside their knees barking to the rhythm."
+        },
+        {
+          "id": "farm_04_puppy_dance",
+          "is_chorus": false,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/farm_04_puppy_dance.mp4",
+          "ingredients": [
+            "Character_Refs/Magi.png",
+            "Character_Refs/Ini.png",
+            "Character_Refs/Milo.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Golden-hour farmyard celebration, 5-year-old Magi in his royal-blue sun t-shirt and tiny 2-year-old toddler sister Ini (reaching only up to Magi's chest) in her coral-pink dress dance in a joyful circle while small knee-high cream spotted puppy Milo in his purple bell collar jumps playfully beside their knees barking to the rhythm."
+        },
+        {
+          "id": "farm_04_puppy_dance",
+          "is_chorus": false,
+          "model": "Veo 3.1 Fast",
+          "credits": 20,
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/farm_04_puppy_dance.mp4",
+          "ingredients": [
+            "Character_Refs/Magi.png",
+            "Character_Refs/Ini.png",
+            "Character_Refs/Milo.png"
+          ],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Golden-hour farmyard celebration, 5-year-old Magi in his royal-blue sun t-shirt and tiny 2-year-old toddler sister Ini (reaching only up to Magi's chest) in her coral-pink dress dance in a joyful circle while small knee-high cream spotted puppy Milo in his purple bell collar jumps playfully beside their knees barking to the rhythm."
+        }
+      ]
+    },
+    {
+      "id": "bridge_02_to_stars",
+      "type": "bridge",
+      "duration_sec": 7.7,
+      "generate_clip": true,
+      "model": "Veo 3.1 Fast",
+      "credits": 20,
+      "video_path": "Raw_Clips/01_Bus_Farm_Stars/stars_01_telescope.mp4",
+      "voiceover_path": "Audio_Tracks/01_Bus_Farm_Stars/bridge_02_to_stars.mp3",
+      "voiceover_script": "What a fun day! Now the stars are coming out for Mah-gee and Ee-nee. Let's sing Twinkle Twinkle Little Star!",
+      "ingredients": [
+        "Character_Refs/Magi.png",
+        "Character_Refs/Ini.png",
+        "Character_Refs/Barnaby.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Cozy twilight transition on a grassy hilltop, soft lavender-blue evening sky with the first golden twinkling stars appearing, 5-year-old Magi hugging tiny 2-year-old toddler sister Ini (reaching Magi's chest) gently while waist-high honey-brown teddy bear Barnaby sits cozily beside them pointing up at a glowing star."
+    },
+    {
+      "id": "rhyme_03_twinkle_star",
+      "type": "rhyme",
+      "title": "Twinkle, Twinkle, Little Star",
+      "public_domain": true,
+      "estimated_duration_sec": 80.0,
+      "audio_path": "Audio_Tracks/01_Bus_Farm_Stars/03_twinkle_twinkle.mp3",
+      "srt_path": "Projects/01_Bus_Farm_Stars/03_twinkle_twinkle.srt",
+      "suno_prompt": "Magical soothing kids bedtime lullaby version of Twinkle Twinkle Little Star, sparkling music-box glockenspiel, warm gentle acoustic harp, soft dreamy strings, 72 BPM, tender smiling sweet female lullaby voice with soft angelic child hums, crystal-clear calm vocals, comforting studio quality",
+      "lyrics": "Twinkle, twinkle, little star, how I wonder what you are!\nUp above the world so high, like a diamond in the sky!\nTwinkle, twinkle, little star, how I wonder what you are!\nWhen the blazing sun is gone, when he nothing shines upon, then you show your little light, twinkle, twinkle, all the night!\nSweet dreams Mah-gee, sweet dreams Ee-nee, Pip and Milo sleep so cozy!\nTwinkle, twinkle, little star, how I wonder what you are!",
+      "clips": [
+        {
+          "id": "star_01_hill_star",
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/stars_02_hill_star.mp4",
+          "is_chorus": true
+        },
+        {
+          "id": "star_01_hill_star",
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/stars_02_hill_star.mp4",
+          "is_chorus": true
+        },
+        {
+          "id": "star_01_hill_star",
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/stars_02_hill_star.mp4",
+          "is_chorus": true
+        },
+        {
+          "id": "star_01_hill_star",
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/stars_02_hill_star.mp4",
+          "is_chorus": true
+        },
+        {
+          "id": "star_01_hill_star",
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/stars_02_hill_star.mp4",
+          "is_chorus": true
+        },
+        {
+          "id": "star_01_hill_star",
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/stars_02_hill_star.mp4",
+          "is_chorus": true
+        },
+        {
+          "id": "star_01_hill_star",
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/stars_02_hill_star.mp4",
+          "is_chorus": true
+        },
+        {
+          "id": "star_02_window_star",
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/stars_03_window_star.mp4",
+          "is_chorus": true
+        },
+        {
+          "id": "star_02_window_star",
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/stars_03_window_star.mp4",
+          "is_chorus": true
+        },
+        {
+          "id": "star_02_window_star",
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/stars_03_window_star.mp4",
+          "is_chorus": true
+        },
+        {
+          "id": "star_02_window_star",
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/stars_03_window_star.mp4",
+          "is_chorus": true
+        },
+        {
+          "id": "star_02_window_star",
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/stars_03_window_star.mp4",
+          "is_chorus": true
+        },
+        {
+          "id": "star_02_window_star",
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/stars_03_window_star.mp4",
+          "is_chorus": true
+        },
+        {
+          "id": "star_03_sleep_lullaby",
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/stars_04_sleep_lullaby.mp4",
+          "is_chorus": false
+        },
+        {
+          "id": "star_03_sleep_lullaby",
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/stars_04_sleep_lullaby.mp4",
+          "is_chorus": false
+        },
+        {
+          "id": "star_02_window_star",
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/stars_03_window_star.mp4",
+          "is_chorus": true
+        },
+        {
+          "id": "star_03_sleep_lullaby",
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/stars_04_sleep_lullaby.mp4",
+          "is_chorus": false
+        },
+        {
+          "id": "star_03_sleep_lullaby",
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/stars_04_sleep_lullaby.mp4",
+          "is_chorus": false
+        },
+        {
+          "id": "star_02_window_star",
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/stars_03_window_star.mp4",
+          "is_chorus": true
+        },
+        {
+          "id": "star_03_sleep_lullaby",
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/stars_04_sleep_lullaby.mp4",
+          "is_chorus": false
+        },
+        {
+          "id": "star_03_sleep_lullaby",
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/stars_04_sleep_lullaby.mp4",
+          "is_chorus": false
+        },
+        {
+          "id": "star_03_sleep_lullaby",
+          "video_path": "Raw_Clips/01_Bus_Farm_Stars/stars_04_sleep_lullaby.mp4",
+          "is_chorus": false
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "video_path": "Brand_Assets/Outro_01_Milo_Clean.mp4",
+    "audio_path": null,
+    "duration_sec": 6.2,
+    "voiceover_script": "Bye-bye friends! See you next time on Pip and Milo!"
+  },
+  "youtube": {
+    "seo_title": "Wheels on the Bus + Old MacDonald + Twinkle Twinkle Little Star | Magi & Ini | Pip & Milo Nursery Rhymes",
+    "description": "Sing, dance, and wind down with brother and sister duo Magi & Ini and their best friends Pip the Duckling and Milo the Puppy!\n\nIn this cheerful 3D animated nursery rhyme compilation from Pip & Milo, kids enjoy three timeless classic songs:\n- The Wheels on the Bus (ride the bright yellow bus with Barnaby the Teddy Bear!)\n- Old MacDonald Had a Farm (visit friendly cows, ducks, and sheep with Zoe and Tilly!)\n- Twinkle, Twinkle, Little Star (cozy starry bedtime lullaby with Aarav, Pip, and Milo!)\n\nSafe, gentle, toddler-friendly English sing-along fun for preschool and kindergarten learners.",
+    "tags": [
+      "Pip and Milo",
+      "Magi and Ini",
+      "Wheels on the Bus",
+      "Old MacDonald Had a Farm",
+      "Twinkle Twinkle Little Star",
+      "nursery rhymes for kids",
+      "toddler songs",
+      "3D kids animation",
+      "sing along nursery rhymes",
+      "preschool songs"
+    ],
+    "thumbnail_characters": [
+      "Magi",
+      "Ini",
+      "Pip"
+    ],
+    "thumbnail_prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Bright vibrant YouTube thumbnail composition with bold clean contrast: 5-year-old Magi (tallest kid, royal-blue sun-emblem t-shirt and yellow shorts) and tiny 2-year-old toddler sister Ini (reaching Magi's chest, two curly puffs, coral-pink bows, and coral-pink pinafore dress) laughing excitedly in front of a glossy bright yellow school bus on a sunny meadow, while tiny duckling Pip (smaller than a puppy, below Magi's knees) with a sky-blue sailor scarf hops joyfully beside them, golden sparkles and musical notes in the bright blue sky, no small text."
+  }
+}

@@ -1,0 +1,393 @@
+{
+  "project_id": "10_Egg_Surprise_Vehicles",
+  "title": "Egg Surprise! 12 Fun Vehicles for Kids (Fire Truck, JCB, Bus & More) | Pip & Milo",
+  "resolution": "1920x1080",
+  "fps": 30,
+  "generation_mode": "Veo 3.1 - Fast (8s, 1080p Upscaled, 10 credits/clip)",
+  "estimated_total_credits": 230,
+  "audio_file": "Audio_Tracks/10_Egg_Surprise_Vehicles/egg_surprise_vehicles_combined.mp3",
+  "total_duration_sec": 329.8,
+  "clips_dir": "Projects/10_Egg_Surprise_Vehicles/clips",
+  "raw_clips_dir": "Raw_Clips/10_Egg_Surprise_Vehicles",
+  "output_file": "Projects/10_Egg_Surprise_Vehicles/output/10_Egg_Surprise_Vehicles_final.mp4",
+  "character_outfits_locked": {
+    "Teacher": "smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied with a bright lavender scrunchie, wearing a cute pastel lavender crew-neck cotton t-shirt printed with cheerful rainbow stars and little fluffy clouds on the front, medium-wash blue denim jeans, and clean white sneakers",
+    "Magi": "5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers",
+    "Ini": "tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes",
+    "Aarav": "4-year-old boy Aarav (slightly shorter than Magi) with neat short black hair, round blue-framed glasses, wearing a blue-and-white striped cotton hoodie and dark blue pants",
+    "Zoe": "4-year-old girl Zoe (same height as Aarav) with curly dark brown hair and a pastel mint headband, wearing a white t-shirt under mint-green denim shortalls",
+    "Milo": "knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell",
+    "Pip": "tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf",
+    "Barnaby": "waist-high plush brown teddy bear Barnaby wearing a red bow tie"
+  },
+  "prop_scale_lock": {
+    "egg_size": "Every giant glossy surprise egg MUST stand the exact same height as tiny 2-year-old toddler Ini (about waist-high to Teacher).",
+    "hammer": "Teacher holds strictly ONE large oversized chunky rainbow-striped wooden toy hammer big enough to crack an Ini-sized egg (head roughly as wide as a basketball)."
+  },
+  "keyframes": [
+    {
+      "id": "KF_01",
+      "zone": "ZONE 1 — Sunny Rainbow City Road",
+      "file": "Projects/10_Egg_Surprise_Vehicles/keyframes/kf_01_city_road_magi_ini.png",
+      "ingredients": [
+        "Character_Refs/Teacher.png",
+        "Character_Refs/Magi.png",
+        "Character_Refs/Ini.png"
+      ],
+      "used_by_clips": [
+        "CLIP 01",
+        "CLIP 02",
+        "CLIP 03",
+        "CLIP 04",
+        "CLIP 05",
+        "CLIP 06"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, wide 16:9 outdoor shot along a cheerful sunny toy-town city street with pastel buildings, a rainbow crosswalk, rounded green trees, bright blue sky with fluffy white clouds, and a cute rounded pastel-yellow magic conveyor ramp with soft glowing side lights curving in from the left side toward a striped landing mat. Center-left stands smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied with a bright lavender scrunchie, wearing a cute pastel lavender crew-neck cotton t-shirt printed with cheerful rainbow stars and little fluffy clouds on the front, medium-wash blue denim jeans, and clean white sneakers, holding ONE large oversized chunky rainbow-striped wooden toy hammer (big enough to crack a toddler-sized egg) resting cheerfully on her shoulder. On the right stands 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers, smiling beside tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes. The striped landing mat starts EMPTY with no eggs on it yet. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference images. No text, no labels, no watermarks. [KF 01]"
+    },
+    {
+      "id": "KF_02",
+      "zone": "ZONE 2 — Sunny Farm & Dirt Track",
+      "file": "Projects/10_Egg_Surprise_Vehicles/keyframes/kf_02_farm_track_aarav_zoe.png",
+      "ingredients": [
+        "Character_Refs/Teacher.png",
+        "Character_Refs/Aarav.png",
+        "Character_Refs/Zoe.png"
+      ],
+      "used_by_clips": [
+        "CLIP 07",
+        "CLIP 08",
+        "CLIP 09",
+        "CLIP 10",
+        "CLIP 11"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, wide 16:9 outdoor shot on a vibrant sunny farm and dirt track with a cute red barn, wooden fence, golden hay bales, rolling green meadow hills, bright blue sky with fluffy white clouds, and the same cute rounded pastel-yellow magic conveyor ramp with soft glowing side lights curving in from the left side toward a striped landing mat. Center-left stands smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied with a bright lavender scrunchie, wearing a cute pastel lavender crew-neck cotton t-shirt printed with cheerful rainbow stars and little fluffy clouds on the front, medium-wash blue denim jeans, and clean white sneakers, holding ONE large oversized chunky rainbow-striped wooden toy hammer resting cheerfully on her shoulder. On the right stands 4-year-old boy Aarav (slightly shorter than Magi) with neat short black hair, round blue-framed glasses, wearing a blue-and-white striped cotton hoodie and dark blue pants, smiling warmly beside 4-year-old girl Zoe (same height as Aarav) with curly dark brown hair and a pastel mint headband, wearing a white t-shirt under mint-green denim shortalls. The striped landing mat starts EMPTY with no eggs on it yet. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference images. No text, no labels, no watermarks. [KF 02]"
+    },
+    {
+      "id": "KF_03",
+      "zone": "ZONE 3 — Sparkling Harbor & Boardwalk Pier",
+      "file": "Projects/10_Egg_Surprise_Vehicles/keyframes/kf_03_harbor_pier_milo_pip.png",
+      "ingredients": [
+        "Character_Refs/Teacher.png",
+        "Character_Refs/Milo.png",
+        "Character_Refs/Pip.png"
+      ],
+      "used_by_clips": [
+        "CLIP 12",
+        "CLIP 13",
+        "CLIP 14",
+        "CLIP 15",
+        "CLIP 16"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, wide 16:9 outdoor shot on a bright sunny wooden coastal harbor boardwalk pier with gentle sparkling turquoise ocean waves, a tiny sunny toy train track running along the back edge, colorful bunting flags, a cute pastel lighthouse in the distance, and the same cute rounded pastel-yellow magic conveyor ramp with soft glowing side lights curving in from the left side toward a striped landing mat. Center-left stands smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied with a bright lavender scrunchie, wearing a cute pastel lavender crew-neck cotton t-shirt printed with cheerful rainbow stars and little fluffy clouds on the front, medium-wash blue denim jeans, and clean white sneakers, holding ONE large oversized chunky rainbow-striped wooden toy hammer resting cheerfully on her shoulder. On the boardwalk beside her sits knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell, and in front of Milo stands tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf. The striped landing mat starts EMPTY with no eggs on it yet. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference images. No text, no labels, no watermarks. [KF 03]"
+    },
+    {
+      "id": "KF_04",
+      "zone": "ZONE 4 — Cloudtop Sky & Starry Launchpad",
+      "file": "Projects/10_Egg_Surprise_Vehicles/keyframes/kf_04_sky_launchpad_ini_barnaby.png",
+      "ingredients": [
+        "Character_Refs/Teacher.png",
+        "Character_Refs/Ini.png",
+        "Character_Refs/Barnaby.png"
+      ],
+      "used_by_clips": [
+        "CLIP 17",
+        "CLIP 18",
+        "CLIP 19",
+        "CLIP 20",
+        "CLIP 21",
+        "CLIP 22",
+        "CLIP 23"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, dreamy glowing golden-sunset sky blending into soft pastel twilight blue with twinkling golden stars and a pastel rainbow arc, wide 16:9 outdoor shot on a magical rounded cloudtop sky launchpad perched above fluffy pastel clouds with warm fairy lanterns and the same cute rounded pastel-yellow magic conveyor ramp with soft glowing side lights curving in from the left side toward a striped landing mat. Center-left stands smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied with a bright lavender scrunchie, wearing a cute pastel lavender crew-neck cotton t-shirt printed with cheerful rainbow stars and little fluffy clouds on the front, medium-wash blue denim jeans, and clean white sneakers, holding ONE large oversized chunky rainbow-striped wooden toy hammer resting cheerfully on her shoulder. Beside her stands tiny 2-year-old toddler girl Ini with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes, beaming warmly beside waist-high plush brown teddy bear Barnaby wearing a red bow tie. Clean open starry sky space on the far right third. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference images. No text, no labels, no watermarks. [KF 04]"
+    }
+  ],
+  "clips": [
+    {
+      "id": "CLIP 01",
+      "file": "01_000s_city_opening.mp4",
+      "slot_time": "00:00.00 - 00:12.00",
+      "slot_sec": 12.0,
+      "target_duration_sec": 8,
+      "type": "zone_intro",
+      "ingredients": ["Projects/10_Egg_Surprise_Vehicles/keyframes/kf_01_city_road_magi_ini.png"],
+      "narration_cue": "Egg surprise! Egg surprise! Big bright eggs before your eyes! What is inside? Let us see! Tap, tap, crack! One, two, three!",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights. Camera: Low-angle sunny wide establishing shot drifting smoothly forward down the rainbow city road. 0-4 seconds: The rounded pastel-yellow magic conveyor ramp glows playfully as colorful giant glossy surprise eggs (every egg the exact same height as tiny 2-year-old Ini) roll in smoothly in a bouncing line onto the landing mat. Teacher (lavender star-and-cloud printed tee, blue jeans, high ponytail with lavender scrunchie) does a cute surprised gasp with sparkling eyes, resting her ONE large oversized chunky rainbow wooden toy hammer playfully over her shoulder. 4-8 seconds: Humorous moment: the front giant red egg does a funny silly wobble-hop right next to tiny Ini (yellow pinafore dress, yellow bows), making Ini giggle and copy its wobble while Magi (tangerine-orange tee, teal-blue shorts) points excitedly counting 1-2-3 with huge smiles straight into the camera. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No extra limbs, no text, no labels, no watermarks. [CLIP 01]"
+    },
+    {
+      "id": "CLIP 02",
+      "file": "02_012s_zone1_chorus.mp4",
+      "slot_time": "00:12.00 - 00:21.98 (reused 4x across Zone 1)",
+      "slot_sec": 9.98,
+      "target_duration_sec": 8,
+      "type": "chorus_reusable",
+      "ingredients": ["Projects/10_Egg_Surprise_Vehicles/keyframes/kf_01_city_road_magi_ini.png"],
+      "narration_cue": "Egg surprise! Egg surprise! What is inside? Tap, tap, crack! Egg surprise! (Closed-mouth warm smiles ONLY for clean reuse)",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights. Camera: Cheerful centered medium shot with subtle lively bounce. CLOSED-MOUTH WARM SMILES ONLY (NO singing, NO lip-syncing). STRICTLY THREE characters total in the entire frame from left to right — NO duplicates, NO extra kids, and the striped landing mat stays EMPTY (NO eggs on the ground): (1) left-center, Teacher (lavender star-cloud printed tee, blue jeans, lavender scrunchie ponytail) holding her ONE oversized rainbow wooden toy hammer; (2) middle-right, 5-year-old boy Magi (tangerine-orange tee, teal-blue shorts); (3) far right, tiny 2-year-old toddler girl Ini (yellow pinafore dress, yellow bows, reaching only up to Magi's chest). Each character stays in their own spot. 4-beat toddler dance: 0-2s Magi and tiny Ini reach both arms sky-high while Teacher gently taps her toes holding her hammer resting on her shoulder. 2-4s Everyone sways hips joyfully left-right in place. 4-6s Cute gentle shoulder-shimmy and happy nod as Teacher gives a playful winking grin. 6-8s All three pop joyful thumbs-up poses looking straight at the camera with sparkling closed-mouth smiles. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No extra limbs, no text, no letters, no names, no labels, no watermarks. [CLIP 02]"
+    },
+    {
+      "id": "CLIP 03",
+      "file": "03_022s_egg01_red_fire_truck.mp4",
+      "slot_time": "00:21.98 - 00:32.18",
+      "slot_sec": 10.2,
+      "target_duration_sec": 8,
+      "type": "egg_reveal",
+      "ingredients": ["Projects/10_Egg_Surprise_Vehicles/keyframes/kf_01_city_road_magi_ini.png"],
+      "narration_cue": "One big red egg, what can it be? Wee-ooo, wee-ooo! Come and see! Fire truck zooming through the town! Ladder up and rolling down!",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights. Camera: Medium front shot smoothly pushing into a waist-up reveal shot. Only ONE glossy bright red surprise egg is on the landing mat — no extra or leftover eggs. 0-4 seconds: A giant glossy bright red surprise egg (exact same height as tiny 2-year-old Ini) wobbles on the mat. Teacher (lavender star-cloud tee, blue jeans, lavender scrunchie ponytail) lifts her ONE oversized chunky rainbow wooden toy hammer high with BOTH hands, puffs her cheeks in cute playful effort, and swings down twice: first tap bounces the hammer back comically like rubber, making her pull a silly surprised face; second tap cracks it cleanly! 4-8 seconds: Out pops a dazzling glossy crimson-red 3D toy Fire Truck with shiny silver wheels, blinking ruby roof lights, and a bright white ladder that springs straight up and accidentally tickles a puff of confetti sparkles down onto Magi's hair! Magi and Ini burst out laughing cheering toward the camera. Framing waist-up cleanly. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No extra limbs, no text, no labels, no watermarks. [CLIP 03]"
+    },
+    {
+      "id": "CLIP 04",
+      "file": "04_042s_egg02_yellow_school_bus.mp4",
+      "slot_time": "00:41.70 - 00:51.70",
+      "slot_sec": 10.0,
+      "target_duration_sec": 8,
+      "type": "egg_reveal",
+      "ingredients": ["Projects/10_Egg_Surprise_Vehicles/keyframes/kf_01_city_road_magi_ini.png"],
+      "narration_cue": "One bright yellow egg to see! Beep, beep, beep! Come ride with me! School bus wheels go round and round! Picking up kids across the town!",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights. Camera: Diagonal left-to-right tracking shot settling into a joyful medium close-up. Only ONE glossy sunshine-yellow surprise egg is on the landing mat — no extra or leftover eggs. 0-4 seconds: A giant glossy sunshine-yellow surprise egg (exact same height as tiny 2-year-old Ini) rolls cleanly off the pastel-yellow magic conveyor ramp. Teacher (lavender star-cloud tee, blue jeans, lavender scrunchie ponytail) tiptoes playfully winding up her ONE oversized rainbow wooden toy hammer, squints one eye with a cute cheeky grin, and swings down twice to crack the egg! 4-8 seconds: The yellow egg bursts open revealing a vibrant glossy canary-yellow 3D toy School Bus with sparkling blue windows and chunky round wheels. Humorous gag: the bus lets out a cute playful bouncy hop and honk bounce that makes tiny Ini (yellow pinafore) do a matching tiny giggle-hop while Magi (tangerine tee, teal shorts) pretends to steer smiling straight at the camera! Framing waist-up cleanly. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No extra limbs, no text, no labels, no watermarks. [CLIP 04]"
+    },
+    {
+      "id": "CLIP 05",
+      "file": "05_062s_egg03_blue_police_car.mp4",
+      "slot_time": "01:02.10 - 01:11.70",
+      "slot_sec": 9.6,
+      "target_duration_sec": 8,
+      "type": "egg_reveal",
+      "ingredients": ["Projects/10_Egg_Surprise_Vehicles/keyframes/kf_01_city_road_magi_ini.png"],
+      "narration_cue": "One cool blue egg, shining bright! Nee-naw, nee-naw, blue and white! Police car racing fast and free! Keeping everyone safe with glee!",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights. Camera: Slightly high-angle 3/4 view swooping gently down to eye level. Only ONE glossy royal-blue surprise egg is on the landing mat — no extra or leftover eggs. 0-4 seconds: A giant glossy royal-blue surprise egg (exact same height as tiny 2-year-old Ini) glides down the magic conveyor ramp and spins in a cheeky little circle before stopping. Teacher (lavender star-cloud tee, blue jeans, lavender scrunchie ponytail) laughs raising her eyebrows in cute surprise, holds her ONE oversized rainbow wooden toy hammer overhead, and taps the blue egg twice cleanly! 4-8 seconds: Out zooms a gleaming cobalt-blue and crisp-white 3D toy Police Car with bright blinking sapphire-blue roof lights! Funny beat: the Police Car does one playful slow wiggle-turn around the rainbow crosswalk stopping right in front of Magi, making Magi salute comically while tiny Ini salutes backwards with the wrong hand giggling brightly! Framing waist-up cleanly. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No extra limbs, no text, no labels, no watermarks. [CLIP 05]"
+    },
+    {
+      "id": "CLIP 06",
+      "file": "06_082s_egg04_white_ambulance.mp4",
+      "slot_time": "01:21.98 - 01:32.32",
+      "slot_sec": 10.34,
+      "target_duration_sec": 8,
+      "type": "egg_reveal",
+      "note": "Audit face first: check that the pink star sticker stays crisp and doesn't smear onto Magi's nose or cheeks.",
+      "ingredients": ["Projects/10_Egg_Surprise_Vehicles/keyframes/kf_01_city_road_magi_ini.png"],
+      "narration_cue": "One crisp white egg on the go! Wii-oo, wii-oo! Nice and slow! Ambulance rushing to lend a hand! Helping people across the land!",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights. Camera: Right-side medium shot pushing smoothly into a clean centered reveal frame. Only ONE glossy pearl-white surprise egg with bright cherry-red polka dots is on the landing mat — no extra or leftover eggs. 0-4 seconds: A giant glossy pearl-white surprise egg with bright cherry-red polka dots (exact same height as tiny 2-year-old Ini) rolls smoothly down the magic conveyor ramp. Teacher (lavender star-cloud tee, blue jeans, lavender scrunchie ponytail) leans in listening playfully with one hand cupped to her ear, pulls a cute excited face, and swings her ONE oversized rainbow wooden toy hammer twice cleanly to crack it! 4-8 seconds: Out rolls a cheerful glossy pearl-white and cherry-red 3D toy Ambulance with gently flashing ruby beacon lights! Cute funny gag: a floating giant pastel-pink star sticker pops gently out of the egg and sticks playfully right on Magi's nose, making Magi go slightly cross-eyed smiling while Ini and Teacher giggle happily! Framing waist-up cleanly. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No extra limbs, no text, no labels, no watermarks. [CLIP 06]"
+    },
+    {
+      "id": "CLIP 07",
+      "file": "07_092s_zone2_farm_welcome.mp4",
+      "slot_time": "01:32.32 - 01:41.74",
+      "slot_sec": 9.42,
+      "target_duration_sec": 8,
+      "type": "zone_intro",
+      "ingredients": ["Projects/10_Egg_Surprise_Vehicles/keyframes/kf_02_farm_track_aarav_zoe.png"],
+      "narration_cue": "Now we roll out to the farm! Sunny fields so green and warm! More big eggs are waiting here! Tap and crack and give a cheer!",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights. Camera: Gentle slow arc orbit sweeping across the sunny red barn and dirt track. 0-4 seconds: In Zone 2, the sunny farm meadow with golden hay bales and the pastel-yellow magic conveyor ramp, Teacher (lavender star-cloud tee, blue jeans, lavender scrunchie ponytail) welcomes viewers with wide open arms resting her ONE oversized rainbow wooden toy hammer on her shoulder. 4-8 seconds: Humorous moment: a giant green Ini-sized surprise egg rolls down the ramp and bumps gently into a tiny golden hay bundle that bounces right onto 4-year-old Aarav's round blue glasses! Aarav laughs pushing the straw off his head while 4-year-old Zoe (mint headband, mint shortalls) giggles cheering with both hands raised! Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No extra limbs, no text, no labels, no watermarks. [CLIP 07]"
+    },
+    {
+      "id": "CLIP 08",
+      "file": "08_102s_zone2_chorus.mp4",
+      "slot_time": "01:41.74 - 01:51.62 (reused 3x across Zone 2)",
+      "slot_sec": 9.88,
+      "target_duration_sec": 8,
+      "type": "chorus_reusable",
+      "ingredients": ["Projects/10_Egg_Surprise_Vehicles/keyframes/kf_02_farm_track_aarav_zoe.png"],
+      "narration_cue": "Egg surprise! Egg surprise! What is inside? Tap, tap, crack! Egg surprise! (Closed-mouth warm smiles ONLY for clean reuse)",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights. Camera: Energetic wide-medium farm shot with subtle happy rhythm sway. CLOSED-MOUTH WARM SMILES ONLY (NO singing, NO lip-syncing). STRICTLY THREE characters total in the entire frame from left to right — NO duplicate kids, NO cloning, and the striped landing mat stays EMPTY (NO eggs on the ground): (1) center-left, Teacher (lavender star-cloud printed tee, blue jeans, lavender scrunchie ponytail) holding her ONE oversized rainbow wooden toy hammer on her shoulder; (2) middle-right, strictly ONE 4-year-old boy Aarav (round blue glasses, blue-and-white striped hoodie, dark blue pants); (3) far right, strictly ONE 4-year-old girl Zoe (mint headband, mint-green shortalls, white tee). Each character stays clearly in their own spot without crossing paths. 4-beat toddler dance: 0-2s Aarav and Zoe do cheerful gentle stomps in place while Teacher bounces lightly holding her hammer. 2-4s All three sway left-right waving happily. 4-6s Cute gentle arm-pump cheer in place as Teacher gives a bright winking smile. 6-8s Big double thumbs-up straight to the camera with joyful closed-mouth smiles. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No extra limbs, no duplicate people, no text, no letters, no names, no labels, no watermarks. [CLIP 08]"
+    },
+    {
+      "id": "CLIP 09",
+      "file": "09_112s_egg05_green_tractor.mp4",
+      "slot_time": "01:51.62 - 02:02.10",
+      "slot_sec": 10.48,
+      "target_duration_sec": 8,
+      "type": "egg_reveal",
+      "ingredients": ["Projects/10_Egg_Surprise_Vehicles/keyframes/kf_02_farm_track_aarav_zoe.png"],
+      "narration_cue": "One bright green egg in a row! Chug, chug, chug, chug! Nice and slow! Big green tractor on the track! Pulling hay right in the back!",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights. Camera: Low grass-level angle rising smoothly to waist-up reveal framing. Only ONE glossy emerald-green surprise egg is on the landing mat — no extra or leftover eggs. 0-4 seconds: A giant glossy emerald-green surprise egg (waist-high to Teacher, matching 2-year-old Ini's height) rolls down the magic conveyor ramp with a funny heavy thud-bounce. Teacher (lavender star-cloud tee, blue jeans, lavender scrunchie ponytail) wipes her forehead in cute playful drama, lifts her ONE oversized rainbow wooden toy hammer high overhead with both hands, and taps twice cleanly! 4-8 seconds: Out chugs a vibrant emerald-green and sunny-yellow 3D toy Tractor with oversized chunky black tires pulling a cute little wooden hay cart! Funny beat: its tiny chimney coughs out one giant white puffy smoke ring that floats slowly right above Aarav's head like a silly glowing halo! Zoe laughs clapping and Teacher grins warmly straight at the camera. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No extra limbs, no text, no labels, no watermarks. [CLIP 09]"
+    },
+    {
+      "id": "CLIP 10",
+      "file": "10_132s_egg06_orange_dump_truck.mp4",
+      "slot_time": "02:11.74 - 02:21.88",
+      "slot_sec": 10.14,
+      "target_duration_sec": 8,
+      "type": "egg_reveal",
+      "ingredients": ["Projects/10_Egg_Surprise_Vehicles/keyframes/kf_02_farm_track_aarav_zoe.png"],
+      "narration_cue": "One orange egg for you and me! Vroom, roll, roll! Come and see! Dump truck carrying sand and stone! Tips the back and rolls on home!",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights. Camera: Side-to-front 3/4 tracking glide settling at eye level. Only ONE glossy tangerine-orange surprise egg is on the landing mat — no extra or leftover eggs. 0-4 seconds: A giant glossy tangerine-orange surprise egg (exact height matching 2-year-old Ini) rocks wildly back and forth after rolling down the magic conveyor ramp. Teacher (lavender star-cloud tee, blue jeans, lavender scrunchie ponytail) playfully braces her feet like a superhero, gives a cute cheeky grin, and swings her ONE oversized rainbow wooden toy hammer twice cleanly to crack it! 4-8 seconds: Out rumbles a bold vibrant tangerine-orange and sunny-yellow 3D toy Dump Truck with shiny black tires! Hilarious gag: the truck tilts its back bed way up and gently dumps soft colorful pastel foam pebbles right next to Teacher's white sneakers, making Teacher jump playfully back giggling while Aarav and Zoe roar with laughter! Framing waist-up cleanly. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No extra limbs, no text, no labels, no watermarks. [CLIP 10]"
+    },
+    {
+      "id": "CLIP 11",
+      "file": "11_151s_egg07_gold_jcb_digger.mp4",
+      "slot_time": "02:31.42 - 02:42.20",
+      "slot_sec": 10.78,
+      "target_duration_sec": 8,
+      "type": "egg_reveal",
+      "ingredients": ["Projects/10_Egg_Surprise_Vehicles/keyframes/kf_02_farm_track_aarav_zoe.png"],
+      "narration_cue": "One bright gold egg on the ground! Yellow digger scooping dirt! Working hard and doing work! Seven vehicles we found!",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights. Camera: Wide front meadow view pushing smoothly into a crisp waist-up reveal. Only ONE glossy bright gold metallic surprise egg is on the landing mat — no extra or leftover eggs. 0-4 seconds: A gleaming bright gold metallic surprise egg (exact height matching 2-year-old Ini) gleams under the sun on the striped landing mat. Teacher (lavender star-cloud tee, blue jeans, lavender scrunchie ponytail) puts on a cute amazed gasp, lifts her ONE oversized rainbow wooden toy hammer high overhead, and taps the golden egg twice with dazzling golden sparkles! 4-8 seconds: Out rolls a super shiny rich golden-yellow and charcoal-black 3D toy backhoe loader digger (no brand logos or lettering on the vehicle) with big chunky tires and a gleaming front scoop bucket! Funny beat: the digger scoop gently lifts a bright pastel foam star block and sets it carefully right on top of a tiny hay bale like a silly crown while Teacher holds up 7 fingers cheering with Aarav and Zoe! Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No extra limbs, no text, no labels, no watermarks. [CLIP 11]"
+    },
+    {
+      "id": "CLIP 12",
+      "file": "12_162s_zone3_harbor_welcome.mp4",
+      "slot_time": "02:42.20 - 02:56.66",
+      "slot_sec": 14.46,
+      "target_duration_sec": 8,
+      "type": "zone_intro",
+      "ingredients": ["Projects/10_Egg_Surprise_Vehicles/keyframes/kf_03_harbor_pier_milo_pip.png"],
+      "narration_cue": "By the water! Bright and blue! More big eggs are waiting too! Count along and sing with me! Five more rides for us to see!",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights. Camera: Sweeping sunny coastal boardwalk reveal tracking gently toward the smiling trio. 0-4 seconds: Welcome to Zone 3, the sparkling harbor pier with turquoise ocean waves and bunting flags! Teacher (lavender star-cloud tee, blue jeans, lavender scrunchie ponytail) waves brightly holding up five fingers while knee-high spotted puppy Milo (purple bell collar) wags happily and tiny yellow duckling Pip (blue sailor scarf) hops near the glowing magic conveyor ramp. 4-8 seconds: Silly humor: tiny duckling Pip tries to give the giant Ini-sized purple surprise egg a tiny heroic wing-push, bounces gently backward into Milo's fluffy tummy, and both tumble softly laughing while Teacher covers her mouth giggling warmly! Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No extra limbs, no text, no labels, no watermarks. [CLIP 12]"
+    },
+    {
+      "id": "CLIP 13",
+      "file": "13_177s_zone3_chorus.mp4",
+      "slot_time": "02:56.66 - 03:08.62 (reused 3x across Zone 3)",
+      "slot_sec": 11.96,
+      "target_duration_sec": 8,
+      "type": "chorus_reusable",
+      "ingredients": ["Projects/10_Egg_Surprise_Vehicles/keyframes/kf_03_harbor_pier_milo_pip.png"],
+      "narration_cue": "Egg surprise! Egg surprise! What is inside? Tap, tap, crack! Egg surprise! (Closed-mouth warm smiles ONLY for clean reuse)",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights. Camera: Pet-friendly medium-low boardwalk shot with cheerful gentle bounce. CLOSED-MOUTH WARM SMILES ONLY (NO singing, NO lip-syncing). STRICTLY THREE characters total in the entire frame from left to right — NO duplicate puppies, NO cloning, and the striped landing mat stays EMPTY (NO eggs on the ground): (1) center-left, Teacher (lavender star-cloud printed tee, blue jeans, lavender scrunchie ponytail) holding her ONE oversized rainbow wooden toy hammer on her shoulder; (2) front-center on the wooden deck, strictly ONE tiny fluffy yellow duckling Pip (blue sailor scarf, smaller than Milo) who stays clearly visible throughout the entire clip; (3) right side, strictly ONE knee-high spotted tan-and-white puppy Milo (purple bell collar). Each character stays clearly in their own spot. 4-beat dance: 0-2s Teacher sways happily holding her hammer while single puppy Milo bounces his front paws playfully in place. 2-4s Single tiny duckling Pip waddles joyfully left-right flapping his tiny wings. 4-6s Milo wags his tail fast with a happy bounce (do NOT spin or leave his spot) while Teacher gives a playful wink. 6-8s All three look brightly toward the camera with huge warm closed-mouth smiles and happy nods. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No extra limbs, no duplicate animals, no text, no letters, no names, no labels, no watermarks. [CLIP 13]"
+    },
+    {
+      "id": "CLIP 14",
+      "file": "14_189s_egg08_purple_train.mp4",
+      "slot_time": "03:08.62 - 03:19.10",
+      "slot_sec": 10.48,
+      "target_duration_sec": 8,
+      "type": "egg_reveal",
+      "ingredients": ["Projects/10_Egg_Surprise_Vehicles/keyframes/kf_03_harbor_pier_milo_pip.png"],
+      "narration_cue": "One purple egg beside the sea! Choo! Choo! Choo! Come ride with me! Shiny train goes click and clack! Rolling on the sunny track!",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights. Camera: Pet-level low angle tilting smoothly upward along the wooden pier. Only ONE glossy royal-purple surprise egg is on the landing mat — no extra or leftover eggs. 0-4 seconds: A giant glossy royal-purple surprise egg (waist-high to Teacher, matching 2-year-old Ini's height) rolls cleanly down the magic conveyor ramp onto the striped boardwalk mat. Teacher (lavender star-cloud tee, blue jeans, lavender scrunchie ponytail) pulls a cute excited O-mouth face, lifts her ONE oversized rainbow wooden toy hammer high overhead, and taps twice cleanly! 4-8 seconds: Out chugs a vibrant gleaming royal-purple and gold-trimmed 3D toy Train locomotive pulling a sunny little caboose along the pier track! Cute funny gag: its smokestack puffs out one fluffy pink heart-shaped cloud ring that floats gently and gently boops tiny duckling Pip's beak, making Pip sneeze a tiny cute feather wiggle while Milo barks laughing! Framing waist-up cleanly. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No extra limbs, no text, no labels, no watermarks. [CLIP 14]"
+    },
+    {
+      "id": "CLIP 15",
+      "file": "15_211s_egg09_pink_scooter.mp4",
+      "slot_time": "03:31.06 - 03:44.04",
+      "slot_sec": 12.98,
+      "target_duration_sec": 8,
+      "type": "egg_reveal",
+      "ingredients": ["Projects/10_Egg_Surprise_Vehicles/keyframes/kf_03_harbor_pier_milo_pip.png"],
+      "narration_cue": "One pink egg for you and me! Zoom, zoom, zoom! Fast and free! Little scooter on the pier! Rolling left and rolling near!",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights. Camera: Lateral left-to-right tracking glide along the sunny wooden boardwalk. Only ONE glossy bubblegum-pink surprise egg is on the landing mat — no extra or leftover eggs. 0-4 seconds: A giant glossy bubblegum-pink surprise egg (waist-high to Teacher, matching 2-year-old Ini's height) glides briskly down the magic conveyor ramp and stops with a cute bouncy wobble. Teacher (lavender star-cloud tee, blue jeans, lavender scrunchie ponytail) leans in with a playful mischievous smile, raises her ONE oversized rainbow wooden toy hammer high, and gives it two crisp taps! 4-8 seconds: Out zooms a vibrant glossy hot-pink and mint-accented 3D toy Scooter with a sparkling silver bell and cute flower basket! Silly funny gag: the scooter glides past in one playful loop around Milo, making puppy Milo spin around chasing his tail looking comically dizzy with a big goofy grin while Pip claps his wings laughing! Framing waist-up cleanly. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No extra limbs, no text, no labels, no watermarks. [CLIP 15]"
+    },
+    {
+      "id": "CLIP 16",
+      "file": "16_234s_egg10_teal_bicycle.mp4",
+      "slot_time": "03:53.54 - 04:04.10",
+      "slot_sec": 10.56,
+      "target_duration_sec": 8,
+      "type": "egg_reveal",
+      "ingredients": ["Projects/10_Egg_Surprise_Vehicles/keyframes/kf_03_harbor_pier_milo_pip.png"],
+      "narration_cue": "One teal egg beside the tree! Ring, ring, ring! Hear the glee! Bicycle wheels go round and round! Pedaling smoothly through the town!",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights. Camera: Gentle right-to-left boardwalk pan settling into a crisp medium close-up. Only ONE glossy bright teal surprise egg is on the landing mat — no extra or leftover eggs. 0-4 seconds: A giant glossy bright teal surprise egg (waist-high to Teacher, matching 2-year-old Ini's height) rolls smoothly down the magic conveyor ramp onto the harbor pier mat. Teacher (lavender star-cloud tee, blue jeans, lavender scrunchie ponytail) pulls a cute cheeky giggle face, holds her ONE oversized rainbow wooden toy hammer high with both hands, and taps twice cleanly! 4-8 seconds: Out rolls a cheerful glossy turquoise-teal 3D toy Bicycle with bright yellow rims, cute training wheels, and fluttering rainbow handlebar streamers! Funny beat: the bicycle's shiny silver bell rings gently with sparkling sound rings, surprising tiny duckling Pip into a funny little startled wing-pop jump straight onto Milo's soft back! Everyone beams laughing warmly! Framing waist-up cleanly. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No extra limbs, no text, no labels, no watermarks. [CLIP 16]"
+    },
+    {
+      "id": "CLIP 17",
+      "file": "17_244s_zone4_sky_welcome.mp4",
+      "slot_time": "04:04.10 - 04:13.68",
+      "slot_sec": 9.58,
+      "target_duration_sec": 8,
+      "type": "zone_intro",
+      "ingredients": ["Projects/10_Egg_Surprise_Vehicles/keyframes/kf_04_sky_launchpad_ini_barnaby.png"],
+      "narration_cue": "Up into the cloud of sky! Time to watch our vehicles fly! Soft white clouds and starry glow! Two more eggs, let us go!",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, dreamy glowing golden-sunset sky blending into soft pastel twilight blue with twinkling golden stars and a pastel rainbow arc. Camera: Gentle upward crane reveal pushing in toward the glowing cloudtop launchpad. 0-4 seconds: Welcome to Zone 4 above fluffy pastel clouds with warm glowing lanterns! Two giant glowing Ini-sized surprise eggs (one sky blue, one bright silver) wait on the pastel-yellow magic conveyor ramp. Teacher (lavender star-cloud tee, blue jeans, lavender scrunchie ponytail) beams warmly holding up two fingers resting her ONE oversized rainbow wooden toy hammer on her shoulder. 4-8 seconds: Cute funny moment: waist-high plush brown teddy bear Barnaby (red bow tie) tries to grab a tiny drifting pastel cloud puff like cotton candy, watches it float away gently, and shrugs softly with a sweet silly smile while tiny Ini (yellow pinafore dress, yellow bows) giggles hugging his arm! Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No extra limbs, no text, no labels, no watermarks. [CLIP 17]"
+    },
+    {
+      "id": "CLIP 18",
+      "file": "18_254s_zone4_chorus.mp4",
+      "slot_time": "04:13.68 - 04:23.52 (reused 2x across Zone 4)",
+      "slot_sec": 9.84,
+      "target_duration_sec": 8,
+      "type": "chorus_reusable",
+      "ingredients": ["Projects/10_Egg_Surprise_Vehicles/keyframes/kf_04_sky_launchpad_ini_barnaby.png"],
+      "narration_cue": "Egg surprise! Egg surprise! What is inside? Tap, tap, crack! Egg surprise! (Closed-mouth warm smiles ONLY for clean reuse)",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, dreamy glowing golden-sunset sky blending into soft pastel twilight blue with twinkling golden stars and a pastel rainbow arc. Camera: Dreamy centered medium shot with gentle floating rhythm. CLOSED-MOUTH WARM SMILES ONLY (NO singing, NO lip-syncing). 4-beat dance: 0-2s Teacher (lavender star-cloud tee, blue jeans, lavender scrunchie ponytail) sways holding her ONE oversized rainbow wooden toy hammer lightly; Ini (yellow pinafore, yellow bows) and Barnaby (red bow tie) spread airplane-arms happily. 2-4s All three bob softly side to side as the glowing Ini-sized surprise egg bounces gently beside them. 4-6s Cute little happy hop-twirl by Ini while Barnaby gives a gentle plush bow. 6-8s Warm double thumbs-up smiles directly into the camera lens under twinkling golden stars. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No extra limbs, no text, no labels, no watermarks. [CLIP 18]"
+    },
+    {
+      "id": "CLIP 19",
+      "file": "19_264s_egg11_skyblue_airplane.mp4",
+      "slot_time": "04:23.52 - 04:34.10",
+      "slot_sec": 10.58,
+      "target_duration_sec": 8,
+      "type": "egg_reveal",
+      "ingredients": ["Projects/10_Egg_Surprise_Vehicles/keyframes/kf_04_sky_launchpad_ini_barnaby.png"],
+      "narration_cue": "One sky blue egg up so high! Whoosh, whoosh, whoosh, whoosh! Watch it fly! Airplane soaring big and wide! Smooth above the clouds inside!",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, dreamy glowing golden-sunset sky blending into soft pastel twilight blue with twinkling golden stars and a pastel rainbow arc. Camera: Low cloud-deck angle tilting smoothly upward following the soaring plane. Only ONE glossy sky-blue surprise egg is on the landing mat — no extra or leftover eggs. 0-4 seconds: A giant glossy sky-blue surprise egg (exact same height as tiny 2-year-old Ini) glides smoothly down the magic conveyor ramp glistening with cloud sparkles. Teacher (lavender star-cloud tee, blue jeans, lavender scrunchie ponytail) takes a cute dramatic playful wind-up breath and taps it twice cleanly with her ONE oversized rainbow wooden toy hammer! 4-8 seconds: Out zooms a vibrant glossy sky-blue and pearl-white 3D toy Airplane with sunshine-yellow wings doing one smooth swooping loop above the trio! Funny gentle gag: the soft breeze whoosh ruffles plush bear Barnaby's red bow tie sideways and flips it playfully upside down while Barnaby blinks surprised and Ini bursts out giggling spreading her airplane arms! Framing waist-up cleanly. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No extra limbs, no text, no labels, no watermarks. [CLIP 19]"
+    },
+    {
+      "id": "CLIP 20",
+      "file": "20_284s_egg12_silver_helicopter.mp4",
+      "slot_time": "04:43.68 - 04:54.18",
+      "slot_sec": 10.5,
+      "target_duration_sec": 8,
+      "type": "egg_reveal",
+      "ingredients": ["Projects/10_Egg_Surprise_Vehicles/keyframes/kf_04_sky_launchpad_ini_barnaby.png"],
+      "narration_cue": "One bright silver egg to see! Whir, whir, whir, wild and free! Helicopter blades spin round! Rising gently off the ground!",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, dreamy glowing golden-sunset sky blending into soft pastel twilight blue with twinkling golden stars and a pastel rainbow arc. Camera: Hero low-angle slow push-in tracking slightly upward as it lifts off. Only ONE glossy metallic-silver surprise egg is on the landing mat — no extra or leftover eggs. 0-4 seconds: The final giant glossy metallic-silver surprise egg (exact same height as tiny 2-year-old Ini) glows dazzlingly on the striped landing mat. Teacher (lavender star-cloud tee, blue jeans, lavender scrunchie ponytail) beams holding up one finger playfully, winds up her ONE oversized rainbow wooden toy hammer high overhead, and taps twice cleanly in a shower of silver stars! 4-8 seconds: Out rises a sleek vibrant metallic-silver and bright coral-red 3D toy Helicopter whose smooth rounded top blades spin gently lifting it waist-high! Funny adorable gag: the gentle helicopter downdraft softly flutters Ini's sunshine-yellow pigtail bows up and down like tiny helicopter wings, making Ini giggle putting her hands on her head while Teacher and Barnaby laugh warmly! Framing waist-up cleanly. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No extra limbs, no text, no labels, no watermarks. [CLIP 20]"
+    },
+    {
+      "id": "CLIP 21",
+      "file": "21_294s_finale_city_recap.mp4",
+      "slot_time": "04:54.18 - 05:03.68",
+      "slot_sec": 9.5,
+      "target_duration_sec": 8,
+      "type": "finale",
+      "ingredients": ["Projects/10_Egg_Surprise_Vehicles/keyframes/kf_04_sky_launchpad_ini_barnaby.png"],
+      "narration_cue": "Egg surprise! Egg surprise! We found 12 rides right before our eyes! Fire truck, bus, police car too! Ambulance rushing to help you!",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, dreamy glowing golden-sunset sky blending into soft pastel twilight blue with twinkling golden stars and a pastel rainbow arc. Camera: Bright celebratory medium wide shot drifting slowly back. 0-4 seconds: On the sparkling cloudtop launchpad filled with warm fairy lanterns and pastel star confetti, Teacher (lavender star-cloud tee, blue jeans, lavender scrunchie ponytail), tiny 2-year-old Ini (yellow pinafore dress, yellow bows), and waist-high plush bear Barnaby (red bow tie) cheer proudly together waving both arms high! 4-8 seconds: All three do a joyful pretend-driving horn-honk bounce swaying left and right together smiling brightly toward the camera! Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No extra limbs, no text, no labels, no watermarks. [CLIP 21]"
+    },
+    {
+      "id": "CLIP 22",
+      "file": "22_304s_finale_all_worlds_party.mp4",
+      "slot_time": "05:03.68 - 05:16.16",
+      "slot_sec": 12.48,
+      "target_duration_sec": 8,
+      "type": "finale",
+      "ingredients": ["Projects/10_Egg_Surprise_Vehicles/keyframes/kf_04_sky_launchpad_ini_barnaby.png"],
+      "narration_cue": "Tractor, dump truck, digger bright! Train and scooter all in line! Airplane soaring high! Helicopter in the sky!",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, dreamy glowing golden-sunset sky blending into soft pastel twilight blue with twinkling golden stars and a pastel rainbow arc. Camera: Joyful gentle slow side-to-side sway tracking shot under golden confetti rain. 0-4 seconds: Under sparkling golden and pastel star confetti drifting slowly down across the glowing cloudtop launchpad, Teacher (lavender star-cloud tee, blue jeans, lavender scrunchie ponytail), tiny Ini (yellow pinafore, yellow bows), and plush bear Barnaby (red bow tie) dance happily: pretending to scoop like a digger (0-2s), then zooming like a scooter with a silly grin (2-4s). 4-8 seconds: All three spread wide airplane arms swaying smoothly (4-6s) and finish pointing happily upward at the twinkling sky stars laughing together (6-8s)! Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No extra limbs, no text, no labels, no watermarks. [CLIP 22]"
+    },
+    {
+      "id": "CLIP 23",
+      "file": "23_316s_finale_goodbye_wave.mp4",
+      "slot_time": "05:16.16 - 05:29.80",
+      "slot_sec": 13.64,
+      "target_duration_sec": 8,
+      "type": "outro",
+      "ingredients": ["Projects/10_Egg_Surprise_Vehicles/keyframes/kf_04_sky_launchpad_ini_barnaby.png"],
+      "narration_cue": "Egg surprise! Egg surprise! Wave bye-bye with smiles so wide! 12 great rides for everyone! Egg surprise! We had such fun! Bye, bye!",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, dreamy glowing golden-sunset sky blending into soft pastel twilight blue with twinkling golden stars and a pastel rainbow arc. Camera: Serene steady wide pull-back framing the smiling trio cleanly on the left-center with open starry twilight sky on the far right third for the Pip & Milo logo card. 0-4 seconds: On the peaceful glowing cloudtop launchpad, Teacher (lavender star-cloud tee, blue jeans, lavender scrunchie ponytail), tiny 2-year-old Ini (yellow pinafore dress, yellow bows), and waist-high plush bear Barnaby (red bow tie) stand warmly together beaming tenderly toward the camera. 4-8 seconds: All three wave big, slow, warm goodbye waves while tiny floating golden hearts and soft stars drift gently upward around them. Keep the right third of the frame open and uncluttered. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No extra limbs, no text, no labels, no watermarks. [CLIP 23]"
+    }
+  ],
+  "timeline_slots": [
+    { "start": 0.00, "end": 12.00, "clip": "01_000s_city_opening.mp4", "label": "Opening & Conveyor Intro" },
+    { "start": 12.00, "end": 21.98, "clip": "02_012s_zone1_chorus.mp4", "label": "Z1 Chorus 1" },
+    { "start": 21.98, "end": 32.18, "clip": "03_022s_egg01_red_fire_truck.mp4", "label": "Egg 01: Red -> Fire Truck" },
+    { "start": 32.18, "end": 41.70, "clip": "02_012s_zone1_chorus.mp4", "label": "Z1 Chorus 2 (zoom)", "zoom": true },
+    { "start": 41.70, "end": 51.70, "clip": "04_042s_egg02_yellow_school_bus.mp4", "label": "Egg 02: Yellow -> School Bus" },
+    { "start": 51.70, "end": 62.10, "clip": "02_012s_zone1_chorus.mp4", "label": "Z1 Chorus 3 (hflip)", "hflip": true },
+    { "start": 62.10, "end": 71.70, "clip": "05_062s_egg03_blue_police_car.mp4", "label": "Egg 03: Blue -> Police Car" },
+    { "start": 71.70, "end": 81.98, "clip": "02_012s_zone1_chorus.mp4", "label": "Z1 Chorus 4 (zoom+hflip)", "zoom": true, "hflip": true },
+    { "start": 81.98, "end": 92.32, "clip": "06_082s_egg04_white_ambulance.mp4", "label": "Egg 04: White -> Ambulance" },
+    { "start": 92.32, "end": 101.74, "clip": "07_092s_zone2_farm_welcome.mp4", "label": "Zone 2 Farm Welcome" },
+    { "start": 101.74, "end": 111.62, "clip": "08_102s_zone2_chorus.mp4", "label": "Z2 Chorus 1" },
+    { "start": 111.62, "end": 122.10, "clip": "09_112s_egg05_green_tractor.mp4", "label": "Egg 05: Green -> Tractor" },
+    { "start": 122.10, "end": 131.74, "clip": "08_102s_zone2_chorus.mp4", "label": "Z2 Chorus 2 (zoom)", "zoom": true },
+    { "start": 131.74, "end": 141.88, "clip": "10_132s_egg06_orange_dump_truck.mp4", "label": "Egg 06: Orange -> Dump Truck" },
+    { "start": 141.88, "end": 151.42, "clip": "08_102s_zone2_chorus.mp4", "label": "Z2 Chorus 3 (hflip)", "hflip": true },
+    { "start": 151.42, "end": 162.20, "clip": "11_151s_egg07_gold_jcb_digger.mp4", "label": "Egg 07: Gold -> Yellow JCB/Digger" },
+    { "start": 162.20, "end": 176.66, "clip": "12_162s_zone3_harbor_welcome.mp4", "label": "Zone 3 Harbor Welcome" },
+    { "start": 176.66, "end": 188.62, "clip": "13_177s_zone3_chorus.mp4", "label": "Z3 Chorus 1" },
+    { "start": 188.62, "end": 199.10, "clip": "14_189s_egg08_purple_train.mp4", "label": "Egg 08: Purple -> Train" },
+    { "start": 199.10, "end": 211.06, "clip": "13_177s_zone3_chorus.mp4", "label": "Z3 Chorus 2 (zoom)", "zoom": true },
+    { "start": 211.06, "end": 224.04, "clip": "15_211s_egg09_pink_scooter.mp4", "label": "Egg 09: Pink -> Scooter" },
+    { "start": 224.04, "end": 233.54, "clip": "13_177s_zone3_chorus.mp4", "label": "Z3 Chorus 3 (hflip)", "hflip": true },
+    { "start": 233.54, "end": 244.10, "clip": "16_234s_egg10_teal_bicycle.mp4", "label": "Egg 10: Teal -> Bicycle" },
+    { "start": 244.10, "end": 253.68, "clip": "17_244s_zone4_sky_welcome.mp4", "label": "Zone 4 Sky Welcome" },
+    { "start": 253.68, "end": 263.52, "clip": "18_254s_zone4_chorus.mp4", "label": "Z4 Chorus 1" },
+    { "start": 263.52, "end": 274.10, "clip": "19_264s_egg11_skyblue_airplane.mp4", "label": "Egg 11: Sky Blue -> Airplane" },
+    { "start": 274.10, "end": 283.68, "clip": "18_254s_zone4_chorus.mp4", "label": "Z4 Chorus 2 (zoom)", "zoom": true },
+    { "start": 283.68, "end": 294.18, "clip": "20_284s_egg12_silver_helicopter.mp4", "label": "Egg 12: Silver -> Helicopter" },
+    { "start": 294.18, "end": 303.68, "clip": "21_294s_finale_city_recap.mp4", "label": "Finale Recap 1 (City Rides)" },
+    { "start": 303.68, "end": 316.16, "clip": "22_304s_finale_all_worlds_party.mp4", "label": "Finale Recap 2 (All Worlds)" },
+    { "start": 316.16, "end": 329.80, "clip": "23_316s_finale_goodbye_wave.mp4", "label": "Finale Goodbye Wave" }
+  ]
+}

@@ -1,0 +1,3311 @@
+{
+  "audio_file": "Audio_Tracks/10_Egg_Surprise_Vehicles/egg_surprise_vehicles_combined.mp3",
+  "duration_sec": 329.8,
+  "language": "en",
+  "part1_end_sec": 162.2,
+  "crossfade_sec": 0.6,
+  "part2_start_sec": 161.6,
+  "segments": [
+    {
+      "start": 2.22,
+      "end": 9.58,
+      "text": "Egg surprise! Egg surprise! Big bright eggs before your eyes! What is inside? Let us see!",
+      "words": [
+        {
+          "start": 2.22,
+          "end": 2.86,
+          "word": "Egg"
+        },
+        {
+          "start": 2.86,
+          "end": 3.26,
+          "word": "surprise!"
+        },
+        {
+          "start": 3.72,
+          "end": 4.1,
+          "word": "Egg"
+        },
+        {
+          "start": 4.1,
+          "end": 4.54,
+          "word": "surprise!"
+        },
+        {
+          "start": 5.04,
+          "end": 5.3,
+          "word": "Big"
+        },
+        {
+          "start": 5.3,
+          "end": 5.62,
+          "word": "bright"
+        },
+        {
+          "start": 5.62,
+          "end": 6.0,
+          "word": "eggs"
+        },
+        {
+          "start": 6.0,
+          "end": 6.38,
+          "word": "before"
+        },
+        {
+          "start": 6.38,
+          "end": 6.68,
+          "word": "your"
+        },
+        {
+          "start": 6.68,
+          "end": 7.2,
+          "word": "eyes!"
+        },
+        {
+          "start": 7.5,
+          "end": 7.62,
+          "word": "What"
+        },
+        {
+          "start": 7.62,
+          "end": 7.82,
+          "word": "is"
+        },
+        {
+          "start": 7.82,
+          "end": 8.34,
+          "word": "inside?"
+        },
+        {
+          "start": 8.78,
+          "end": 9.0,
+          "word": "Let"
+        },
+        {
+          "start": 9.0,
+          "end": 9.2,
+          "word": "us"
+        },
+        {
+          "start": 9.2,
+          "end": 9.58,
+          "word": "see!"
+        }
+      ]
+    },
+    {
+      "start": 10.02,
+      "end": 20.16,
+      "text": "Tap, tap, crack! One, two, three! Egg surprise! Egg surprise! What is inside? Tap, tap, crack! Egg surprise!",
+      "words": [
+        {
+          "start": 10.02,
+          "end": 10.24,
+          "word": "Tap,"
+        },
+        {
+          "start": 10.56,
+          "end": 10.56,
+          "word": "tap,"
+        },
+        {
+          "start": 10.68,
+          "end": 10.86,
+          "word": "crack!"
+        },
+        {
+          "start": 11.2,
+          "end": 11.36,
+          "word": "One,"
+        },
+        {
+          "start": 11.5,
+          "end": 11.7,
+          "word": "two,"
+        },
+        {
+          "start": 11.8,
+          "end": 12.12,
+          "word": "three!"
+        },
+        {
+          "start": 12.62,
+          "end": 12.84,
+          "word": "Egg"
+        },
+        {
+          "start": 12.84,
+          "end": 13.28,
+          "word": "surprise!"
+        },
+        {
+          "start": 13.86,
+          "end": 14.04,
+          "word": "Egg"
+        },
+        {
+          "start": 14.04,
+          "end": 14.44,
+          "word": "surprise!"
+        },
+        {
+          "start": 15.04,
+          "end": 15.32,
+          "word": "What"
+        },
+        {
+          "start": 15.32,
+          "end": 15.66,
+          "word": "is"
+        },
+        {
+          "start": 15.66,
+          "end": 16.42,
+          "word": "inside?"
+        },
+        {
+          "start": 17.16,
+          "end": 17.78,
+          "word": "Tap,"
+        },
+        {
+          "start": 18.1,
+          "end": 18.3,
+          "word": "tap,"
+        },
+        {
+          "start": 18.48,
+          "end": 18.8,
+          "word": "crack!"
+        },
+        {
+          "start": 19.3,
+          "end": 19.62,
+          "word": "Egg"
+        },
+        {
+          "start": 19.62,
+          "end": 20.16,
+          "word": "surprise!"
+        }
+      ]
+    },
+    {
+      "start": 21.98,
+      "end": 26.72,
+      "text": "One big red egg, what can it be? Wee-hoo, wee-hoo! Come and see!",
+      "words": [
+        {
+          "start": 21.98,
+          "end": 22.62,
+          "word": "One"
+        },
+        {
+          "start": 22.62,
+          "end": 22.88,
+          "word": "big"
+        },
+        {
+          "start": 22.88,
+          "end": 23.12,
+          "word": "red"
+        },
+        {
+          "start": 23.12,
+          "end": 23.4,
+          "word": "egg,"
+        },
+        {
+          "start": 23.52,
+          "end": 23.6,
+          "word": "what"
+        },
+        {
+          "start": 23.6,
+          "end": 23.88,
+          "word": "can"
+        },
+        {
+          "start": 23.88,
+          "end": 24.0,
+          "word": "it"
+        },
+        {
+          "start": 24.0,
+          "end": 24.3,
+          "word": "be?"
+        },
+        {
+          "start": 24.86,
+          "end": 25.2,
+          "word": "Wee"
+        },
+        {
+          "start": 25.2,
+          "end": 25.32,
+          "word": "-hoo,"
+        },
+        {
+          "start": 25.5,
+          "end": 25.7,
+          "word": "wee"
+        },
+        {
+          "start": 25.7,
+          "end": 25.88,
+          "word": "-hoo!"
+        },
+        {
+          "start": 26.06,
+          "end": 26.18,
+          "word": "Come"
+        },
+        {
+          "start": 26.18,
+          "end": 26.42,
+          "word": "and"
+        },
+        {
+          "start": 26.42,
+          "end": 26.72,
+          "word": "see!"
+        }
+      ]
+    },
+    {
+      "start": 26.72,
+      "end": 31.86,
+      "text": "Fire truck zooming through the town! Ladder up and rolling down!",
+      "words": [
+        {
+          "start": 26.72,
+          "end": 27.66,
+          "word": "Fire"
+        },
+        {
+          "start": 27.66,
+          "end": 28.06,
+          "word": "truck"
+        },
+        {
+          "start": 28.06,
+          "end": 28.52,
+          "word": "zooming"
+        },
+        {
+          "start": 28.52,
+          "end": 28.86,
+          "word": "through"
+        },
+        {
+          "start": 28.86,
+          "end": 29.06,
+          "word": "the"
+        },
+        {
+          "start": 29.06,
+          "end": 29.48,
+          "word": "town!"
+        },
+        {
+          "start": 29.6,
+          "end": 30.28,
+          "word": "Ladder"
+        },
+        {
+          "start": 30.28,
+          "end": 30.6,
+          "word": "up"
+        },
+        {
+          "start": 30.6,
+          "end": 30.88,
+          "word": "and"
+        },
+        {
+          "start": 30.88,
+          "end": 31.32,
+          "word": "rolling"
+        },
+        {
+          "start": 31.32,
+          "end": 31.86,
+          "word": "down!"
+        }
+      ]
+    },
+    {
+      "start": 32.18,
+      "end": 39.8,
+      "text": "Egg surprise! Egg surprise! What is inside? Tap, tap, crack! Egg surprise!",
+      "words": [
+        {
+          "start": 32.18,
+          "end": 32.66,
+          "word": "Egg"
+        },
+        {
+          "start": 32.66,
+          "end": 33.12,
+          "word": "surprise!"
+        },
+        {
+          "start": 33.72,
+          "end": 33.88,
+          "word": "Egg"
+        },
+        {
+          "start": 33.88,
+          "end": 34.24,
+          "word": "surprise!"
+        },
+        {
+          "start": 34.8,
+          "end": 35.1,
+          "word": "What"
+        },
+        {
+          "start": 35.1,
+          "end": 35.48,
+          "word": "is"
+        },
+        {
+          "start": 35.48,
+          "end": 36.32,
+          "word": "inside?"
+        },
+        {
+          "start": 37.28,
+          "end": 37.54,
+          "word": "Tap,"
+        },
+        {
+          "start": 37.9,
+          "end": 38.14,
+          "word": "tap,"
+        },
+        {
+          "start": 38.36,
+          "end": 38.54,
+          "word": "crack!"
+        },
+        {
+          "start": 39.04,
+          "end": 39.46,
+          "word": "Egg"
+        },
+        {
+          "start": 39.46,
+          "end": 39.8,
+          "word": "surprise!"
+        }
+      ]
+    },
+    {
+      "start": 41.7,
+      "end": 46.66,
+      "text": "One bright yellow egg to see! Beep, beep, beep! Come ride with me!",
+      "words": [
+        {
+          "start": 41.7,
+          "end": 42.42,
+          "word": "One"
+        },
+        {
+          "start": 42.42,
+          "end": 42.74,
+          "word": "bright"
+        },
+        {
+          "start": 42.74,
+          "end": 43.12,
+          "word": "yellow"
+        },
+        {
+          "start": 43.12,
+          "end": 43.7,
+          "word": "egg"
+        },
+        {
+          "start": 43.7,
+          "end": 43.94,
+          "word": "to"
+        },
+        {
+          "start": 43.94,
+          "end": 44.24,
+          "word": "see!"
+        },
+        {
+          "start": 44.52,
+          "end": 45.04,
+          "word": "Beep,"
+        },
+        {
+          "start": 45.2,
+          "end": 45.2,
+          "word": "beep,"
+        },
+        {
+          "start": 45.34,
+          "end": 45.52,
+          "word": "beep!"
+        },
+        {
+          "start": 45.7,
+          "end": 45.84,
+          "word": "Come"
+        },
+        {
+          "start": 45.84,
+          "end": 46.2,
+          "word": "ride"
+        },
+        {
+          "start": 46.2,
+          "end": 46.46,
+          "word": "with"
+        },
+        {
+          "start": 46.46,
+          "end": 46.66,
+          "word": "me!"
+        }
+      ]
+    },
+    {
+      "start": 47.02,
+      "end": 51.7,
+      "text": "School bus wheels go round and round! Picking up kids across the town!",
+      "words": [
+        {
+          "start": 47.02,
+          "end": 47.42,
+          "word": "School"
+        },
+        {
+          "start": 47.42,
+          "end": 47.64,
+          "word": "bus"
+        },
+        {
+          "start": 47.64,
+          "end": 48.02,
+          "word": "wheels"
+        },
+        {
+          "start": 48.02,
+          "end": 48.32,
+          "word": "go"
+        },
+        {
+          "start": 48.32,
+          "end": 48.72,
+          "word": "round"
+        },
+        {
+          "start": 48.72,
+          "end": 48.9,
+          "word": "and"
+        },
+        {
+          "start": 48.9,
+          "end": 49.26,
+          "word": "round!"
+        },
+        {
+          "start": 49.58,
+          "end": 49.96,
+          "word": "Picking"
+        },
+        {
+          "start": 49.96,
+          "end": 50.16,
+          "word": "up"
+        },
+        {
+          "start": 50.16,
+          "end": 50.52,
+          "word": "kids"
+        },
+        {
+          "start": 50.52,
+          "end": 51.04,
+          "word": "across"
+        },
+        {
+          "start": 51.04,
+          "end": 51.36,
+          "word": "the"
+        },
+        {
+          "start": 51.36,
+          "end": 51.7,
+          "word": "town!"
+        }
+      ]
+    },
+    {
+      "start": 51.7,
+      "end": 59.6,
+      "text": "Egg surprise! Egg surprise! What is inside? Tap, tap, crack! Egg surprise!",
+      "words": [
+        {
+          "start": 51.7,
+          "end": 52.44,
+          "word": "Egg"
+        },
+        {
+          "start": 52.44,
+          "end": 52.92,
+          "word": "surprise!"
+        },
+        {
+          "start": 53.58,
+          "end": 53.66,
+          "word": "Egg"
+        },
+        {
+          "start": 53.66,
+          "end": 54.06,
+          "word": "surprise!"
+        },
+        {
+          "start": 54.6,
+          "end": 54.94,
+          "word": "What"
+        },
+        {
+          "start": 54.94,
+          "end": 55.26,
+          "word": "is"
+        },
+        {
+          "start": 55.26,
+          "end": 56.04,
+          "word": "inside?"
+        },
+        {
+          "start": 56.98,
+          "end": 57.38,
+          "word": "Tap,"
+        },
+        {
+          "start": 57.94,
+          "end": 57.94,
+          "word": "tap,"
+        },
+        {
+          "start": 58.24,
+          "end": 58.54,
+          "word": "crack!"
+        },
+        {
+          "start": 58.9,
+          "end": 59.26,
+          "word": "Egg"
+        },
+        {
+          "start": 59.26,
+          "end": 59.6,
+          "word": "surprise!"
+        }
+      ]
+    },
+    {
+      "start": 62.1,
+      "end": 69.58,
+      "text": "One cool blue egg, shining bright! Nina, Nina, blue and white! Police car racing fast and free!",
+      "words": [
+        {
+          "start": 62.1,
+          "end": 62.86,
+          "word": "One"
+        },
+        {
+          "start": 62.86,
+          "end": 63.16,
+          "word": "cool"
+        },
+        {
+          "start": 63.16,
+          "end": 63.44,
+          "word": "blue"
+        },
+        {
+          "start": 63.44,
+          "end": 63.78,
+          "word": "egg,"
+        },
+        {
+          "start": 63.9,
+          "end": 64.22,
+          "word": "shining"
+        },
+        {
+          "start": 64.22,
+          "end": 64.64,
+          "word": "bright!"
+        },
+        {
+          "start": 64.88,
+          "end": 65.4,
+          "word": "Nina,"
+        },
+        {
+          "start": 65.68,
+          "end": 65.84,
+          "word": "Nina,"
+        },
+        {
+          "start": 66.28,
+          "end": 66.54,
+          "word": "blue"
+        },
+        {
+          "start": 66.54,
+          "end": 66.76,
+          "word": "and"
+        },
+        {
+          "start": 66.76,
+          "end": 67.04,
+          "word": "white!"
+        },
+        {
+          "start": 67.4,
+          "end": 67.78,
+          "word": "Police"
+        },
+        {
+          "start": 67.78,
+          "end": 68.02,
+          "word": "car"
+        },
+        {
+          "start": 68.02,
+          "end": 68.46,
+          "word": "racing"
+        },
+        {
+          "start": 68.46,
+          "end": 68.9,
+          "word": "fast"
+        },
+        {
+          "start": 68.9,
+          "end": 69.24,
+          "word": "and"
+        },
+        {
+          "start": 69.24,
+          "end": 69.58,
+          "word": "free!"
+        }
+      ]
+    },
+    {
+      "start": 69.96,
+      "end": 76.5,
+      "text": "Keeping everyone safe with glee! Egg surprise! Egg surprise! What is inside?",
+      "words": [
+        {
+          "start": 69.96,
+          "end": 70.34,
+          "word": "Keeping"
+        },
+        {
+          "start": 70.34,
+          "end": 70.96,
+          "word": "everyone"
+        },
+        {
+          "start": 70.96,
+          "end": 71.4,
+          "word": "safe"
+        },
+        {
+          "start": 71.4,
+          "end": 71.7,
+          "word": "with"
+        },
+        {
+          "start": 71.7,
+          "end": 72.02,
+          "word": "glee!"
+        },
+        {
+          "start": 72.54,
+          "end": 72.86,
+          "word": "Egg"
+        },
+        {
+          "start": 72.86,
+          "end": 73.34,
+          "word": "surprise!"
+        },
+        {
+          "start": 73.9,
+          "end": 74.06,
+          "word": "Egg"
+        },
+        {
+          "start": 74.06,
+          "end": 74.4,
+          "word": "surprise!"
+        },
+        {
+          "start": 74.9,
+          "end": 75.3,
+          "word": "What"
+        },
+        {
+          "start": 75.3,
+          "end": 75.68,
+          "word": "is"
+        },
+        {
+          "start": 75.68,
+          "end": 76.5,
+          "word": "inside?"
+        }
+      ]
+    },
+    {
+      "start": 76.5,
+      "end": 86.88,
+      "text": "Tap, tap, crack! Egg surprise! One crisp white egg on the go! Woo-hoo-hoo! Nice and slow!",
+      "words": [
+        {
+          "start": 76.5,
+          "end": 77.72,
+          "word": "Tap,"
+        },
+        {
+          "start": 78.04,
+          "end": 78.36,
+          "word": "tap,"
+        },
+        {
+          "start": 78.56,
+          "end": 78.84,
+          "word": "crack!"
+        },
+        {
+          "start": 79.16,
+          "end": 79.66,
+          "word": "Egg"
+        },
+        {
+          "start": 79.66,
+          "end": 79.88,
+          "word": "surprise!"
+        },
+        {
+          "start": 81.98,
+          "end": 82.62,
+          "word": "One"
+        },
+        {
+          "start": 82.62,
+          "end": 82.94,
+          "word": "crisp"
+        },
+        {
+          "start": 82.94,
+          "end": 83.26,
+          "word": "white"
+        },
+        {
+          "start": 83.26,
+          "end": 83.64,
+          "word": "egg"
+        },
+        {
+          "start": 83.64,
+          "end": 83.98,
+          "word": "on"
+        },
+        {
+          "start": 83.98,
+          "end": 84.18,
+          "word": "the"
+        },
+        {
+          "start": 84.18,
+          "end": 84.42,
+          "word": "go!"
+        },
+        {
+          "start": 84.7,
+          "end": 85.12,
+          "word": "Woo"
+        },
+        {
+          "start": 85.12,
+          "end": 85.38,
+          "word": "-hoo"
+        },
+        {
+          "start": 85.38,
+          "end": 85.72,
+          "word": "-hoo!"
+        },
+        {
+          "start": 86.02,
+          "end": 86.22,
+          "word": "Nice"
+        },
+        {
+          "start": 86.22,
+          "end": 86.54,
+          "word": "and"
+        },
+        {
+          "start": 86.54,
+          "end": 86.88,
+          "word": "slow!"
+        }
+      ]
+    },
+    {
+      "start": 87.3,
+      "end": 91.96,
+      "text": "Ambulance rushing to lend a hand! Helping people across the land!",
+      "words": [
+        {
+          "start": 87.3,
+          "end": 87.92,
+          "word": "Ambulance"
+        },
+        {
+          "start": 87.92,
+          "end": 88.24,
+          "word": "rushing"
+        },
+        {
+          "start": 88.24,
+          "end": 88.52,
+          "word": "to"
+        },
+        {
+          "start": 88.52,
+          "end": 88.9,
+          "word": "lend"
+        },
+        {
+          "start": 88.9,
+          "end": 89.12,
+          "word": "a"
+        },
+        {
+          "start": 89.12,
+          "end": 89.54,
+          "word": "hand!"
+        },
+        {
+          "start": 89.68,
+          "end": 90.3,
+          "word": "Helping"
+        },
+        {
+          "start": 90.3,
+          "end": 90.76,
+          "word": "people"
+        },
+        {
+          "start": 90.76,
+          "end": 91.14,
+          "word": "across"
+        },
+        {
+          "start": 91.14,
+          "end": 91.5,
+          "word": "the"
+        },
+        {
+          "start": 91.5,
+          "end": 91.96,
+          "word": "land!"
+        }
+      ]
+    },
+    {
+      "start": 92.32,
+      "end": 96.86,
+      "text": "Now we roll out to the farm! Sunny fields so green and warm!",
+      "words": [
+        {
+          "start": 92.32,
+          "end": 92.62,
+          "word": "Now"
+        },
+        {
+          "start": 92.62,
+          "end": 92.88,
+          "word": "we"
+        },
+        {
+          "start": 92.88,
+          "end": 93.18,
+          "word": "roll"
+        },
+        {
+          "start": 93.18,
+          "end": 93.5,
+          "word": "out"
+        },
+        {
+          "start": 93.5,
+          "end": 93.84,
+          "word": "to"
+        },
+        {
+          "start": 93.84,
+          "end": 94.06,
+          "word": "the"
+        },
+        {
+          "start": 94.06,
+          "end": 94.46,
+          "word": "farm!"
+        },
+        {
+          "start": 94.62,
+          "end": 95.1,
+          "word": "Sunny"
+        },
+        {
+          "start": 95.1,
+          "end": 95.66,
+          "word": "fields"
+        },
+        {
+          "start": 95.66,
+          "end": 95.94,
+          "word": "so"
+        },
+        {
+          "start": 95.94,
+          "end": 96.34,
+          "word": "green"
+        },
+        {
+          "start": 96.34,
+          "end": 96.58,
+          "word": "and"
+        },
+        {
+          "start": 96.58,
+          "end": 96.86,
+          "word": "warm!"
+        }
+      ]
+    },
+    {
+      "start": 97.22,
+      "end": 101.74,
+      "text": "More big eggs are waiting here! Tap and crack and give a cheer!",
+      "words": [
+        {
+          "start": 97.22,
+          "end": 97.54,
+          "word": "More"
+        },
+        {
+          "start": 97.54,
+          "end": 97.82,
+          "word": "big"
+        },
+        {
+          "start": 97.82,
+          "end": 98.22,
+          "word": "eggs"
+        },
+        {
+          "start": 98.22,
+          "end": 98.48,
+          "word": "are"
+        },
+        {
+          "start": 98.48,
+          "end": 98.9,
+          "word": "waiting"
+        },
+        {
+          "start": 98.9,
+          "end": 99.34,
+          "word": "here!"
+        },
+        {
+          "start": 99.66,
+          "end": 99.98,
+          "word": "Tap"
+        },
+        {
+          "start": 99.98,
+          "end": 100.16,
+          "word": "and"
+        },
+        {
+          "start": 100.16,
+          "end": 100.42,
+          "word": "crack"
+        },
+        {
+          "start": 100.42,
+          "end": 100.92,
+          "word": "and"
+        },
+        {
+          "start": 100.92,
+          "end": 101.2,
+          "word": "give"
+        },
+        {
+          "start": 101.2,
+          "end": 101.36,
+          "word": "a"
+        },
+        {
+          "start": 101.36,
+          "end": 101.74,
+          "word": "cheer!"
+        }
+      ]
+    },
+    {
+      "start": 101.74,
+      "end": 109.66,
+      "text": "Egg surprise! Egg surprise! What is inside? Tap, tap, crack! Egg surprise!",
+      "words": [
+        {
+          "start": 101.74,
+          "end": 102.54,
+          "word": "Egg"
+        },
+        {
+          "start": 102.54,
+          "end": 103.02,
+          "word": "surprise!"
+        },
+        {
+          "start": 103.78,
+          "end": 103.78,
+          "word": "Egg"
+        },
+        {
+          "start": 103.78,
+          "end": 104.22,
+          "word": "surprise!"
+        },
+        {
+          "start": 104.7,
+          "end": 105.04,
+          "word": "What"
+        },
+        {
+          "start": 105.04,
+          "end": 105.34,
+          "word": "is"
+        },
+        {
+          "start": 105.34,
+          "end": 106.22,
+          "word": "inside?"
+        },
+        {
+          "start": 107.1,
+          "end": 107.48,
+          "word": "Tap,"
+        },
+        {
+          "start": 107.84,
+          "end": 108.1,
+          "word": "tap,"
+        },
+        {
+          "start": 108.34,
+          "end": 108.56,
+          "word": "crack!"
+        },
+        {
+          "start": 108.96,
+          "end": 109.32,
+          "word": "Egg"
+        },
+        {
+          "start": 109.32,
+          "end": 109.66,
+          "word": "surprise!"
+        }
+      ]
+    },
+    {
+      "start": 111.62,
+      "end": 116.44,
+      "text": "One bright green egg in a row! Shut, chuck, chuck, chuck! Nice and slow!",
+      "words": [
+        {
+          "start": 111.62,
+          "end": 112.34,
+          "word": "One"
+        },
+        {
+          "start": 112.34,
+          "end": 112.68,
+          "word": "bright"
+        },
+        {
+          "start": 112.68,
+          "end": 112.94,
+          "word": "green"
+        },
+        {
+          "start": 112.94,
+          "end": 113.32,
+          "word": "egg"
+        },
+        {
+          "start": 113.32,
+          "end": 113.6,
+          "word": "in"
+        },
+        {
+          "start": 113.6,
+          "end": 113.76,
+          "word": "a"
+        },
+        {
+          "start": 113.76,
+          "end": 114.06,
+          "word": "row!"
+        },
+        {
+          "start": 114.28,
+          "end": 114.82,
+          "word": "Shut,"
+        },
+        {
+          "start": 114.98,
+          "end": 115.12,
+          "word": "chuck,"
+        },
+        {
+          "start": 115.26,
+          "end": 115.42,
+          "word": "chuck,"
+        },
+        {
+          "start": 115.56,
+          "end": 115.68,
+          "word": "chuck!"
+        },
+        {
+          "start": 115.84,
+          "end": 115.94,
+          "word": "Nice"
+        },
+        {
+          "start": 115.94,
+          "end": 116.16,
+          "word": "and"
+        },
+        {
+          "start": 116.16,
+          "end": 116.44,
+          "word": "slow!"
+        }
+      ]
+    },
+    {
+      "start": 116.94,
+      "end": 121.52,
+      "text": "Big green tractor on the track! Pulling hay right in the back!",
+      "words": [
+        {
+          "start": 116.94,
+          "end": 117.28,
+          "word": "Big"
+        },
+        {
+          "start": 117.28,
+          "end": 117.5,
+          "word": "green"
+        },
+        {
+          "start": 117.5,
+          "end": 117.92,
+          "word": "tractor"
+        },
+        {
+          "start": 117.92,
+          "end": 118.46,
+          "word": "on"
+        },
+        {
+          "start": 118.46,
+          "end": 118.62,
+          "word": "the"
+        },
+        {
+          "start": 118.62,
+          "end": 118.98,
+          "word": "track!"
+        },
+        {
+          "start": 119.38,
+          "end": 120.0,
+          "word": "Pulling"
+        },
+        {
+          "start": 120.0,
+          "end": 120.28,
+          "word": "hay"
+        },
+        {
+          "start": 120.28,
+          "end": 120.54,
+          "word": "right"
+        },
+        {
+          "start": 120.54,
+          "end": 120.96,
+          "word": "in"
+        },
+        {
+          "start": 120.96,
+          "end": 121.16,
+          "word": "the"
+        },
+        {
+          "start": 121.16,
+          "end": 121.52,
+          "word": "back!"
+        }
+      ]
+    },
+    {
+      "start": 122.1,
+      "end": 129.6,
+      "text": "Egg surprise! Egg surprise! What is inside? Tap, tap, crack! Egg surprise!",
+      "words": [
+        {
+          "start": 122.1,
+          "end": 122.34,
+          "word": "Egg"
+        },
+        {
+          "start": 122.34,
+          "end": 122.86,
+          "word": "surprise!"
+        },
+        {
+          "start": 123.4,
+          "end": 123.56,
+          "word": "Egg"
+        },
+        {
+          "start": 123.56,
+          "end": 123.92,
+          "word": "surprise!"
+        },
+        {
+          "start": 124.38,
+          "end": 124.76,
+          "word": "What"
+        },
+        {
+          "start": 124.76,
+          "end": 125.18,
+          "word": "is"
+        },
+        {
+          "start": 125.18,
+          "end": 126.04,
+          "word": "inside?"
+        },
+        {
+          "start": 126.64,
+          "end": 127.3,
+          "word": "Tap,"
+        },
+        {
+          "start": 127.66,
+          "end": 127.8,
+          "word": "tap,"
+        },
+        {
+          "start": 128.08,
+          "end": 128.34,
+          "word": "crack!"
+        },
+        {
+          "start": 128.62,
+          "end": 129.16,
+          "word": "Egg"
+        },
+        {
+          "start": 129.16,
+          "end": 129.6,
+          "word": "surprise!"
+        }
+      ]
+    },
+    {
+      "start": 131.74,
+      "end": 136.38,
+      "text": "One orange egg for you and me! V-roll, roll, roll! Come and see!",
+      "words": [
+        {
+          "start": 131.74,
+          "end": 132.16,
+          "word": "One"
+        },
+        {
+          "start": 132.16,
+          "end": 132.46,
+          "word": "orange"
+        },
+        {
+          "start": 132.46,
+          "end": 132.8,
+          "word": "egg"
+        },
+        {
+          "start": 132.8,
+          "end": 133.1,
+          "word": "for"
+        },
+        {
+          "start": 133.1,
+          "end": 133.38,
+          "word": "you"
+        },
+        {
+          "start": 133.38,
+          "end": 133.6,
+          "word": "and"
+        },
+        {
+          "start": 133.6,
+          "end": 133.94,
+          "word": "me!"
+        },
+        {
+          "start": 134.1,
+          "end": 134.62,
+          "word": "V"
+        },
+        {
+          "start": 134.62,
+          "end": 134.9,
+          "word": "-roll,"
+        },
+        {
+          "start": 135.1,
+          "end": 135.24,
+          "word": "roll,"
+        },
+        {
+          "start": 135.36,
+          "end": 135.52,
+          "word": "roll!"
+        },
+        {
+          "start": 135.64,
+          "end": 135.82,
+          "word": "Come"
+        },
+        {
+          "start": 135.82,
+          "end": 136.08,
+          "word": "and"
+        },
+        {
+          "start": 136.08,
+          "end": 136.38,
+          "word": "see!"
+        }
+      ]
+    },
+    {
+      "start": 136.74,
+      "end": 141.46,
+      "text": "Dump truck carrying sand and stone! Tips the back and rolls on home!",
+      "words": [
+        {
+          "start": 136.74,
+          "end": 137.1,
+          "word": "Dump"
+        },
+        {
+          "start": 137.1,
+          "end": 137.38,
+          "word": "truck"
+        },
+        {
+          "start": 137.38,
+          "end": 137.9,
+          "word": "carrying"
+        },
+        {
+          "start": 137.9,
+          "end": 138.36,
+          "word": "sand"
+        },
+        {
+          "start": 138.36,
+          "end": 138.6,
+          "word": "and"
+        },
+        {
+          "start": 138.6,
+          "end": 138.96,
+          "word": "stone!"
+        },
+        {
+          "start": 139.16,
+          "end": 139.54,
+          "word": "Tips"
+        },
+        {
+          "start": 139.54,
+          "end": 139.84,
+          "word": "the"
+        },
+        {
+          "start": 139.84,
+          "end": 140.14,
+          "word": "back"
+        },
+        {
+          "start": 140.14,
+          "end": 140.36,
+          "word": "and"
+        },
+        {
+          "start": 140.36,
+          "end": 140.68,
+          "word": "rolls"
+        },
+        {
+          "start": 140.68,
+          "end": 141.06,
+          "word": "on"
+        },
+        {
+          "start": 141.06,
+          "end": 141.46,
+          "word": "home!"
+        }
+      ]
+    },
+    {
+      "start": 141.88,
+      "end": 149.28,
+      "text": "Egg surprise! Egg surprise! What is inside? Tap, tap, crack! Egg surprise!",
+      "words": [
+        {
+          "start": 141.88,
+          "end": 142.16,
+          "word": "Egg"
+        },
+        {
+          "start": 142.16,
+          "end": 142.64,
+          "word": "surprise!"
+        },
+        {
+          "start": 143.2,
+          "end": 143.36,
+          "word": "Egg"
+        },
+        {
+          "start": 143.36,
+          "end": 143.72,
+          "word": "surprise!"
+        },
+        {
+          "start": 144.3,
+          "end": 144.64,
+          "word": "What"
+        },
+        {
+          "start": 144.64,
+          "end": 144.94,
+          "word": "is"
+        },
+        {
+          "start": 144.94,
+          "end": 145.8,
+          "word": "inside?"
+        },
+        {
+          "start": 146.7,
+          "end": 147.06,
+          "word": "Tap,"
+        },
+        {
+          "start": 147.62,
+          "end": 147.62,
+          "word": "tap,"
+        },
+        {
+          "start": 147.96,
+          "end": 148.26,
+          "word": "crack!"
+        },
+        {
+          "start": 148.6,
+          "end": 148.94,
+          "word": "Egg"
+        },
+        {
+          "start": 148.94,
+          "end": 149.28,
+          "word": "surprise!"
+        }
+      ]
+    },
+    {
+      "start": 151.42,
+      "end": 156.68,
+      "text": "One bright gold egg on the ground! Yellow digger scooping dirt!",
+      "words": [
+        {
+          "start": 151.42,
+          "end": 152.1,
+          "word": "One"
+        },
+        {
+          "start": 152.1,
+          "end": 152.42,
+          "word": "bright"
+        },
+        {
+          "start": 152.42,
+          "end": 152.7,
+          "word": "gold"
+        },
+        {
+          "start": 152.7,
+          "end": 153.06,
+          "word": "egg"
+        },
+        {
+          "start": 153.06,
+          "end": 153.46,
+          "word": "on"
+        },
+        {
+          "start": 153.46,
+          "end": 153.64,
+          "word": "the"
+        },
+        {
+          "start": 153.64,
+          "end": 153.88,
+          "word": "ground!"
+        },
+        {
+          "start": 154.48,
+          "end": 155.1,
+          "word": "Yellow"
+        },
+        {
+          "start": 155.1,
+          "end": 155.8,
+          "word": "digger"
+        },
+        {
+          "start": 155.8,
+          "end": 156.36,
+          "word": "scooping"
+        },
+        {
+          "start": 156.36,
+          "end": 156.68,
+          "word": "dirt!"
+        }
+      ]
+    },
+    {
+      "start": 156.68,
+      "end": 161.94,
+      "text": "Working hard and doing work! Seven vehicles we found!",
+      "words": [
+        {
+          "start": 156.68,
+          "end": 157.62,
+          "word": "Working"
+        },
+        {
+          "start": 157.62,
+          "end": 158.08,
+          "word": "hard"
+        },
+        {
+          "start": 158.08,
+          "end": 158.3,
+          "word": "and"
+        },
+        {
+          "start": 158.3,
+          "end": 158.72,
+          "word": "doing"
+        },
+        {
+          "start": 158.72,
+          "end": 159.3,
+          "word": "work!"
+        },
+        {
+          "start": 159.46,
+          "end": 160.1,
+          "word": "Seven"
+        },
+        {
+          "start": 160.1,
+          "end": 161.02,
+          "word": "vehicles"
+        },
+        {
+          "start": 161.02,
+          "end": 161.5,
+          "word": "we"
+        },
+        {
+          "start": 161.5,
+          "end": 161.94,
+          "word": "found!"
+        }
+      ]
+    },
+    {
+      "start": 163.54,
+      "end": 171.12,
+      "text": "By the water! Bright and blue! More big eggs are waiting too!",
+      "words": [
+        {
+          "start": 163.54,
+          "end": 164.38,
+          "word": "By"
+        },
+        {
+          "start": 164.38,
+          "end": 164.62,
+          "word": "the"
+        },
+        {
+          "start": 164.62,
+          "end": 165.46,
+          "word": "water!"
+        },
+        {
+          "start": 166.2,
+          "end": 166.92,
+          "word": "Bright"
+        },
+        {
+          "start": 166.92,
+          "end": 167.72,
+          "word": "and"
+        },
+        {
+          "start": 167.72,
+          "end": 168.1,
+          "word": "blue!"
+        },
+        {
+          "start": 168.78,
+          "end": 169.36,
+          "word": "More"
+        },
+        {
+          "start": 169.36,
+          "end": 169.66,
+          "word": "big"
+        },
+        {
+          "start": 169.66,
+          "end": 170.04,
+          "word": "eggs"
+        },
+        {
+          "start": 170.04,
+          "end": 170.28,
+          "word": "are"
+        },
+        {
+          "start": 170.28,
+          "end": 170.62,
+          "word": "waiting"
+        },
+        {
+          "start": 170.62,
+          "end": 171.12,
+          "word": "too!"
+        }
+      ]
+    },
+    {
+      "start": 171.78,
+      "end": 176.28,
+      "text": "Count along and sing with me! Five more rides for us to see!",
+      "words": [
+        {
+          "start": 171.78,
+          "end": 172.12,
+          "word": "Count"
+        },
+        {
+          "start": 172.12,
+          "end": 172.44,
+          "word": "along"
+        },
+        {
+          "start": 172.44,
+          "end": 172.74,
+          "word": "and"
+        },
+        {
+          "start": 172.74,
+          "end": 173.06,
+          "word": "sing"
+        },
+        {
+          "start": 173.06,
+          "end": 173.32,
+          "word": "with"
+        },
+        {
+          "start": 173.32,
+          "end": 173.62,
+          "word": "me!"
+        },
+        {
+          "start": 174.08,
+          "end": 174.4,
+          "word": "Five"
+        },
+        {
+          "start": 174.4,
+          "end": 174.66,
+          "word": "more"
+        },
+        {
+          "start": 174.66,
+          "end": 175.04,
+          "word": "rides"
+        },
+        {
+          "start": 175.04,
+          "end": 175.28,
+          "word": "for"
+        },
+        {
+          "start": 175.28,
+          "end": 175.5,
+          "word": "us"
+        },
+        {
+          "start": 175.5,
+          "end": 175.74,
+          "word": "to"
+        },
+        {
+          "start": 175.74,
+          "end": 176.28,
+          "word": "see!"
+        }
+      ]
+    },
+    {
+      "start": 176.66,
+      "end": 184.4,
+      "text": "Egg surprise! Egg surprise! What is inside? Tap, tap, crack! Egg surprise!",
+      "words": [
+        {
+          "start": 176.66,
+          "end": 176.94,
+          "word": "Egg"
+        },
+        {
+          "start": 176.94,
+          "end": 177.36,
+          "word": "surprise!"
+        },
+        {
+          "start": 177.98,
+          "end": 178.14,
+          "word": "Egg"
+        },
+        {
+          "start": 178.14,
+          "end": 178.48,
+          "word": "surprise!"
+        },
+        {
+          "start": 179.12,
+          "end": 179.44,
+          "word": "What"
+        },
+        {
+          "start": 179.44,
+          "end": 180.08,
+          "word": "is"
+        },
+        {
+          "start": 180.08,
+          "end": 180.76,
+          "word": "inside?"
+        },
+        {
+          "start": 181.56,
+          "end": 181.94,
+          "word": "Tap,"
+        },
+        {
+          "start": 182.48,
+          "end": 182.48,
+          "word": "tap,"
+        },
+        {
+          "start": 182.8,
+          "end": 183.1,
+          "word": "crack!"
+        },
+        {
+          "start": 183.64,
+          "end": 183.9,
+          "word": "Egg"
+        },
+        {
+          "start": 183.9,
+          "end": 184.4,
+          "word": "surprise!"
+        }
+      ]
+    },
+    {
+      "start": 188.62,
+      "end": 193.64,
+      "text": "One purple egg beside the sea! Choo! Choo! Choo! Come ride with me!",
+      "words": [
+        {
+          "start": 188.62,
+          "end": 189.32,
+          "word": "One"
+        },
+        {
+          "start": 189.32,
+          "end": 189.64,
+          "word": "purple"
+        },
+        {
+          "start": 189.64,
+          "end": 190.04,
+          "word": "egg"
+        },
+        {
+          "start": 190.04,
+          "end": 190.48,
+          "word": "beside"
+        },
+        {
+          "start": 190.48,
+          "end": 190.88,
+          "word": "the"
+        },
+        {
+          "start": 190.88,
+          "end": 191.12,
+          "word": "sea!"
+        },
+        {
+          "start": 191.3,
+          "end": 191.5,
+          "word": "Choo!"
+        },
+        {
+          "start": 191.66,
+          "end": 192.04,
+          "word": "Choo!"
+        },
+        {
+          "start": 192.26,
+          "end": 192.46,
+          "word": "Choo!"
+        },
+        {
+          "start": 192.6,
+          "end": 192.7,
+          "word": "Come"
+        },
+        {
+          "start": 192.7,
+          "end": 193.12,
+          "word": "ride"
+        },
+        {
+          "start": 193.12,
+          "end": 193.36,
+          "word": "with"
+        },
+        {
+          "start": 193.36,
+          "end": 193.64,
+          "word": "me!"
+        }
+      ]
+    },
+    {
+      "start": 193.98,
+      "end": 198.64,
+      "text": "Shiny train goes click and clack! Rolling on the sunny track!",
+      "words": [
+        {
+          "start": 193.98,
+          "end": 194.46,
+          "word": "Shiny"
+        },
+        {
+          "start": 194.46,
+          "end": 194.8,
+          "word": "train"
+        },
+        {
+          "start": 194.8,
+          "end": 195.14,
+          "word": "goes"
+        },
+        {
+          "start": 195.14,
+          "end": 195.5,
+          "word": "click"
+        },
+        {
+          "start": 195.5,
+          "end": 195.72,
+          "word": "and"
+        },
+        {
+          "start": 195.72,
+          "end": 196.12,
+          "word": "clack!"
+        },
+        {
+          "start": 196.38,
+          "end": 196.96,
+          "word": "Rolling"
+        },
+        {
+          "start": 196.96,
+          "end": 197.46,
+          "word": "on"
+        },
+        {
+          "start": 197.46,
+          "end": 197.68,
+          "word": "the"
+        },
+        {
+          "start": 197.68,
+          "end": 198.1,
+          "word": "sunny"
+        },
+        {
+          "start": 198.1,
+          "end": 198.64,
+          "word": "track!"
+        }
+      ]
+    },
+    {
+      "start": 199.1,
+      "end": 206.9,
+      "text": "Egg surprise! Egg surprise! What is inside? Tap, tap, crack! Egg surprise!",
+      "words": [
+        {
+          "start": 199.1,
+          "end": 199.42,
+          "word": "Egg"
+        },
+        {
+          "start": 199.42,
+          "end": 199.88,
+          "word": "surprise!"
+        },
+        {
+          "start": 200.46,
+          "end": 200.64,
+          "word": "Egg"
+        },
+        {
+          "start": 200.64,
+          "end": 201.06,
+          "word": "surprise!"
+        },
+        {
+          "start": 201.62,
+          "end": 201.96,
+          "word": "What"
+        },
+        {
+          "start": 201.96,
+          "end": 202.54,
+          "word": "is"
+        },
+        {
+          "start": 202.54,
+          "end": 203.18,
+          "word": "inside?"
+        },
+        {
+          "start": 204.0,
+          "end": 204.38,
+          "word": "Tap,"
+        },
+        {
+          "start": 204.58,
+          "end": 204.9,
+          "word": "tap,"
+        },
+        {
+          "start": 205.2,
+          "end": 205.54,
+          "word": "crack!"
+        },
+        {
+          "start": 206.18,
+          "end": 206.36,
+          "word": "Egg"
+        },
+        {
+          "start": 206.36,
+          "end": 206.9,
+          "word": "surprise!"
+        }
+      ]
+    },
+    {
+      "start": 211.06,
+      "end": 216.1,
+      "text": "One pink egg for you and me! Zoom, zoom, zoom! Fast and free!",
+      "words": [
+        {
+          "start": 211.06,
+          "end": 211.82,
+          "word": "One"
+        },
+        {
+          "start": 211.82,
+          "end": 212.12,
+          "word": "pink"
+        },
+        {
+          "start": 212.12,
+          "end": 212.52,
+          "word": "egg"
+        },
+        {
+          "start": 212.52,
+          "end": 212.76,
+          "word": "for"
+        },
+        {
+          "start": 212.76,
+          "end": 213.12,
+          "word": "you"
+        },
+        {
+          "start": 213.12,
+          "end": 213.36,
+          "word": "and"
+        },
+        {
+          "start": 213.36,
+          "end": 213.72,
+          "word": "me!"
+        },
+        {
+          "start": 213.82,
+          "end": 214.34,
+          "word": "Zoom,"
+        },
+        {
+          "start": 214.48,
+          "end": 214.64,
+          "word": "zoom,"
+        },
+        {
+          "start": 214.72,
+          "end": 214.96,
+          "word": "zoom!"
+        },
+        {
+          "start": 215.18,
+          "end": 215.56,
+          "word": "Fast"
+        },
+        {
+          "start": 215.56,
+          "end": 215.84,
+          "word": "and"
+        },
+        {
+          "start": 215.84,
+          "end": 216.1,
+          "word": "free!"
+        }
+      ]
+    },
+    {
+      "start": 216.6,
+      "end": 221.96,
+      "text": "Little scooter on the pier! Rolling left and rolling near!",
+      "words": [
+        {
+          "start": 216.6,
+          "end": 217.04,
+          "word": "Little"
+        },
+        {
+          "start": 217.04,
+          "end": 217.62,
+          "word": "scooter"
+        },
+        {
+          "start": 217.62,
+          "end": 218.14,
+          "word": "on"
+        },
+        {
+          "start": 218.14,
+          "end": 218.32,
+          "word": "the"
+        },
+        {
+          "start": 218.32,
+          "end": 218.7,
+          "word": "pier!"
+        },
+        {
+          "start": 219.02,
+          "end": 219.5,
+          "word": "Rolling"
+        },
+        {
+          "start": 219.5,
+          "end": 219.94,
+          "word": "left"
+        },
+        {
+          "start": 219.94,
+          "end": 220.24,
+          "word": "and"
+        },
+        {
+          "start": 220.24,
+          "end": 220.94,
+          "word": "rolling"
+        },
+        {
+          "start": 220.94,
+          "end": 221.96,
+          "word": "near!"
+        }
+      ]
+    },
+    {
+      "start": 224.04,
+      "end": 231.9,
+      "text": "Egg surprise! Egg surprise! What is inside? Tap, tap, crack! Egg surprise!",
+      "words": [
+        {
+          "start": 224.04,
+          "end": 224.42,
+          "word": "Egg"
+        },
+        {
+          "start": 224.42,
+          "end": 224.86,
+          "word": "surprise!"
+        },
+        {
+          "start": 225.62,
+          "end": 225.62,
+          "word": "Egg"
+        },
+        {
+          "start": 225.62,
+          "end": 226.06,
+          "word": "surprise!"
+        },
+        {
+          "start": 226.6,
+          "end": 226.98,
+          "word": "What"
+        },
+        {
+          "start": 226.98,
+          "end": 227.52,
+          "word": "is"
+        },
+        {
+          "start": 227.52,
+          "end": 228.2,
+          "word": "inside?"
+        },
+        {
+          "start": 229.0,
+          "end": 229.38,
+          "word": "Tap,"
+        },
+        {
+          "start": 229.58,
+          "end": 229.86,
+          "word": "tap,"
+        },
+        {
+          "start": 230.22,
+          "end": 230.56,
+          "word": "crack!"
+        },
+        {
+          "start": 230.92,
+          "end": 231.34,
+          "word": "Egg"
+        },
+        {
+          "start": 231.34,
+          "end": 231.9,
+          "word": "surprise!"
+        }
+      ]
+    },
+    {
+      "start": 233.54,
+      "end": 238.58,
+      "text": "One tail egg beside the tree! Ring, ring, ring! Hear the glee!",
+      "words": [
+        {
+          "start": 233.54,
+          "end": 234.28,
+          "word": "One"
+        },
+        {
+          "start": 234.28,
+          "end": 234.62,
+          "word": "tail"
+        },
+        {
+          "start": 234.62,
+          "end": 235.02,
+          "word": "egg"
+        },
+        {
+          "start": 235.02,
+          "end": 235.4,
+          "word": "beside"
+        },
+        {
+          "start": 235.4,
+          "end": 235.8,
+          "word": "the"
+        },
+        {
+          "start": 235.8,
+          "end": 236.2,
+          "word": "tree!"
+        },
+        {
+          "start": 236.52,
+          "end": 236.8,
+          "word": "Ring,"
+        },
+        {
+          "start": 237.14,
+          "end": 237.14,
+          "word": "ring,"
+        },
+        {
+          "start": 237.22,
+          "end": 237.54,
+          "word": "ring!"
+        },
+        {
+          "start": 237.7,
+          "end": 238.08,
+          "word": "Hear"
+        },
+        {
+          "start": 238.08,
+          "end": 238.28,
+          "word": "the"
+        },
+        {
+          "start": 238.28,
+          "end": 238.58,
+          "word": "glee!"
+        }
+      ]
+    },
+    {
+      "start": 239.02,
+      "end": 243.76,
+      "text": "Bicycle wheels go round and round! Pedaling smoothly through the town!",
+      "words": [
+        {
+          "start": 239.02,
+          "end": 239.46,
+          "word": "Bicycle"
+        },
+        {
+          "start": 239.46,
+          "end": 239.84,
+          "word": "wheels"
+        },
+        {
+          "start": 239.84,
+          "end": 240.22,
+          "word": "go"
+        },
+        {
+          "start": 240.22,
+          "end": 240.64,
+          "word": "round"
+        },
+        {
+          "start": 240.64,
+          "end": 240.78,
+          "word": "and"
+        },
+        {
+          "start": 240.78,
+          "end": 241.2,
+          "word": "round!"
+        },
+        {
+          "start": 241.5,
+          "end": 241.96,
+          "word": "Pedaling"
+        },
+        {
+          "start": 241.96,
+          "end": 242.6,
+          "word": "smoothly"
+        },
+        {
+          "start": 242.6,
+          "end": 243.0,
+          "word": "through"
+        },
+        {
+          "start": 243.0,
+          "end": 243.26,
+          "word": "the"
+        },
+        {
+          "start": 243.26,
+          "end": 243.76,
+          "word": "town!"
+        }
+      ]
+    },
+    {
+      "start": 244.1,
+      "end": 248.62,
+      "text": "Up into the cloud of sky! Time to watch our vehicles fly!",
+      "words": [
+        {
+          "start": 244.1,
+          "end": 244.28,
+          "word": "Up"
+        },
+        {
+          "start": 244.28,
+          "end": 244.74,
+          "word": "into"
+        },
+        {
+          "start": 244.74,
+          "end": 245.16,
+          "word": "the"
+        },
+        {
+          "start": 245.16,
+          "end": 245.56,
+          "word": "cloud"
+        },
+        {
+          "start": 245.56,
+          "end": 245.8,
+          "word": "of"
+        },
+        {
+          "start": 245.8,
+          "end": 246.04,
+          "word": "sky!"
+        },
+        {
+          "start": 246.5,
+          "end": 246.76,
+          "word": "Time"
+        },
+        {
+          "start": 246.76,
+          "end": 247.04,
+          "word": "to"
+        },
+        {
+          "start": 247.04,
+          "end": 247.42,
+          "word": "watch"
+        },
+        {
+          "start": 247.42,
+          "end": 247.72,
+          "word": "our"
+        },
+        {
+          "start": 247.72,
+          "end": 248.12,
+          "word": "vehicles"
+        },
+        {
+          "start": 248.12,
+          "end": 248.62,
+          "word": "fly!"
+        }
+      ]
+    },
+    {
+      "start": 248.98,
+      "end": 253.68,
+      "text": "Soft white clouds and starry glow! Two more eggs, let us go!",
+      "words": [
+        {
+          "start": 248.98,
+          "end": 249.24,
+          "word": "Soft"
+        },
+        {
+          "start": 249.24,
+          "end": 249.54,
+          "word": "white"
+        },
+        {
+          "start": 249.54,
+          "end": 249.94,
+          "word": "clouds"
+        },
+        {
+          "start": 249.94,
+          "end": 250.16,
+          "word": "and"
+        },
+        {
+          "start": 250.16,
+          "end": 250.7,
+          "word": "starry"
+        },
+        {
+          "start": 250.7,
+          "end": 251.04,
+          "word": "glow!"
+        },
+        {
+          "start": 251.44,
+          "end": 251.76,
+          "word": "Two"
+        },
+        {
+          "start": 251.76,
+          "end": 252.08,
+          "word": "more"
+        },
+        {
+          "start": 252.08,
+          "end": 252.5,
+          "word": "eggs,"
+        },
+        {
+          "start": 252.72,
+          "end": 253.04,
+          "word": "let"
+        },
+        {
+          "start": 253.04,
+          "end": 253.24,
+          "word": "us"
+        },
+        {
+          "start": 253.24,
+          "end": 253.68,
+          "word": "go!"
+        }
+      ]
+    },
+    {
+      "start": 253.68,
+      "end": 261.88,
+      "text": "Egg surprise! Egg surprise! What is inside? Tap, tap, crack! Egg surprise!",
+      "words": [
+        {
+          "start": 253.68,
+          "end": 254.42,
+          "word": "Egg"
+        },
+        {
+          "start": 254.42,
+          "end": 254.9,
+          "word": "surprise!"
+        },
+        {
+          "start": 255.52,
+          "end": 255.66,
+          "word": "Egg"
+        },
+        {
+          "start": 255.66,
+          "end": 256.1,
+          "word": "surprise!"
+        },
+        {
+          "start": 256.6,
+          "end": 256.92,
+          "word": "What"
+        },
+        {
+          "start": 256.92,
+          "end": 257.54,
+          "word": "is"
+        },
+        {
+          "start": 257.54,
+          "end": 258.36,
+          "word": "inside?"
+        },
+        {
+          "start": 259.1,
+          "end": 259.36,
+          "word": "Tap,"
+        },
+        {
+          "start": 259.96,
+          "end": 259.96,
+          "word": "tap,"
+        },
+        {
+          "start": 260.24,
+          "end": 260.54,
+          "word": "crack!"
+        },
+        {
+          "start": 260.98,
+          "end": 261.36,
+          "word": "Egg"
+        },
+        {
+          "start": 261.36,
+          "end": 261.88,
+          "word": "surprise!"
+        }
+      ]
+    },
+    {
+      "start": 263.52,
+      "end": 268.58,
+      "text": "One sky blue egg up so high! Hoosh, hoosh, hoosh, hoosh! Watch it fly!",
+      "words": [
+        {
+          "start": 263.52,
+          "end": 264.28,
+          "word": "One"
+        },
+        {
+          "start": 264.28,
+          "end": 264.54,
+          "word": "sky"
+        },
+        {
+          "start": 264.54,
+          "end": 264.9,
+          "word": "blue"
+        },
+        {
+          "start": 264.9,
+          "end": 265.28,
+          "word": "egg"
+        },
+        {
+          "start": 265.28,
+          "end": 265.56,
+          "word": "up"
+        },
+        {
+          "start": 265.56,
+          "end": 265.82,
+          "word": "so"
+        },
+        {
+          "start": 265.82,
+          "end": 266.44,
+          "word": "high!"
+        },
+        {
+          "start": 266.6,
+          "end": 266.86,
+          "word": "Hoosh,"
+        },
+        {
+          "start": 266.92,
+          "end": 267.14,
+          "word": "hoosh,"
+        },
+        {
+          "start": 267.24,
+          "end": 267.52,
+          "word": "hoosh,"
+        },
+        {
+          "start": 267.54,
+          "end": 267.78,
+          "word": "hoosh!"
+        },
+        {
+          "start": 267.9,
+          "end": 268.04,
+          "word": "Watch"
+        },
+        {
+          "start": 268.04,
+          "end": 268.22,
+          "word": "it"
+        },
+        {
+          "start": 268.22,
+          "end": 268.58,
+          "word": "fly!"
+        }
+      ]
+    },
+    {
+      "start": 269.0,
+      "end": 273.7,
+      "text": "Airplane soaring big and wide! Sooth above the clouds inside!",
+      "words": [
+        {
+          "start": 269.0,
+          "end": 269.56,
+          "word": "Airplane"
+        },
+        {
+          "start": 269.56,
+          "end": 270.1,
+          "word": "soaring"
+        },
+        {
+          "start": 270.1,
+          "end": 270.62,
+          "word": "big"
+        },
+        {
+          "start": 270.62,
+          "end": 270.84,
+          "word": "and"
+        },
+        {
+          "start": 270.84,
+          "end": 271.18,
+          "word": "wide!"
+        },
+        {
+          "start": 271.5,
+          "end": 271.92,
+          "word": "Sooth"
+        },
+        {
+          "start": 271.92,
+          "end": 272.24,
+          "word": "above"
+        },
+        {
+          "start": 272.24,
+          "end": 272.56,
+          "word": "the"
+        },
+        {
+          "start": 272.56,
+          "end": 272.94,
+          "word": "clouds"
+        },
+        {
+          "start": 272.94,
+          "end": 273.7,
+          "word": "inside!"
+        }
+      ]
+    },
+    {
+      "start": 274.1,
+      "end": 281.98,
+      "text": "Egg surprise! Egg surprise! What is inside? Tap, tap, crack! Egg surprise!",
+      "words": [
+        {
+          "start": 274.1,
+          "end": 274.48,
+          "word": "Egg"
+        },
+        {
+          "start": 274.48,
+          "end": 274.88,
+          "word": "surprise!"
+        },
+        {
+          "start": 275.46,
+          "end": 275.66,
+          "word": "Egg"
+        },
+        {
+          "start": 275.66,
+          "end": 275.98,
+          "word": "surprise!"
+        },
+        {
+          "start": 276.58,
+          "end": 276.96,
+          "word": "What"
+        },
+        {
+          "start": 276.96,
+          "end": 277.58,
+          "word": "is"
+        },
+        {
+          "start": 277.58,
+          "end": 278.16,
+          "word": "inside?"
+        },
+        {
+          "start": 278.88,
+          "end": 279.4,
+          "word": "Tap,"
+        },
+        {
+          "start": 279.74,
+          "end": 279.88,
+          "word": "tap,"
+        },
+        {
+          "start": 280.26,
+          "end": 280.54,
+          "word": "crack!"
+        },
+        {
+          "start": 280.94,
+          "end": 281.34,
+          "word": "Egg"
+        },
+        {
+          "start": 281.34,
+          "end": 281.98,
+          "word": "surprise!"
+        }
+      ]
+    },
+    {
+      "start": 283.68,
+      "end": 288.64,
+      "text": "One bright silver egg to see! W-ware, hardware, wild and free!",
+      "words": [
+        {
+          "start": 283.68,
+          "end": 284.3,
+          "word": "One"
+        },
+        {
+          "start": 284.3,
+          "end": 284.58,
+          "word": "bright"
+        },
+        {
+          "start": 284.58,
+          "end": 285.06,
+          "word": "silver"
+        },
+        {
+          "start": 285.06,
+          "end": 285.62,
+          "word": "egg"
+        },
+        {
+          "start": 285.62,
+          "end": 285.86,
+          "word": "to"
+        },
+        {
+          "start": 285.86,
+          "end": 286.18,
+          "word": "see!"
+        },
+        {
+          "start": 286.46,
+          "end": 286.8,
+          "word": "W"
+        },
+        {
+          "start": 286.8,
+          "end": 287.14,
+          "word": "-ware,"
+        },
+        {
+          "start": 287.32,
+          "end": 287.5,
+          "word": "hardware,"
+        },
+        {
+          "start": 287.78,
+          "end": 288.16,
+          "word": "wild"
+        },
+        {
+          "start": 288.16,
+          "end": 288.3,
+          "word": "and"
+        },
+        {
+          "start": 288.3,
+          "end": 288.64,
+          "word": "free!"
+        }
+      ]
+    },
+    {
+      "start": 289.34,
+      "end": 293.76,
+      "text": "Helicopter blades spin round! Rising gently off the ground!",
+      "words": [
+        {
+          "start": 289.34,
+          "end": 290.02,
+          "word": "Helicopter"
+        },
+        {
+          "start": 290.02,
+          "end": 290.44,
+          "word": "blades"
+        },
+        {
+          "start": 290.44,
+          "end": 290.86,
+          "word": "spin"
+        },
+        {
+          "start": 290.86,
+          "end": 291.2,
+          "word": "round!"
+        },
+        {
+          "start": 291.54,
+          "end": 291.96,
+          "word": "Rising"
+        },
+        {
+          "start": 291.96,
+          "end": 292.58,
+          "word": "gently"
+        },
+        {
+          "start": 292.58,
+          "end": 293.1,
+          "word": "off"
+        },
+        {
+          "start": 293.1,
+          "end": 293.3,
+          "word": "the"
+        },
+        {
+          "start": 293.3,
+          "end": 293.76,
+          "word": "ground!"
+        }
+      ]
+    },
+    {
+      "start": 294.18,
+      "end": 298.84,
+      "text": "Egg surprise! Egg surprise! We found 12 rides right before our eyes!",
+      "words": [
+        {
+          "start": 294.18,
+          "end": 294.48,
+          "word": "Egg"
+        },
+        {
+          "start": 294.48,
+          "end": 294.86,
+          "word": "surprise!"
+        },
+        {
+          "start": 295.58,
+          "end": 295.7,
+          "word": "Egg"
+        },
+        {
+          "start": 295.7,
+          "end": 296.04,
+          "word": "surprise!"
+        },
+        {
+          "start": 296.38,
+          "end": 296.52,
+          "word": "We"
+        },
+        {
+          "start": 296.52,
+          "end": 296.86,
+          "word": "found"
+        },
+        {
+          "start": 296.86,
+          "end": 297.18,
+          "word": "12"
+        },
+        {
+          "start": 297.18,
+          "end": 297.54,
+          "word": "rides"
+        },
+        {
+          "start": 297.54,
+          "end": 297.74,
+          "word": "right"
+        },
+        {
+          "start": 297.74,
+          "end": 298.04,
+          "word": "before"
+        },
+        {
+          "start": 298.04,
+          "end": 298.44,
+          "word": "our"
+        },
+        {
+          "start": 298.44,
+          "end": 298.84,
+          "word": "eyes!"
+        }
+      ]
+    },
+    {
+      "start": 299.02,
+      "end": 303.68,
+      "text": "Fire truck bus, police car too! Ambulance rushing to help you!",
+      "words": [
+        {
+          "start": 299.02,
+          "end": 299.36,
+          "word": "Fire"
+        },
+        {
+          "start": 299.36,
+          "end": 299.76,
+          "word": "truck"
+        },
+        {
+          "start": 299.76,
+          "end": 300.18,
+          "word": "bus,"
+        },
+        {
+          "start": 300.28,
+          "end": 300.52,
+          "word": "police"
+        },
+        {
+          "start": 300.52,
+          "end": 300.86,
+          "word": "car"
+        },
+        {
+          "start": 300.86,
+          "end": 301.2,
+          "word": "too!"
+        },
+        {
+          "start": 301.72,
+          "end": 302.28,
+          "word": "Ambulance"
+        },
+        {
+          "start": 302.28,
+          "end": 302.74,
+          "word": "rushing"
+        },
+        {
+          "start": 302.74,
+          "end": 303.0,
+          "word": "to"
+        },
+        {
+          "start": 303.0,
+          "end": 303.3,
+          "word": "help"
+        },
+        {
+          "start": 303.3,
+          "end": 303.68,
+          "word": "you!"
+        }
+      ]
+    },
+    {
+      "start": 303.68,
+      "end": 311.32,
+      "text": "Tractor dump truck, bigger bright light! Train and scooter all in line!",
+      "words": [
+        {
+          "start": 303.68,
+          "end": 304.5,
+          "word": "Tractor"
+        },
+        {
+          "start": 304.5,
+          "end": 304.8,
+          "word": "dump"
+        },
+        {
+          "start": 304.8,
+          "end": 305.1,
+          "word": "truck,"
+        },
+        {
+          "start": 305.38,
+          "end": 305.66,
+          "word": "bigger"
+        },
+        {
+          "start": 305.66,
+          "end": 306.12,
+          "word": "bright"
+        },
+        {
+          "start": 306.12,
+          "end": 308.24,
+          "word": "light!"
+        },
+        {
+          "start": 308.78,
+          "end": 309.4,
+          "word": "Train"
+        },
+        {
+          "start": 309.4,
+          "end": 309.68,
+          "word": "and"
+        },
+        {
+          "start": 309.68,
+          "end": 309.9,
+          "word": "scooter"
+        },
+        {
+          "start": 309.9,
+          "end": 310.66,
+          "word": "all"
+        },
+        {
+          "start": 310.66,
+          "end": 310.98,
+          "word": "in"
+        },
+        {
+          "start": 310.98,
+          "end": 311.32,
+          "word": "line!"
+        }
+      ]
+    },
+    {
+      "start": 311.44,
+      "end": 316.16,
+      "text": "Airplane soaring high! Helicopter in the sky!",
+      "words": [
+        {
+          "start": 311.44,
+          "end": 312.14,
+          "word": "Airplane"
+        },
+        {
+          "start": 312.14,
+          "end": 313.26,
+          "word": "soaring"
+        },
+        {
+          "start": 313.26,
+          "end": 313.74,
+          "word": "high!"
+        },
+        {
+          "start": 314.36,
+          "end": 315.06,
+          "word": "Helicopter"
+        },
+        {
+          "start": 315.06,
+          "end": 315.48,
+          "word": "in"
+        },
+        {
+          "start": 315.48,
+          "end": 315.8,
+          "word": "the"
+        },
+        {
+          "start": 315.8,
+          "end": 316.16,
+          "word": "sky!"
+        }
+      ]
+    },
+    {
+      "start": 316.66,
+      "end": 321.36,
+      "text": "Egg surprise! Egg surprise! We buy, buy and smiles so wide!",
+      "words": [
+        {
+          "start": 316.66,
+          "end": 316.9,
+          "word": "Egg"
+        },
+        {
+          "start": 316.9,
+          "end": 317.34,
+          "word": "surprise!"
+        },
+        {
+          "start": 318.12,
+          "end": 318.12,
+          "word": "Egg"
+        },
+        {
+          "start": 318.12,
+          "end": 318.64,
+          "word": "surprise!"
+        },
+        {
+          "start": 319.1,
+          "end": 319.26,
+          "word": "We"
+        },
+        {
+          "start": 319.26,
+          "end": 319.58,
+          "word": "buy,"
+        },
+        {
+          "start": 319.72,
+          "end": 319.86,
+          "word": "buy"
+        },
+        {
+          "start": 319.86,
+          "end": 320.24,
+          "word": "and"
+        },
+        {
+          "start": 320.24,
+          "end": 320.58,
+          "word": "smiles"
+        },
+        {
+          "start": 320.58,
+          "end": 320.92,
+          "word": "so"
+        },
+        {
+          "start": 320.92,
+          "end": 321.36,
+          "word": "wide!"
+        }
+      ]
+    },
+    {
+      "start": 321.54,
+      "end": 328.08,
+      "text": "12 great rides for everyone! Egg surprise! We had such fun! Bye, bye!",
+      "words": [
+        {
+          "start": 321.54,
+          "end": 321.76,
+          "word": "12"
+        },
+        {
+          "start": 321.76,
+          "end": 322.12,
+          "word": "great"
+        },
+        {
+          "start": 322.12,
+          "end": 322.48,
+          "word": "rides"
+        },
+        {
+          "start": 322.48,
+          "end": 322.76,
+          "word": "for"
+        },
+        {
+          "start": 322.76,
+          "end": 323.36,
+          "word": "everyone!"
+        },
+        {
+          "start": 324.12,
+          "end": 324.38,
+          "word": "Egg"
+        },
+        {
+          "start": 324.38,
+          "end": 324.8,
+          "word": "surprise!"
+        },
+        {
+          "start": 325.12,
+          "end": 325.26,
+          "word": "We"
+        },
+        {
+          "start": 325.26,
+          "end": 325.58,
+          "word": "had"
+        },
+        {
+          "start": 325.58,
+          "end": 325.86,
+          "word": "such"
+        },
+        {
+          "start": 325.86,
+          "end": 326.44,
+          "word": "fun!"
+        },
+        {
+          "start": 327.18,
+          "end": 327.62,
+          "word": "Bye,"
+        },
+        {
+          "start": 327.8,
+          "end": 328.08,
+          "word": "bye!"
+        }
+      ]
+    }
+  ]
+}

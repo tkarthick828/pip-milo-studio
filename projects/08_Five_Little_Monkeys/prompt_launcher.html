@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>08_Five_Little_Monkeys — Prompt Launcher</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; margin: 0; padding: 24px; }
+    .container { max-width: 960px; margin: 0 auto; }
+    h1 { color: #fde047; margin-bottom: 4px; }
+    .subtitle { color: #94a3b8; margin-bottom: 24px; }
+    .controls { display: flex; gap: 12px; margin-bottom: 20px; align-items: center; }
+    button { background: #38bdf8; color: #0f172a; border: none; padding: 10px 18px; border-radius: 8px; font-weight: 700; cursor: pointer; }
+    button:hover { background: #7dd3fc; }
+    button.secondary { background: #334155; color: #f8fafc; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 20px; margin-bottom: 16px; }
+    .card.active { border-color: #fde047; box-shadow: 0 0 0 2px rgba(253,224,71,0.25); }
+    .badge { display: inline-block; background: #0284c7; color: #fff; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; margin-right: 8px; }
+    .ingredients { color: #f472b6; font-weight: 600; margin: 8px 0; }
+    pre { background: #0f172a; padding: 14px; border-radius: 8px; white-space: pre-wrap; word-break: break-word; font-size: 14px; line-height: 1.5; color: #e2e8f0; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>08_Five_Little_Monkeys — Prompt Launcher</h1>
+    <p class="subtitle">Sequential 1-tab, 1-clip Google Flow launcher (2 Keyframes, 9 Video Clips, 1 Thumbnail)</p>
+    <div class="controls">
+      <button onclick="copyCurrentAndNext()">Copy Prompt &amp; Next</button>
+      <button class="secondary" onclick="prevItem()">Previous</button>
+      <span id="counter">Loading...</span>
+    </div>
+    <div id="items"></div>
+  </div>
+  <script>
+    const INLINE_PROMPTS = {
+  "project_id": "08_Five_Little_Monkeys_V2",
+  "title": "Five Little Monkeys Jumping on the Bed | Pip & Milo Kids Nursery Rhyme",
+  "audio_file": "D:/PipAndMilo_Factory/Audio_Tracks/08_Five_Little_Monkeys/Five Little Monkeys - No More Monkeys Jumping on the Bed.mp3",
+  "audio_duration_sec": 141.84,
+  "resolution": "1920x1080",
+  "fps": 30,
+  "keyframes": [
+    {
+      "filename": "keyframe_bedroom.png",
+      "aspect_ratio": "16:9",
+      "ingredients": [],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, wide 16:9 shot inside a cozy, bright pastel-colored kids bedroom with a big fluffy quilted bed in the center, giant fluffy rainbow pillow on the floor on the left beside the bed, soft floor rug across the front, colorful stars bunting, wooden toy shelf, and warm sunlit window. Five cute little cartoon monkeys wearing colorful striped pajamas (red, blue, green, yellow, and purple from left to right) stand happily on the bouncy bed with big joyful smiles, ready to jump. No text, no labels, no watermarks."
+    },
+    {
+      "filename": "keyframe_mama_doctor.png",
+      "aspect_ratio": "16:9",
+      "ingredients": [],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, medium 16:9 split-focus shot in a bright pastel hallway corner: on the left, a gentle smiling Mama Monkey wearing a cozy floral apron holds a big pastel-blue toy telephone to her ear; on the right, a friendly cartoon Doctor Monkey wearing a white lab coat, round glasses, and a toy stethoscope waves one finger playfully in a gentle 'no more jumping' gesture. No text, no labels, no watermarks."
+    },
+    {
+      "filename": "keyframe_bed_4.png",
+      "aspect_ratio": "16:9",
+      "ingredients": ["keyframe_bedroom.png"],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, exact same cozy pastel kids bedroom, bed, lighting, and camera angle as reference: four little cartoon monkeys (blue, green, yellow, and purple striped pajamas) stand happily on the bed with the far-left spot empty, while the red-striped pajama monkey sits on the giant fluffy rainbow pillow on the floor below with a big white bandage wrapped around his head and a cute pouting face. No text, no labels, no watermarks."
+    },
+    {
+      "filename": "keyframe_bed_3.png",
+      "aspect_ratio": "16:9",
+      "ingredients": ["keyframe_bedroom.png"],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, exact same cozy pastel kids bedroom, bed, lighting, and camera angle as reference: three little cartoon monkeys (green, yellow, and purple striped pajamas) stand happily on the bed with the left side empty, while the red and blue striped pajama monkeys sit on the soft floor rug below with big white bandages wrapped around their heads. No text, no labels, no watermarks."
+    },
+    {
+      "filename": "keyframe_bed_2.png",
+      "aspect_ratio": "16:9",
+      "ingredients": ["keyframe_bedroom.png"],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, exact same cozy pastel kids bedroom, bed, lighting, and camera angle as reference: two little cartoon monkeys (yellow and purple striped pajamas) stand happily on the bed with the left and center empty, while the red, blue, and green striped pajama monkeys sit on the soft floor rug below with big white bandages wrapped around their heads. No text, no labels, no watermarks."
+    },
+    {
+      "filename": "keyframe_bed_1.png",
+      "aspect_ratio": "16:9",
+      "ingredients": ["keyframe_bedroom.png"],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, exact same cozy pastel kids bedroom, bed, lighting, and camera angle as reference: one little girl cartoon monkey (purple striped pajamas with a cute small bow) stands on the right side of the bed with the rest of the bed empty, while the red, blue, green, and yellow striped pajama monkeys sit on the soft floor rug below with big white bandages wrapped around their heads. No text, no labels, no watermarks."
+    },
+    {
+      "filename": "keyframe_bed_tucked.png",
+      "aspect_ratio": "16:9",
+      "ingredients": ["keyframe_bedroom.png"],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, exact same cozy pastel kids bedroom and camera angle as reference under warm golden bedtime lamp light: all five little cartoon monkeys (red, blue, green, yellow, and purple striped pajamas) are tucked in side by side under the soft rainbow quilt wearing cute white bandages around their heads with big happy sleepy smiles, while gentle Mama Monkey in her floral apron stands beside the bed smiling warmly. No text, no labels, no watermarks."
+    }
+  ],
+  "clips": [
+    {
+      "filename": "clip_01_intro_5_jump.mp4",
+      "type": "bed_group",
+      "ingredients": ["keyframe_bedroom.png"],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, fixed static tripod medium-wide shot inside the cozy pastel kids bedroom: all five cute cartoon monkeys (red, blue, green, yellow, purple striped pajamas) bounce joyfully up and down in place on the bed with big smiles, waving at the camera. No text, no labels, no watermarks. [CLIP 01]"
+    },
+    {
+      "filename": "clip_02_red_fall_bump.mp4",
+      "type": "solo_fall",
+      "ingredients": ["keyframe_bedroom.png"],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, tight medium close-up beside the edge of the bed featuring ONLY ONE cartoon monkey in red-striped pajamas: he falls straight down from above onto the giant fluffy rainbow pillow on the floor, bonks his head softly, a cute little red cartoon bump pops up on his forehead, and he sits rubbing his bumped head and crying big adorable cartoon tears with a pouting face. Only one monkey is visible in the entire shot. No text, no labels, no watermarks. [CLIP 02]"
+    },
+    {
+      "filename": "clip_03_mama_doctor.mp4",
+      "type": "doctor_call",
+      "ingredients": ["keyframe_mama_doctor.png"],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, medium shot: Mama Monkey in her floral apron talks animatedly into the pastel-blue telephone; at 4 seconds, smooth push-in toward the friendly Doctor Monkey in round glasses and white coat who shakes his head gently and wags one finger playfully toward the camera. No text, no labels, no watermarks. [CLIP 03]"
+    },
+    {
+      "filename": "clip_04_bed_4_jump.mp4",
+      "type": "bed_group",
+      "ingredients": ["keyframe_bed_4.png"],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, fixed static tripod medium-wide shot inside the cozy pastel kids bedroom: the four monkeys on the bed (blue, green, yellow, purple) bounce joyfully up and down in place, while the red-striped monkey stays seated on the floor pillow below wearing a big white bandage around his head and rubbing his forehead sadly. No text, no labels, no watermarks. [CLIP 04]"
+    },
+    {
+      "filename": "clip_05_blue_fall_bump.mp4",
+      "type": "solo_fall",
+      "ingredients": ["keyframe_bedroom.png"],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, tight medium close-up beside the bed featuring ONLY ONE cartoon monkey in blue-striped pajamas: he spins downward from above and lands softly on the pastel bedroom floor rug, a cute little red cartoon bump pops up on his forehead, and he sits rubbing his bumped head and crying adorable cartoon tears with a pouting face. Only one monkey is visible in the entire shot. No text, no labels, no watermarks. [CLIP 05]"
+    },
+    {
+      "filename": "clip_06_bed_3_jump.mp4",
+      "type": "bed_group",
+      "ingredients": ["keyframe_bed_3.png"],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, fixed static tripod medium-wide shot inside the cozy pastel kids bedroom: the three monkeys on the bed (green, yellow, purple) bounce joyfully up and down in place, while the red and blue monkeys stay seated on the floor rug below wearing big white bandages wrapped around their heads. No text, no labels, no watermarks. [CLIP 06]"
+    },
+    {
+      "filename": "clip_07_green_fall_bump.mp4",
+      "type": "solo_fall",
+      "ingredients": ["keyframe_bedroom.png"],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, tight medium close-up beside the bed featuring ONLY ONE cartoon monkey in green-striped pajamas: he tumbles downward from above and lands softly on the pastel floor rug, a cute little red cartoon bump pops up on his forehead, and he sits rubbing his bumped head and crying adorable cartoon tears with a pouting face. Only one monkey is visible in the entire shot. No text, no labels, no watermarks. [CLIP 07]"
+    },
+    {
+      "filename": "clip_08_bed_2_jump.mp4",
+      "type": "bed_group",
+      "ingredients": ["keyframe_bed_2.png"],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, fixed static tripod medium-wide shot inside the cozy pastel kids bedroom: the two monkeys on the bed (yellow, purple) bounce joyfully up and down in place, while the red, blue, and green monkeys stay seated on the floor rug below wearing big white bandages wrapped around their heads. No text, no labels, no watermarks. [CLIP 08]"
+    },
+    {
+      "filename": "clip_09_yellow_fall_bump.mp4",
+      "type": "solo_fall",
+      "ingredients": ["keyframe_bedroom.png"],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, tight medium close-up beside the bed featuring ONLY ONE cartoon monkey in yellow-striped pajamas: he tumbles downward from above and lands softly in a cozy pastel blanket on the floor rug, a cute little red cartoon bump pops up on his forehead, and he sits rubbing his bumped head and crying adorable cartoon tears with a pouting face. Only one monkey is visible in the entire shot. No text, no labels, no watermarks. [CLIP 09]"
+    },
+    {
+      "filename": "clip_10_bed_1_jump.mp4",
+      "type": "bed_group",
+      "ingredients": ["keyframe_bed_1.png"],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, fixed static tripod medium-wide shot inside the cozy pastel kids bedroom: the one little girl monkey in purple striped pajamas bounces gently in place on the right side of the bed, while the red, blue, green, and yellow monkeys stay seated on the floor rug below wearing big white bandages wrapped around their heads. No text, no labels, no watermarks. [CLIP 10]"
+    },
+    {
+      "filename": "clip_11_purple_fall_bump.mp4",
+      "type": "solo_fall",
+      "ingredients": ["keyframe_bedroom.png"],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, tight medium close-up beside the bed featuring ONLY ONE little girl cartoon monkey in purple-striped pajamas with a cute small bow: she tumbles downward from above and lands softly on a pastel pillow on the floor rug, a cute little red cartoon bump pops up on her forehead, and she sits rubbing her bumped head and crying adorable cartoon tears with a pouting face. Only one monkey is visible in the entire shot. No text, no labels, no watermarks. [CLIP 11]"
+    },
+    {
+      "filename": "clip_12_tucked_in_bye.mp4",
+      "type": "outro",
+      "ingredients": ["keyframe_bed_tucked.png"],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm golden bedtime lamp light in the cozy pastel kids bedroom: all five little monkeys in colorful striped pajamas wear cute white bandages on their heads and are tucked in side by side under the soft rainbow quilt as gentle Mama Monkey leans down to kiss their foreheads sweetly; at 4 seconds, gentle push-in as Mama Monkey and all five monkeys wave bye-bye warmly toward the camera. No text, no labels, no watermarks. [CLIP 12]"
+    }
+  ]
+};
+
+    let allItems = [];
+    let currentIndex = 0;
+
+    async function loadPrompts() {
+      let data = INLINE_PROMPTS;
+      try {
+        const res = await fetch('./prompts.json');
+        if (res.ok) data = await res.json();
+      } catch (e) {}
+      allItems = [
+        ...data.keyframes.map((k, i) => ({ type: `KEYFRAME ${i+1}`, ...k })),
+        ...data.clips.map((c, i) => ({ type: `CLIP ${i+1}`, ...c })),
+        ...(data.thumbnail ? [{ type: 'THUMBNAIL', ...data.thumbnail }] : [])
+      ];
+      render();
+    }
+
+    function render() {
+      document.getElementById('counter').textContent = `Item ${currentIndex + 1} of ${allItems.length}`;
+      const container = document.getElementById('items');
+      container.innerHTML = allItems.map((item, idx) => `
+        <div class="card ${idx === currentIndex ? 'active' : ''}" onclick="currentIndex=${idx};render();">
+          <div><span class="badge">${item.type}</span><strong>${item.filename}</strong></div>
+          <div class="ingredients">Ingredients: ${item.ingredients && item.ingredients.length ? item.ingredients.join(', ') : 'None (Text-to-Image)'}</div>
+          <pre>${item.prompt}</pre>
+          <button onclick="event.stopPropagation();navigator.clipboard.writeText(allItems[${idx}].prompt);">Copy Only</button>
+        </div>
+      `).join('');
+    }
+
+    function copyCurrentAndNext() {
+      if (!allItems.length) return;
+      navigator.clipboard.writeText(allItems[currentIndex].prompt);
+      if (currentIndex < allItems.length - 1) currentIndex++;
+      render();
+    }
+
+    function prevItem() {
+      if (currentIndex > 0) currentIndex--;
+      render();
+    }
+
+    loadPrompts();
+  </script>
+</body>
+</html>

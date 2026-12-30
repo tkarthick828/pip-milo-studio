@@ -1,0 +1,131 @@
+{
+  "project_id": "05_Egg_Surprise",
+  "title": "Classroom Egg Surprise! Wild Animals Pop Out | Pip & Milo",
+  "theme": "School Classroom Egg Surprise - Real Wild Animals",
+  "resolution": "1920x1080",
+  "fps": 30,
+  "intro": {
+    "video_path": "Brand_Assets/Channel_Intro_Bumper_Clean.mp4",
+    "audio_path": "Brand_Assets/Intro_Jingle.mp3"
+  },
+  "outro": {
+    "video_path": "Brand_Assets/Outro_01_Milo_Clean.mp4",
+    "audio_path": "Brand_Assets/Outro_Goodbye_Jingle.mp3"
+  },
+  "environment_lock": "bright sunny preschool classroom with pastel mint-green walls, a wooden chalkboard at the back, a colorful alphabet banner, wooden cubbies, and a soft rainbow circle rug on a light oak wood floor",
+  "teacher_anchor": "warm smiling preschool teacher in her 30s with a neat brown hair bun, round glasses, a pastel yellow cardigan over a teal dress, and brown flats, standing taller than all the kids",
+  "segments": [
+    {
+      "id": "egg_surprise_main",
+      "title": "Classroom Egg Surprise - Animals",
+      "audio_path": "Audio_Tracks/05_Egg_Surprise/egg_surprise_master.mp3",
+      "srt_path": "Projects/05_Egg_Surprise/egg_surprise_master.srt",
+      "suno_prompt": "Upbeat 108 BPM toddler-friendly kids jingle, bouncy xylophone, ukulele, crisp handclaps, playful 'tap tap crack!' wooden percussion hooks, cheerful female lead and kids chorus chanting 'Egg Surprise! Egg Surprise! What is inside? Tap, tap, crack! Egg Surprise!'",
+      "clips": [
+        {
+          "filename": "01_school_arrival.mp4",
+          "is_chorus": false,
+          "ingredients": ["Magi.png", "Ini.png", "Aarav.png"],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. No text, no labels, no watermarks. Wide shot inside a bright sunny preschool classroom with pastel mint-green walls, a wooden chalkboard at the back, a colorful alphabet banner, wooden cubbies, and a soft rainbow circle rug on a light oak wood floor. 5-year-old Magi (tallest kid, blue sun shirt, yellow shorts), slightly shorter 4-year-old Aarav (round blue glasses, sky-blue striped hoodie), and tiny 2-year-old toddler Ini (reaching Magi's chest, coral-pink bows, coral-pink pinafore dress) walk happily into the classroom waving hello."
+        },
+        {
+          "filename": "02_teacher_intro.mp4",
+          "is_chorus": true,
+          "ingredients": ["Teacher.png", "Magi.png", "Ini.png"],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. No text, no labels, no watermarks. Inside the bright sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug on light oak wood floor. A warm smiling preschool teacher (brown bun, round glasses, pastel yellow cardigan over teal dress, tallest) holds a cute colorful toy hammer next to a basket of giant polka-dot surprise eggs. 5-year-old Magi (blue sun shirt, yellow shorts) and tiny toddler Ini (reaching Magi's chest, coral-pink bows, coral-pink dress) clap excitedly."
+        },
+        {
+          "filename": "03_egg_01_lion.mp4",
+          "is_chorus": false,
+          "ingredients": ["Teacher.png", "Magi.png", "Ini.png"],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. No text, no labels, no watermarks. Inside the bright sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug. The teacher (brown bun, glasses, pastel yellow cardigan over teal dress) taps a giant golden-yellow surprise egg with her toy hammer; it cracks open and a photorealistic, cute real-life Lion cub with real golden fur pops out roaring playfully. Magi (blue sun shirt, yellow shorts) and tiny toddler Ini (reaching Magi's chest, coral-pink bows, coral-pink dress) jump and cheer."
+        },
+        {
+          "filename": "04_egg_02_elephant.mp4",
+          "is_chorus": false,
+          "ingredients": ["Teacher.png", "Aarav.png", "Zoe.png"],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. No text, no labels, no watermarks. Inside the bright sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug. The teacher (brown bun, glasses, pastel yellow cardigan over teal dress) taps a giant sky-blue surprise egg with her toy hammer; it cracks open and a photorealistic, cute real-life baby Elephant with real wrinkled gray skin and flapping ears pops out. 4-year-olds Aarav (round blue glasses, sky-blue striped hoodie) and Zoe (brown bob, mint headband, mint shortalls) cheer happily."
+        },
+        {
+          "filename": "05_egg_03_monkey.mp4",
+          "is_chorus": false,
+          "ingredients": ["Teacher.png", "Milo.png", "Pip.png"],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. No text, no labels, no watermarks. Inside the bright sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug. The teacher (brown bun, glasses, pastel yellow cardigan over teal dress) taps a giant orange surprise egg with her toy hammer; it cracks open and a photorealistic, cute real-life baby Monkey with real brown fur pops out waving. Knee-high spotted puppy Milo (purple bell collar) and tiny duckling Pip (smaller than Milo, sky-blue sailor scarf) bounce excitedly."
+        },
+        {
+          "filename": "06_egg_04_giraffe.mp4",
+          "is_chorus": false,
+          "ingredients": ["Teacher.png", "Magi.png", "Zoe.png"],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. No text, no labels, no watermarks. Inside the bright sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug. The teacher (brown bun, glasses, pastel yellow cardigan over teal dress) taps a giant spotty-yellow surprise egg with her toy hammer; it cracks open and a photorealistic, cute real-life baby Giraffe with real spotted fur and long neck pops out. Magi (blue sun shirt, yellow shorts) and slightly shorter Zoe (brown bob, mint headband, mint shortalls) point up and cheer."
+        },
+        {
+          "filename": "07_egg_05_penguin.mp4",
+          "is_chorus": false,
+          "ingredients": ["Teacher.png", "Ini.png", "Pip.png"],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. No text, no labels, no watermarks. Inside the bright sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug. The teacher (brown bun, glasses, pastel yellow cardigan over teal dress) taps a giant icy-white surprise egg with her toy hammer; it cracks open and a photorealistic, cute real-life baby Penguin with real black-and-white feathers pops out waddling. Tiny toddler Ini (coral-pink bows, coral-pink dress) and tiny duckling Pip (sky-blue sailor scarf) waddle and cheer."
+        },
+        {
+          "filename": "08_egg_06_tiger.mp4",
+          "is_chorus": false,
+          "ingredients": ["Teacher.png", "Magi.png", "Aarav.png"],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. No text, no labels, no watermarks. Inside the bright sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug. The teacher (brown bun, glasses, pastel yellow cardigan over teal dress) taps a giant striped-orange surprise egg with her toy hammer; it cracks open and a photorealistic, cute real-life Tiger cub with real orange-and-black striped fur pops out. Magi (blue sun shirt, yellow shorts) and slightly shorter Aarav (round blue glasses, sky-blue striped hoodie) cheer with raised hands."
+        },
+        {
+          "filename": "09_egg_07_zebra.mp4",
+          "is_chorus": false,
+          "ingredients": ["Teacher.png", "Zoe.png", "Barnaby.png"],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. No text, no labels, no watermarks. Inside the bright sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug. The teacher (brown bun, glasses, pastel yellow cardigan over teal dress) taps a giant black-and-white striped surprise egg with her toy hammer; it cracks open and a photorealistic, cute real-life baby Zebra with real striped fur pops out. Zoe (brown bob, mint headband, mint shortalls) and waist-high honey-brown teddy bear Barnaby (red bow tie) clap happily."
+        },
+        {
+          "filename": "10_egg_08_hippo.mp4",
+          "is_chorus": false,
+          "ingredients": ["Teacher.png", "Ini.png", "Milo.png"],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. No text, no labels, no watermarks. Inside the bright sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug. The teacher (brown bun, glasses, pastel yellow cardigan over teal dress) taps a giant purple surprise egg with her toy hammer; it cracks open and a photorealistic, cute real-life baby Hippo with real smooth gray skin pops out yawning cutely. Tiny toddler Ini (coral-pink bows, coral-pink dress) and knee-high spotted puppy Milo (purple bell collar) giggle and cheer."
+        },
+        {
+          "filename": "11_egg_09_crocodile.mp4",
+          "is_chorus": false,
+          "ingredients": ["Teacher.png", "Magi.png", "Aarav.png"],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. No text, no labels, no watermarks. Inside the bright sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug. The teacher (brown bun, glasses, pastel yellow cardigan over teal dress) taps a giant bright-green surprise egg with her toy hammer; it cracks open and a photorealistic, cute friendly real-life baby Crocodile with real green scaly skin pops out smiling. Magi (blue sun shirt, yellow shorts) and slightly shorter Aarav (round blue glasses, sky-blue striped hoodie) cheer."
+        },
+        {
+          "filename": "12_egg_10_python.mp4",
+          "is_chorus": false,
+          "ingredients": ["Teacher.png", "Zoe.png", "Ini.png"],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. No text, no labels, no watermarks. Inside the bright sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug. The teacher (brown bun, glasses, pastel yellow cardigan over teal dress) taps a giant lime-green surprise egg with her toy hammer; it cracks open and a photorealistic, cute friendly real-life baby Python snake with real patterned scales pops out curling playfully. Zoe (mint headband, mint shortalls) and tiny toddler Ini (coral-pink bows, coral-pink dress) watch in amazement and cheer."
+        },
+        {
+          "filename": "13_egg_11_deer.mp4",
+          "is_chorus": false,
+          "ingredients": ["Teacher.png", "Ini.png", "Barnaby.png"],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. No text, no labels, no watermarks. Inside the bright sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug. The teacher (brown bun, glasses, pastel yellow cardigan over teal dress) taps a giant pastel-pink surprise egg with her toy hammer; it cracks open and a photorealistic, cute real-life baby Deer fawn with real spotted brown fur pops out. Tiny toddler Ini (coral-pink bows, coral-pink dress) and waist-high teddy bear Barnaby (red bow tie) cheer softly."
+        },
+        {
+          "filename": "14_egg_12_bear.mp4",
+          "is_chorus": false,
+          "ingredients": ["Teacher.png", "Magi.png", "Barnaby.png"],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. No text, no labels, no watermarks. Inside the bright sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug. The teacher (brown bun, glasses, pastel yellow cardigan over teal dress) taps a giant warm-brown surprise egg with her toy hammer; it cracks open and a photorealistic, cute real-life baby Brown Bear cub with real fluffy fur pops out waving. Magi (blue sun shirt, yellow shorts) and waist-high teddy bear Barnaby (red bow tie) cheer together."
+        },
+        {
+          "filename": "15_egg_13_chimpanzee.mp4",
+          "is_chorus": false,
+          "ingredients": ["Teacher.png", "Aarav.png", "Milo.png"],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. No text, no labels, no watermarks. Inside the bright sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug. The teacher (brown bun, glasses, pastel yellow cardigan over teal dress) taps a giant red surprise egg with her toy hammer; it cracks open and a photorealistic, cute real-life baby Chimpanzee with real dark fur pops out clapping. Aarav (round blue glasses, sky-blue striped hoodie) and knee-high puppy Milo (purple bell collar) cheer."
+        },
+        {
+          "filename": "16_classroom_finale.mp4",
+          "is_chorus": true,
+          "ingredients": ["Teacher.png", "Magi.png", "Ini.png"],
+          "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. No text, no labels, no watermarks. Inside the bright sunny preschool classroom with pastel mint-green walls, wooden chalkboard, alphabet banner, and rainbow circle rug. The teacher (brown bun, glasses, pastel yellow cardigan over teal dress), 5-year-old Magi (blue sun shirt, yellow shorts), and tiny toddler Ini (reaching Magi's chest, coral-pink bows, coral-pink dress) dance and clap together as colorful confetti and stars float around them."
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Classroom Egg Surprise! 13 Wild Animals Pop Out | Pip & Milo Kids Learning Video",
+    "description": "Join Magi, Ini, Aarav, Zoe, Milo, Pip, Barnaby, and their Teacher in the Pip & Milo classroom for a fun Egg Surprise game! Tap, tap, crack! Can you guess all 13 real wild animals hiding inside the colorful surprise eggs? (Lion, Elephant, Monkey, Giraffe, Penguin, Tiger, Zebra, Hippo, Crocodile, Python, Deer, Bear, Chimpanzee)",
+    "tags": ["egg surprise", "surprise eggs", "pip and milo", "kids learning", "wild animals", "toddlers", "nursery rhymes", "preschool"],
+    "made_for_kids": true,
+    "thumbnail_prompt": "3D Pixar-style clay and vinyl toy animation, bright toddler-friendly colors. Inside a sunny preschool classroom, the smiling teacher holds a toy hammer next to a giant cracking golden surprise egg with a cute photorealistic baby Lion peeking out, while 5-year-old Magi (blue sun shirt) and tiny toddler Ini (coral-pink bows) cheer."
+  }
+}

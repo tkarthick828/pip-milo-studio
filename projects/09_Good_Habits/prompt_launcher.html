@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>09_Good_Habits — Prompt Launcher</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; margin: 0; padding: 24px; }
+    .container { max-width: 980px; margin: 0 auto; }
+    h1 { color: #fde047; margin-bottom: 4px; }
+    .subtitle { color: #94a3b8; margin-bottom: 16px; }
+    .legend { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 14px 18px; margin-bottom: 18px; display: flex; flex-wrap: wrap; gap: 10px 18px; font-size: 13px; }
+    .swatch { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 6px; vertical-align: middle; }
+    .controls { display: flex; gap: 10px; margin-bottom: 20px; align-items: center; flex-wrap: wrap; position: sticky; top: 0; background: #0f172a; padding: 12px 0; z-index: 10; border-bottom: 1px solid #1e293b; }
+    button { background: #38bdf8; color: #0f172a; border: none; padding: 10px 16px; border-radius: 8px; font-weight: 700; cursor: pointer; font-size: 14px; }
+    button:hover { background: #7dd3fc; }
+    button.secondary { background: #334155; color: #f8fafc; }
+    button.secondary:hover { background: #475569; }
+    button.small { padding: 6px 12px; font-size: 12px; }
+    #counter { color: #fde047; font-weight: 700; margin-left: auto; }
+    .section-title { color: #cbd5e1; margin: 26px 0 12px; font-size: 16px; text-transform: uppercase; letter-spacing: 0.06em; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 18px 20px; margin-bottom: 14px; }
+    .card.active { border-color: #fde047; box-shadow: 0 0 0 2px rgba(253,224,71,0.25); }
+    .card.done { opacity: 0.62; }
+    .card-header { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+    .badge { display: inline-block; background: #0284c7; color: #fff; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+    .badge.kf { background: #a855f7; }
+    .badge.dur { background: #10b981; color: #052e16; }
+    .badge.reuse { background: #f59e0b; color: #451a03; }
+    .filename { font-family: ui-monospace, SFMono-Regular, monospace; color: #fde047; font-size: 13px; }
+    .meta { color: #94a3b8; font-size: 13px; margin: 4px 0; }
+    .ingredients { color: #f472b6; font-weight: 600; font-size: 13px; margin: 6px 0; }
+    .lyric { color: #bae6fd; font-style: italic; font-size: 13px; margin: 6px 0; }
+    .note { background: rgba(250,204,21,0.12); border-left: 3px solid #facc15; color: #fef08a; padding: 8px 12px; border-radius: 6px; font-size: 13px; margin: 8px 0; }
+    pre { background: #0f172a; padding: 14px; border-radius: 8px; white-space: pre-wrap; word-break: break-word; font-size: 13.5px; line-height: 1.5; color: #e2e8f0; margin: 10px 0 0; }
+    .done-label { margin-left: auto; font-size: 13px; color: #86efac; display: flex; align-items: center; gap: 6px; cursor: pointer; }
+    .toast { position: fixed; bottom: 20px; right: 20px; background: #22c55e; color: #052e16; font-weight: 700; padding: 10px 18px; border-radius: 8px; opacity: 0; transition: opacity 0.2s; pointer-events: none; }
+    .toast.show { opacity: 1; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>09_Good_Habits — Prompt Launcher</h1>
+    <p class="subtitle">Sequential 1-tab, 1-clip Google Flow launcher · <b>Growing_Up_Happy.mp3</b> (181.42s, 80 BPM) · <b>Veo 3.1 Fast (8s, 1080p, 10 credits/clip = ~110 credits total)</b></p>
+
+    <div class="legend">
+      <span><span class="swatch" style="background:#f97316"></span><b>Magi (5y, tallest):</b> Tangerine tee + teal shorts</span>
+      <span><span class="swatch" style="background:#facc15"></span><b>Ini (2y, chest height):</b> Sunshine-yellow pinafore + white tee + yellow bows</span>
+      <span><span class="swatch" style="background:#38bdf8"></span><b>Aarav (4y):</b> Blue/white striped hoodie + blue glasses</span>
+      <span><span class="swatch" style="background:#6ee7b7"></span><b>Zoe (4y):</b> Mint shortalls + mint headband</span>
+      <span><span class="swatch" style="background:#c084fc"></span><b>Milo / Pip:</b> Puppy (purple bell) / tiny duckling (blue scarf)</span>
+    </div>
+
+    <div class="controls">
+      <button onclick="copyCurrentAndNext()">Copy Prompt &amp; Next</button>
+      <button class="secondary" onclick="prevItem()">Previous</button>
+      <button class="secondary" onclick="resetDone()">Reset Done</button>
+      <span id="counter">Loading...</span>
+    </div>
+
+    <div id="items"></div>
+  </div>
+  <div class="toast" id="toast">Copied!</div>
+
+  <script>
+    const DATA = {
+  "project_id": "09_Good_Habits",
+  "title": "Good Habits | Growing Up Happy | Pip & Milo Kids Nursery Rhyme",
+  "resolution": "1920x1080",
+  "fps": 30,
+  "bpm": 80,
+  "audio_file": "Audio_Tracks/09_Good_Habits/Growing_Up_Happy.mp3",
+  "audio_duration_sec": 181.42,
+  "clips_dir": "Projects/09_Good_Habits/clips",
+  "output_file": "Projects/09_Good_Habits/output/09_Good_Habits_final.mp4",
+  "character_outfits_locked": {
+    "Magi": "5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers",
+    "Ini": "tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes",
+    "Aarav": "4-year-old boy Aarav (slightly shorter than Magi) with neat short black hair, round blue-framed glasses, wearing a blue-and-white striped cotton hoodie and dark blue pants",
+    "Zoe": "4-year-old girl Zoe (same height as Aarav) with curly dark brown hair and a pastel mint headband, wearing a white t-shirt under mint-green denim shortalls",
+    "Milo": "knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell",
+    "Pip": "tiny fluffy yellow duckling Pip (smaller than Milo) wearing a blue sailor neck-scarf"
+  },
+  "keyframes": [
+    {
+      "id": "KF_01",
+      "file": "Projects/09_Good_Habits/keyframes/kf_01_bedroom_morning.png",
+      "ingredients": [
+        "Character_Refs/Magi.png",
+        "Character_Refs/Ini.png",
+        "Character_Refs/Milo.png"
+      ],
+      "used_by_clips": [
+        "CLIP 01"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, wide 16:9 shot inside a bright colorful sunny kids bedroom with pastel sky-blue walls, a cheerful rainbow rug, sunlit white-curtained window, plush wooden toy shelf, and two cozy colorful toddler beds. 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers sits joyfully on his bed stretching his arms up wide. Beside him stands tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes, rubbing her smiling eyes. On the rainbow rug sits knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell, wagging his tail happily. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference images. No text, no labels, no watermarks. [KF 01]"
+    },
+    {
+      "id": "KF_02",
+      "file": "Projects/09_Good_Habits/keyframes/kf_02_bathroom_sparkle.png",
+      "ingredients": [
+        "Character_Refs/Magi.png",
+        "Character_Refs/Ini.png",
+        "Character_Refs/Pip.png"
+      ],
+      "used_by_clips": [
+        "CLIP 02",
+        "CLIP 04"
+      ],
+      "note": "TIP FOR CLIP 02: If Veo warps hands when spawning toothbrushes mid-clip, regenerate/edit kf_02_bathroom_sparkle.png so Magi and Ini are already holding their colorful toothbrushes in the starting frame.",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, bright wide-medium 16:9 shot inside a sparkling colorful kids bathroom with glossy aqua-and-white tiles, a wide round mirror framed with sunny yellow trim, colorful double sink counter with rainbow step stool, bubbly soap dispenser, pastel toothbrushes in cute animal cups, and floating shiny soap bubbles. 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers stands smiling on the floor next to the sink. On the colorful step stool stands tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes, giggling with big bright eyes. On the sink edge sits tiny fluffy yellow duckling Pip (smaller than Milo, well below Magi's knees) wearing a blue sailor neck-scarf, looking cute beside the bubbles. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference images. No text, no labels, no watermarks. [KF 02]"
+    },
+    {
+      "id": "KF_03",
+      "file": "Projects/09_Good_Habits/keyframes/kf_03_playroom_chorus.png",
+      "ingredients": [
+        "Character_Refs/Magi.png",
+        "Character_Refs/Ini.png",
+        "Character_Refs/Milo.png"
+      ],
+      "used_by_clips": [
+        "CLIP 03",
+        "CLIP 06",
+        "CLIP 08"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, bright wide 16:9 shot inside a vibrant colorful sunny kids playroom with cream walls, colorful bunting flags, a soft rainbow polka-dot rug, tidy wooden toy bins, pastel toy blocks, a fluffy floor cushion, and big sunny windows overlooking a green garden. Center frame: 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts, and orange-and-white sneakers stands smiling warmly toward the camera with arms open. Beside him stands tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt and white Mary Jane shoes, beaming excitedly toward the camera. Right beside them sits knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell, looking up happily with ears perked. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference images. No text, no labels, no watermarks. [KF 03]"
+    },
+    {
+      "id": "KF_04",
+      "file": "Projects/09_Good_Habits/keyframes/kf_04_livingroom_friends.png",
+      "ingredients": [
+        "Character_Refs/Aarav.png",
+        "Character_Refs/Zoe.png",
+        "Character_Refs/Pip.png"
+      ],
+      "used_by_clips": [
+        "CLIP 05",
+        "CLIP 07",
+        "CLIP 12"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, bright wide 16:9 shot inside a cheerful sunlit living room with a cozy coral sofa, colorful throw pillows, indoor potted plants, bright wooden floor, soft woven pastel rug, and big sunlit patio doors showing a sunny garden. Center frame: 4-year-old boy Aarav with neat short black hair, round blue-framed glasses, wearing a blue-and-white striped cotton hoodie and dark blue pants stands smiling warmly beside 4-year-old girl Zoe (same height as Aarav) with curly dark brown hair and a pastel mint headband, wearing a white t-shirt under mint-green denim shortalls. At their feet hops tiny fluffy yellow duckling Pip (below their knees) wearing a blue sailor neck-scarf, flapping his tiny wings happily. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference images. No text, no labels, no watermarks. [KF 04]"
+    },
+    {
+      "id": "KF_05",
+      "file": "Projects/09_Good_Habits/keyframes/kf_05_kitchen_snacks.png",
+      "ingredients": [
+        "Character_Refs/Magi.png",
+        "Character_Refs/Aarav.png",
+        "Character_Refs/Zoe.png"
+      ],
+      "used_by_clips": [
+        "CLIP 09"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights, bright wide-medium 16:9 shot inside a cheerful sunny pastel-yellow kitchen dining area around a round wooden table neatly set with clear water glasses with colorful straws and bright bowls of crunchy red apples, orange carrots, green broccoli florets, and sliced bananas. Seated and smiling happily around the table: 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt, bright teal-blue shorts; 4-year-old boy Aarav (slightly shorter than Magi) with neat short black hair, round blue-framed glasses, wearing a blue-and-white striped cotton hoodie and dark blue pants; and 4-year-old girl Zoe (same height as Aarav) with curly dark brown hair and a pastel mint headband, wearing a white t-shirt under mint-green denim shortalls. All three look delighted with big warm smiles toward the camera. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference images. No text, no labels, no watermarks. [KF 05]"
+    },
+    {
+      "id": "KF_06",
+      "file": "Projects/09_Good_Habits/keyframes/kf_06_bedroom_night.png",
+      "ingredients": [
+        "Character_Refs/Magi.png",
+        "Character_Refs/Ini.png",
+        "Character_Refs/Milo.png"
+      ],
+      "used_by_clips": [
+        "CLIP 10",
+        "CLIP 11"
+      ],
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, soft dreamy golden nightlight glow balanced with gentle pastel twilight blue from a starry window, vibrant cozy colors, expressive eyes with natural catchlights, wide 16:9 shot inside the same colorful kids bedroom at bedtime with glowing star string lights, soft plush blankets, smiling crescent moon visible through the window, and warm bedside lamp. 5-year-old boy Magi (tallest kid) with warm brown eyes, short wavy black hair, wearing a vibrant tangerine-orange crew-neck cotton t-shirt tucked under a cozy teal-blue blanket sits sleepily smiling on his bed. Beside him, tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with big expressive brown eyes, two small pigtails tied with sunshine-yellow ribbon bows, wearing a bright sunshine-yellow cotton pinafore dress over a crisp white puff-sleeve t-shirt is tucked into her soft pastel pillow holding a small plush blanket. Curled comfortably at the foot of the bed on the rainbow rug is knee-high cute spotted tan-and-white puppy Milo wearing a purple collar with a small gold bell, blinking drowsily. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference images. No text, no labels, no watermarks. [KF 06]"
+    }
+  ],
+  "clips": [
+    {
+      "id": "CLIP 01",
+      "file": "01_000s_wake_up.mp4",
+      "ingredients": [
+        "Projects/09_Good_Habits/keyframes/kf_01_bedroom_morning.png"
+      ],
+      "time_slots": [
+        "0.00-12.98"
+      ],
+      "target_duration_sec": 8,
+      "uses": 1,
+      "lyric_cue": "Wake up slowly, stretch your arms / Safe and sound away from harm / Open your eyes and smile at me / What a happy day to see!",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights. Camera: Wide sunny morning establishing shot transitioning to a crisp warm close-up. 0-4 seconds (WIDE ESTABLISHING SHOT): In the bright sunny kids bedroom from the starting frame, 5-year-old boy Magi (tangerine-orange tee, teal-blue shorts, sitting on the left bed) slowly straightens his back, opens both eyes wide with a bright morning smile, and stretches both arms straight up overhead in a calm morning stretch. Beside the bed on the center floor, tiny 2-year-old toddler girl Ini (sunshine-yellow pinafore dress over white tee, yellow ribbon bows, reaching only up to Magi's chest) lowers her hand from her right eye and lifts both tiny arms up to copy Magi's stretch. On the rainbow rug, knee-high spotted puppy Milo (purple bell collar) stands up smoothly with one gentle wag of his tail. 4-8 seconds (WARM CLOSE-UP): Cut/smooth push straight into a bright warm close-up framing Ini's sparkling smiling face and Magi beaming happily right behind her as both lower their arms and look warmly into the camera lens with soft morning sunbeams glowing behind them. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No extra limbs, no text, no labels, no watermarks. [CLIP 01]"
+    },
+    {
+      "id": "CLIP 02",
+      "file": "02_013s_brush_teeth.mp4",
+      "ingredients": [
+        "Projects/09_Good_Habits/keyframes/kf_02_bathroom_sparkle.png"
+      ],
+      "time_slots": [
+        "12.98-24.44"
+      ],
+      "target_duration_sec": 8,
+      "uses": 1,
+      "note": "Reminder: Magi and Ini should already be holding toothbrushes in kf_02_bathroom_sparkle.png if Veo warps hands spawning them mid-clip.",
+      "lyric_cue": "Brush your teeth so nice and clean / The whitest smile you've ever seen / Brush up high and brush down low / Make your smile start to grow!",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights. Camera: Side three-quarter medium shot shifting to a close-up mirror-reflection angle. 0-4 seconds (SIDE 3/4 MEDIUM SHOT): In the sparkling aqua-and-yellow bathroom from the starting frame, 5-year-old boy Magi (tangerine-orange tee, teal-blue shorts) and tiny 2-year-old toddler girl Ini (sunshine-yellow pinafore dress, yellow bows, standing on the rainbow step stool) turn their bodies toward the sink counter on the left. Magi reaches with ONLY his right hand and takes strictly ONE blue toothbrush from the pink animal cup; Ini reaches with ONLY her right hand and takes strictly ONE yellow toothbrush from the blue animal cup. Their left hands stay empty resting gently on the sink edge. No extra toothbrushes appear in their left hands. 4-8 seconds (CLOSE-UP): Tight cheerful close-up framed slightly off the yellow round mirror angle showing Magi and Ini clearly from the chest up. Each child holds strictly ONE toothbrush in their right hand only \u2014 Magi holds ONE toothbrush, Ini holds ONE toothbrush \u2014 brushing calmly in slow gentle circular motions with tiny neat toothpaste bubbles on the toothbrush bristles ONLY (NO white foam blobs on cheeks, chin, or outside mouth), beaming sparkling smiles while tiny yellow duckling Pip (blue sailor scarf) peeks curiously in the soft foreground edge. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. Strictly ONE toothbrush per child, right hand only, left hand empty. Keep cheeks and faces completely clean with no foam blobs on skin. No text, no labels, no watermarks. [CLIP 02]"
+    },
+    {
+      "id": "CLIP 03",
+      "file": "03_024s_chorus_magi_ini.mp4",
+      "ingredients": [
+        "Projects/09_Good_Habits/keyframes/kf_03_playroom_chorus.png"
+      ],
+      "time_slots": [
+        "24.44-35.94",
+        "71.36-82.32",
+        "141.76-152.80"
+      ],
+      "target_duration_sec": 8,
+      "uses": 3,
+      "lyric_cue": "Good habits are the way to go / Helping us to thrive and grow / Good habits every single day / Keep the happy smiles at play!",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights. Camera: Slightly low-angle dynamic wide shot -> expressive tight close-up -> lively medium pull-back. Varied 8-second toddler dance choreography (no repetitive clapping!) inside the vibrant sunny kids playroom from the starting frame. 0-2 seconds (LOW-ANGLE WIDE): 5-year-old boy Magi (tangerine-orange tee, teal-blue shorts, left-center) and tiny 2-year-old toddler girl Ini (sunshine-yellow pinafore dress, yellow bows, reaching only up to Magi's chest, center) reach BOTH arms high overhead like they are growing taller and wiggle their fingers joyfully with huge smiles. 2-4 seconds (LOW-ANGLE WIDE): Both place hands playfully on their hips, stepping gently left then right with cute bouncing knees and cheerful head tilts on the slow 80 BPM beat. 4-6 seconds (TIGHT CLOSE-UP): Snappy smooth push into a joyful tight close-up of Magi's bright double thumbs-up and big grin straight to the camera beside Ini doing a tiny adorable half-twirl making her yellow pinafore skirt gently swirl. 6-8 seconds (MEDIUM PULL-BACK): Gentle pull-back to a warm medium shot as both strike an open-arm cheer pose beaming at the camera, Magi resting one arm over Ini's shoulder, while knee-high spotted puppy Milo (purple bell collar) does one cute little front-paw hop wagging his tail happily. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. Varied natural poses, five fingers per hand, no text, no labels, no watermarks. [CLIP 03]"
+    },
+    {
+      "id": "CLIP 04",
+      "file": "04_036s_wash_hands.mp4",
+      "ingredients": [
+        "Projects/09_Good_Habits/keyframes/kf_02_bathroom_sparkle.png"
+      ],
+      "time_slots": [
+        "35.94-47.90"
+      ],
+      "target_duration_sec": 8,
+      "uses": 1,
+      "lyric_cue": "Wash your hands with soap and foam / Cleaning all the germs from home / Rub your fingers, wash them well / Clean and sweet is how we smell!",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights. Camera: High-angle close-up directly over the washbasin water stream shifting to a side-profile medium shot. 0-4 seconds (HIGH-ANGLE BASIN CLOSE-UP): In the sparkling aqua-and-yellow bathroom from the starting frame, BOTH 5-year-old boy Magi (tangerine-orange tee, teal-blue shorts) and tiny 2-year-old toddler girl Ini (sunshine-yellow pinafore dress, yellow bows, on the rainbow step stool) turn their bodies 90 degrees to face DIRECTLY into the white washbasin and silver faucet \u2014 facing the sink, NOT away from it. Magi presses the soap dispenser pump once with his right hand, turns the faucet handle ON so a clear steady stream of sparkling water pours directly into the basin, and we see a crisp close-up of both kids' hands physically directly inside the flowing tap water rubbing palms and interlacing fingers with soft white soapy foam. 4-8 seconds (SIDE-PROFILE MEDIUM SHOT): Pull out smoothly to a side three-quarter medium shot showing the sink, running water, and both kids happily rinsing off their suds and turning slightly toward each other with proud sparkling clean smiles while tiny fluffy yellow duckling Pip (blue sailor scarf, on the dry counter edge) blinks happily beside one floating soap bubble. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. Kids MUST face the washbasin with hands physically inside the sink water stream. No text, no labels, no watermarks. [CLIP 04]"
+    },
+    {
+      "id": "CLIP 05",
+      "file": "05_048s_chorus_aarav_zoe.mp4",
+      "ingredients": [
+        "Projects/09_Good_Habits/keyframes/kf_04_livingroom_friends.png"
+      ],
+      "time_slots": [
+        "47.90-58.88",
+        "94.62-105.74"
+      ],
+      "target_duration_sec": 8,
+      "uses": 2,
+      "note": "Now plays ONLY 2x (Chorus 2 & Chorus 4) with varied 4-beat dance choreography and closed-mouth smiles.",
+      "lyric_cue": "Good habits chorus & instrumental break (dancing and clapping only, no lip-syncing)",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights. Camera: Slow lateral tracking medium-wide shot shifting into a tight joyful close-up two-shot. Varied 8-second toddler dance choreography (NO repetitive clapping, closed-mouth warm smiles ONLY \u2014 NO singing and NO lip-syncing) inside the cheerful sunlit living room from the starting frame. 0-2 seconds (LATERAL TRACKING MEDIUM-WIDE): Camera glides gently sideways as 4-year-old boy Aarav (round blue glasses, blue-and-white striped hoodie, dark blue pants, left) and 4-year-old girl Zoe (curly dark brown hair, pastel mint headband, mint-green denim shortalls, same height as Aarav, right) step sideways lifting opposite arms overhead in a mirrored rainbow-wave motion with bright closed-mouth grins. 2-4 seconds (MEDIUM-WIDE): Both do a cute playful heel-toe foot tap while gently rolling their forearms in a smooth slow circular dance groove on the 80 BPM acoustic beat. 4-6 seconds (TIGHT TWO-SHOT CLOSE-UP): Warm tight close-up framing Aarav and Zoe from chest up as they turn slightly toward each other and share one happy buddy high-five with their right hands, giggling with sparkling closed-mouth smiles. 6-8 seconds (CLOSE-MEDIUM): Slightly wider as both turn back to the camera \u2014 Aarav gives a cheerful hands-on-hips grin and Zoe playfully touches her cheeks with both hands smiling sweetly \u2014 while tiny yellow duckling Pip (blue sailor scarf) hops and waddles proudly between them. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. Closed-mouth smiling expressions only, no lip-syncing, no text, no labels, no watermarks. [CLIP 05]"
+    },
+    {
+      "id": "CLIP 06",
+      "file": "06_059s_tidy_toys.mp4",
+      "ingredients": [
+        "Projects/09_Good_Habits/keyframes/kf_03_playroom_chorus.png"
+      ],
+      "time_slots": [
+        "58.88-71.36"
+      ],
+      "target_duration_sec": 8,
+      "uses": 1,
+      "lyric_cue": "Pick up all your toys today / Put them where they like to stay / Tidy rooms are very neat / Keep the floor beneath your feet!",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights. Camera: Floor-level low-angle wide shot rising smoothly into a proud medium-close shot. 0-4 seconds (FLOOR-LEVEL LOW-ANGLE WIDE): Camera sits low near the rainbow polka-dot rug at puppy eye level inside the vibrant sunny kids playroom from the starting frame. 5-year-old boy Magi (tangerine-orange tee, teal-blue shorts) and tiny 2-year-old toddler girl Ini (sunshine-yellow pinafore dress, yellow bows, reaching only up to Magi's chest) turn toward the wooden toy bins on the left, bend their knees, pick up colorful wooden blocks with both hands (Magi: one red block, Ini: one pastel blue block), and drop them physically inside the wooden bins. 4-8 seconds (RISING TILT-UP TO MEDIUM-CLOSE): Knee-high spotted puppy Milo (purple bell collar) picks up one small soft yellow toy block gently in his mouth and sets it right into the bin, then the camera rises smoothly into a proud medium-close shot as Magi and Ini stand straight up beaming at the tidy floor and share one gentle high-five with their right hands. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. No floating blocks, toys move physically from floor into bins, no text, no labels, no watermarks. [CLIP 06]"
+    },
+    {
+      "id": "CLIP 07",
+      "file": "07_082s_kind_words.mp4",
+      "ingredients": [
+        "Projects/09_Good_Habits/keyframes/kf_04_livingroom_friends.png"
+      ],
+      "time_slots": [
+        "82.32-94.62"
+      ],
+      "target_duration_sec": 8,
+      "uses": 1,
+      "lyric_cue": "Use your kindest words today / In every single thing you say / Please and thank you are so kind / Leaving happy thoughts behind!",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights. Camera: Profile medium two-shot transitioning to an intimate warm close-up. 0-4 seconds (PROFILE MEDIUM TWO-SHOT): In the cheerful sunlit living room from the starting frame, 4-year-old boy Aarav (round blue glasses, blue-and-white striped hoodie, dark blue pants, left) faces 4-year-old girl Zoe (curly dark brown hair, pastel mint headband, mint-green denim shortalls, same height as Aarav, right). Aarav holds one colorful red-covered picture book politely with BOTH hands and extends it gently toward Zoe with a warm polite smile; Zoe takes the book cleanly with BOTH hands and nods warmly as if saying thank you. 4-8 seconds (INTIMATE WARM CLOSE-UP): Soft shallow-depth close-up framing their happy expressive faces as Zoe hugs the red book softly against her chest with delighted sparkling eyes and leans in for a sweet brief friendly side-hug while Aarav smiles warmly with gentle pride. Tiny yellow duckling Pip (blue sailor scarf) peeks cheerfully at the bottom edge of frame lifting one wing. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. Exactly one red picture book passed cleanly from Aarav's hands to Zoe's hands. No text, no labels, no watermarks. [CLIP 07]"
+    },
+    {
+      "id": "CLIP 08",
+      "file": "08_106s_dance_break.mp4",
+      "ingredients": [
+        "Projects/09_Good_Habits/keyframes/kf_03_playroom_chorus.png"
+      ],
+      "time_slots": [
+        "105.74-117.50"
+      ],
+      "target_duration_sec": 8,
+      "uses": 1,
+      "note": "Calm, slow 80 BPM acoustic flute/guitar instrumental break \u2014 gentle swaying, soft twirl, calm clapping, playful tail wag.",
+      "lyric_cue": "(Slow 80 BPM acoustic flute & guitar instrumental break)",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights. Camera: Gentle slow arc/orbit medium-wide shot shifting to a warm close-up of Ini and Milo. Calm, slow 80 BPM acoustic flute and guitar instrumental break inside the vibrant sunny kids playroom from the starting frame. 0-4 seconds (SLOW ORBIT MEDIUM-WIDE): Camera glides gently in a soft shallow arc around 5-year-old boy Magi (tangerine-orange tee, teal-blue shorts) swaying calmly side-to-side with a relaxed smile and softly clapping on the slow beat, while tiny 2-year-old toddler girl Ini (sunshine-yellow pinafore dress, yellow bows, reaching only up to Magi's chest) lifts her arms slightly out and performs ONE slow gentle twirl so her yellow pinafore skirt softly swirls around her knees. 4-8 seconds (WARM CLOSE-UP): Soft cinematic close-up settling warmly on Ini finishing her twirl with a sweet rosy-cheeked giggle and knee-high spotted puppy Milo (purple bell collar) playfully dipping his front elbows into a tiny calm puppy bow with one slow happy tail wag, Magi smiling softly out of focus right beside them. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. Smooth slow 80 BPM movement only \u2014 no frantic jumping, no text, no labels, no watermarks. [CLIP 08]"
+    },
+    {
+      "id": "CLIP 09",
+      "file": "09_130s_water_snacks.mp4",
+      "ingredients": [
+        "Projects/09_Good_Habits/keyframes/kf_05_kitchen_snacks.png"
+      ],
+      "time_slots": [
+        "129.54-141.76"
+      ],
+      "target_duration_sec": 8,
+      "uses": 1,
+      "lyric_cue": "Drink your water, keep it cool / Follow every gentle rule / Eat your snacks and eat your greens / Feeling strong as can be seen!",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights. Camera: Across-the-table wide shot shifting into a crisp tight close-up pan across all three kids. 0-4 seconds (ACROSS-THE-TABLE WIDE): In the bright sunny pastel-yellow kitchen dining area from the starting frame, 4-year-old boy Aarav (striped hoodie, blue glasses, left), 5-year-old boy Magi (tangerine-orange tee, tallest kid seated center), and 4-year-old girl Zoe (mint headband, mint shortalls, right) sit happily around the round wooden table. Each child lifts their clear glass of water with colorful straw with their right hand, takes one refreshing sip from the straw, and sets the glass neatly back down on the wooden table. 4-8 seconds (TIGHT CLOSE-UP PAN): Crisp shallow-depth close-up gliding smoothly left-to-right across their delighted faces as each picks up ONE healthy snack with their right hand \u2014 Aarav holds one red apple slice, Magi picks up one green broccoli floret, Zoe holds one crunchy orange carrot stick \u2014 takes one small happy bite, smiles brightly straight at the camera, and raises their free left fist lightly in a cute gentle 'strong!' flex. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. Glasses and snacks stay physically grounded on the table, one item per hand. No text, no labels, no watermarks. [CLIP 09]"
+    },
+    {
+      "id": "CLIP 10",
+      "file": "10_153s_bedtime.mp4",
+      "ingredients": [
+        "Projects/09_Good_Habits/keyframes/kf_06_bedroom_night.png"
+      ],
+      "time_slots": [
+        "152.80-165.06"
+      ],
+      "target_duration_sec": 8,
+      "uses": 1,
+      "lyric_cue": "Now it is time to go to bed / Rest your weary little head / Close your eyes and sleep so deep / Happy dreams for you to keep!",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, soft dreamy golden nightlight glow balanced with gentle pastel twilight blue from a starry window, vibrant cozy colors, expressive eyes with natural catchlights. Camera: Dreamy bedside medium shot drifting slowly into an ultra-soft close-up. 0-4 seconds (BEDSIDE MEDIUM): In the cozy bedtime kids bedroom from the starting frame, 5-year-old boy Magi (tangerine-orange tee, left) gently grips the top edge of his teal-blue blanket with both hands, pulls it slightly higher to his chest, releases one soft sleepy yawn, and calmly lowers his head onto his pillow behind him. Beside him, tiny 2-year-old toddler girl Ini (sunshine-yellow pinafore dress, yellow bows, reaching only up to Magi's chest) snuggles her cheek deeper into her soft pastel pillow hugging her folded plush blanket. 4-8 seconds (SOFT SHALLOW-DEPTH CLOSE-UP): Very slow serene close-up focusing tenderly on Ini's and Magi's peaceful faces under the golden nightlight as both softly close both eyes completely with calm sleepy smiles while curled puppy Milo sleeps peacefully in soft bokeh at the foot of the bed. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. Calm peaceful bedtime motion only. No text, no labels, no watermarks. [CLIP 10]"
+    },
+    {
+      "id": "CLIP 11",
+      "file": "11_165s_final_wave_outro.mp4",
+      "ingredients": [
+        "Projects/09_Good_Habits/keyframes/kf_06_bedroom_night.png"
+      ],
+      "time_slots": [
+        "165.06-181.42"
+      ],
+      "target_duration_sec": 8,
+      "uses": 1,
+      "note": "Switched to kf_06_bedroom_night.png for smooth bedtime continuity. Generate as 8s Veo 3.1 Fast (20 cr); FFmpeg applies gentle slow-mo + seamless soft reverse/hold to fill 16.36s plus a smooth 2-second fade-out to black.",
+      "lyric_cue": "Good habits are the way to go / Helping us to thrive and grow / Good habits every single day / Keep the happy smiles at play! (Cozy goodnight wave outro)",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, soft dreamy golden nightlight glow balanced with gentle pastel twilight blue from a starry window, vibrant cozy colors, expressive eyes with natural catchlights. Camera: Warm close-medium shot on left side pulling slowly back to a serene wide starry outro shot. Soft cozy goodnight finale inside the same bedtime kids bedroom from the starting frame, keeping Magi, Ini, and Milo framed cleanly on the left and lower-center to leave open starry night wall and window space on the right side for a channel logo card. 0-4 seconds (CLOSE-MEDIUM): 5-year-old boy Magi (tangerine-orange tee, under his teal blanket) opens his eyes softly, looks right at the camera with a sweet warm sleepy smile, raises ONLY his right hand up to shoulder height, and gives a slow gentle wave bye-bye. Beside him, tiny 2-year-old toddler girl Ini (sunshine-yellow pinafore dress, yellow bows) looks warmly at the camera, hugs her blanket with her left arm, and waves her tiny right hand slowly side-to-side. 4-8 seconds (SLOW WIDE PULL-BACK): Very slow serene zoom-out widening smoothly to reveal the glowing crescent moon and twinkling star string lights across the open right side of the frame. Magi and Ini hold their gentle warm goodnight smiles while lowering their waving hands peacefully, and curled puppy Milo (purple bell collar) blinks softly giving one slow gentle tail wag. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. Open calm starry space on the right side, no text, no labels, no watermarks. [CLIP 11]"
+    },
+    {
+      "id": "CLIP 12",
+      "file": "12_118s_friends_break.mp4",
+      "ingredients": [
+        "Projects/09_Good_Habits/keyframes/kf_04_livingroom_friends.png"
+      ],
+      "time_slots": [
+        "117.50-129.54"
+      ],
+      "target_duration_sec": 8,
+      "uses": 1,
+      "note": "Bonus daily-credit clip replacing CLIP 05's 3rd repeat during the slow 117.50-129.54s acoustic instrumental cooldown! Closed-mouth smiles ONLY.",
+      "lyric_cue": "(Slow acoustic instrumental cooldown \u2014 gentle friends & Pip peek-a-boo moment)",
+      "prompt": "Stylized 3D Pixar-style CGI cartoon animation, smooth matte vinyl toy textures, exaggerated cute cartoon proportions, non-photorealistic, warm natural golden-hour daylight with soft shadows, vibrant pastel colors, expressive eyes with natural catchlights. Camera: Soft slightly high-angle medium-wide shot smoothly gliding down into an adorable eye-level close-up on Pip, Aarav, and Zoe. Calm, sweet 80 BPM acoustic instrumental cooldown inside the cheerful sunlit living room from the starting frame. 0-4 seconds (HIGH-ANGLE MEDIUM-WIDE): 4-year-old boy Aarav (round blue glasses, blue-and-white striped hoodie, dark blue pants, left) and 4-year-old girl Zoe (curly dark brown hair, pastel mint headband, mint-green denim shortalls, same height as Aarav, right) slowly crouch down softly on the pastel rug beside tiny yellow duckling Pip (blue sailor scarf, between them) with bright closed-mouth warm smiles (NO singing, NO lip-syncing). Aarav gently covers his eyes with both palms for a quick playful peek-a-boo while Zoe giggles quietly with her hands clasped neatly on her knees. 4-8 seconds (WARM EYE-LEVEL CLOSE-UP): Camera lowers smoothly into a cozy eye-level close-up. Aarav opens his hands revealing a joyful gentle grin, Zoe points affectionately down at Pip, and tiny yellow duckling Pip takes two happy little steps forward flapping both tiny wings softly and blinking his big sparkly eyes straight into the lens. Maintain exact facial features, hairstyles, relative heights, and outfits from the reference image. Closed-mouth smiling expressions only, five fingers per hand, no lip-syncing, no text, no labels, no watermarks. [CLIP 12]"
+    }
+  ],
+  "generation_mode": "Veo 3.1 - Fast (8s, 1080p Upscaled, 10 credits/clip)",
+  "estimated_total_credits": 120
+};
+    const STORAGE_KEY = "pipmilo_09_good_habits_done";
+    let doneSet = new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]"));
+
+    const allItems = [
+      ...DATA.keyframes.map(k => ({
+        kind: "KF",
+        id: k.id,
+        file: k.file.split("/").pop(),
+        saveTo: k.file,
+        ingredients: k.ingredients,
+        meta: "Used by: " + k.used_by_clips.join(", "),
+        note: k.note || "",
+        lyric: "",
+        uses: null,
+        dur: null,
+        prompt: k.prompt
+      })),
+      ...DATA.clips.map(c => ({
+        kind: "CLIP",
+        id: c.id,
+        file: c.file,
+        saveTo: DATA.clips_dir + "/" + c.file,
+        ingredients: c.ingredients,
+        meta: "Timeline: " + c.time_slots.join(", ") + "s",
+        note: c.note || "",
+        lyric: c.lyric_cue || "",
+        uses: c.uses,
+        dur: c.target_duration_sec || 8,
+        prompt: c.prompt
+      }))
+    ];
+
+    let activeIdx = 0;
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.classList.add("show");
+      setTimeout(() => t.classList.remove("show"), 1300);
+    }
+
+    function saveDone() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify([...doneSet]));
+    }
+
+    function toggleDone(id, checked) {
+      if (checked) doneSet.add(id); else doneSet.delete(id);
+      saveDone();
+      render();
+    }
+
+    function resetDone() {
+      doneSet.clear();
+      saveDone();
+      activeIdx = 0;
+      render();
+    }
+
+    async function copyText(text, label) {
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast("Copied " + label);
+      } catch (e) {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+        showToast("Copied " + label);
+      }
+    }
+
+    function copyByIdx(idx) {
+      activeIdx = idx;
+      const item = allItems[idx];
+      copyText(item.prompt, item.id);
+      render();
+    }
+
+    function copyCurrentAndNext() {
+      const item = allItems[activeIdx];
+      copyText(item.prompt, item.id);
+      doneSet.add(item.id);
+      saveDone();
+      if (activeIdx < allItems.length - 1) activeIdx++;
+      render();
+      const el = document.getElementById("card-" + activeIdx);
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+
+    function prevItem() {
+      if (activeIdx > 0) activeIdx--;
+      render();
+      const el = document.getElementById("card-" + activeIdx);
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+
+    function esc(s) {
+      return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    }
+
+    function render() {
+      const container = document.getElementById("items");
+      document.getElementById("counter").textContent =
+        `Item ${activeIdx + 1} / ${allItems.length}  ·  Done: ${doneSet.size} / ${allItems.length}`;
+
+      let html = '<div class="section-title">Stage A — Master Keyframes (16:9 · attach Character_Refs PNGs)</div>';
+      let switchedToClips = false;
+
+      allItems.forEach((item, idx) => {
+        if (item.kind === "CLIP" && !switchedToClips) {
+          switchedToClips = true;
+          html += '<div class="section-title">Stage B — Video Clips (16:9 · 8s Veo 3.1 Fast · save to Projects/09_Good_Habits/clips/)</div>';
+        }
+        const isActive = idx === activeIdx;
+        const isDone = doneSet.has(item.id);
+        html += `
+          <div class="card ${isActive ? 'active' : ''} ${isDone ? 'done' : ''}" id="card-${idx}">
+            <div class="card-header">
+              <span class="badge ${item.kind === 'KF' ? 'kf' : ''}">${item.id}</span>
+              ${item.dur ? `<span class="badge dur">${item.dur}s</span>` : ''}
+              ${item.uses && item.uses > 1 ? `<span class="badge reuse">${item.uses}× loops</span>` : ''}
+              <span class="filename">${esc(item.file)}</span>
+              <button class="small secondary" onclick="copyByIdx(${idx})">Copy</button>
+              <label class="done-label">
+                <input type="checkbox" ${isDone ? 'checked' : ''} onchange="toggleDone('${item.id}', this.checked)" /> Done
+              </label>
+            </div>
+            <div class="ingredients">Ingredients: ${esc(item.ingredients.join("  +  "))}</div>
+            <div class="meta">${esc(item.meta)} · Save to: <code>${esc(item.saveTo)}</code></div>
+            ${item.note ? `<div class="note">Note: ${esc(item.note)}</div>` : ''}
+            ${item.lyric ? `<div class="lyric">“${esc(item.lyric)}”</div>` : ''}
+            <pre>${esc(item.prompt)}</pre>
+          </div>
+        `;
+      });
+
+      container.innerHTML = html;
+    }
+
+    render();
+  </script>
+</body>
+</html>

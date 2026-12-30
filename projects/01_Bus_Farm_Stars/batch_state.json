@@ -1,0 +1,58 @@
+{
+  "project_id": "01_Bus_Farm_Stars",
+  "max_clips_per_batch": 4,
+  "current_batch": 3,
+  "total_clips": 13,
+  "completed_clips": [
+    "bus_01_wheels",
+    "bus_02_wipers",
+    "bus_03_horn_doors",
+    "bus_04_sing_bounce",
+    "farm_01_cow",
+    "farm_02_duck_pond",
+    "farm_03_sheep_meadow",
+    "farm_04_puppy_dance"
+  ],
+  "pending_clips": [
+    "star_01_window_gaze",
+    "star_02_diamond_sky",
+    "star_03_cozy_nap",
+    "bridge_01_to_farm",
+    "bridge_02_to_stars"
+  ],
+  "batches": {
+    "1": {
+      "label": "Batch 1: The Wheels on the Bus",
+      "clips": [
+        "bus_01_wheels",
+        "bus_02_wipers",
+        "bus_03_horn_doors",
+        "bus_04_sing_bounce"
+      ]
+    },
+    "2": {
+      "label": "Batch 2: Old MacDonald Had a Farm",
+      "clips": [
+        "farm_01_cow",
+        "farm_02_duck_pond",
+        "farm_03_sheep_meadow",
+        "farm_04_puppy_dance"
+      ]
+    },
+    "3": {
+      "label": "Batch 3: Twinkle, Twinkle, Little Star + Bridge 1",
+      "clips": [
+        "star_01_window_gaze",
+        "star_02_diamond_sky",
+        "star_03_cozy_nap",
+        "bridge_01_to_farm"
+      ]
+    },
+    "4": {
+      "label": "Batch 4: Bridge 2",
+      "clips": [
+        "bridge_02_to_stars"
+      ]
+    }
+  }
+}

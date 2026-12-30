@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:11,000
+Ooh, a-a-a! Let's count five little monkeys! 1, 2, 3, 4, 5!
+
+2
+00:00:11,000 --> 00:00:15,000
+Five little monkeys jumping on the bed!
+
+3
+00:00:15,000 --> 00:00:23,000
+One bounced high and landed on a big soft pillow instead!
+
+4
+00:00:23,000 --> 00:00:30,000
+Mama called the doctor and the doctor said: No more monkeys jumping on the bed!
+
+5
+00:00:30,000 --> 00:00:35,000
+Four little monkeys jumping on the bed!
+
+6
+00:00:35,000 --> 00:00:43,000
+One spun round, tickled his tummy and giggled on the floor!
+
+7
+00:00:43,000 --> 00:00:51,000
+Mama called the doctor and the doctor said: No more monkeys jumping on the bed!
+
+8
+00:00:51,000 --> 00:00:55,000
+Three little monkeys jumping on the bed!
+
+9
+00:00:55,000 --> 00:01:03,000
+One wiggled his ears and shook his silly head!
+
+10
+00:01:03,000 --> 00:01:10,000
+Mama called the doctor and the doctor said: No more monkeys jumping on the bed!
+
+11
+00:01:10,000 --> 00:01:26,000
+Hey friends, can you jump like a monkey? Jump, jump, jump! 1, 2, 3... FREEZE!
+
+12
+00:01:26,000 --> 00:01:30,000
+Two little monkeys jumping on the bed!
+
+13
+00:01:30,000 --> 00:01:38,000
+One hopped down and rolled in a blanket, cozy and warm!
+
+14
+00:01:38,000 --> 00:01:45,000
+Mama called the doctor and the doctor said: No more monkeys jumping on the bed!
+
+15
+00:01:45,000 --> 00:01:49,000
+One little monkey jumping on the bed!
+
+16
+00:01:49,000 --> 00:01:57,000
+She bounced high, yawned big, and laid down her head!
+
+17
+00:01:57,000 --> 00:02:05,000
+Mama called the doctor and the doctor said: No more monkeys jumping on the bed!
+
+18
+00:02:05,000 --> 00:02:21,840
+No little monkeys jumping on the bed! Tucked in tight! Bye-bye!

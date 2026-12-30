@@ -1,0 +1,33 @@
+When your Google AI Pro monthly credits run out, you can keep producing Pip & Milo clips by rotating across daily free-credit web apps first and filling any remaining scenes with pay-per-second APIs (such as fal.ai, which you already use for audio).
+
+Tier 1: Free & Daily-Credit Platforms (Freest First)
+- Google Flow (Additional Free Google Accounts): Every standard Google account gets 50 free Flow credits per day (no rollover), which covers 5 clips of 8-second Veo 3.1 Lite (720p) daily with the exact same visual look as your Pro account—just avoid peak hours (roughly 7:30 PM – 10:30 PM IST) when free generations pause.
+- Dreamina (by CapCut / ByteDance): Grants renewable daily free credits across its image and video generators; best used by generating your 3D character scene as a still image first and animating it with Image-to-Video.
+- Kling AI (klingai.com): Offers free monthly/daily sign-in credits (~66 credits/day or monthly free allotment) with strong character motion coherence; free downloads carry a corner watermark and are restricted to non-commercial use on the free tier.
+- Vidu (vidu.com): Provides daily login bonus credits and up to 10 saved character reference slots per month (Vidu Q4 at 540p free, watermarked, non-commercial).
+- PixVerse (pixverse.ai): Gives 60 sign-up credits plus 30 daily credits (resets daily, up to 720p, watermarked and non-commercial on the Basic tier).
+- Hailuo AI (hailuoai.video): Provides a one-time welcome credit pack upon sign-up (expires after 3 days, watermarked on free exports).
+(Note: Because your Lenovo laptop has 8 GB RAM without a heavy discrete GPU, skip local open-weight models like Wan 2.2/ComfyUI—a single 5-second clip would take too long or run out of memory.)
+
+Tier 2: Cheapest Pay-As-You-Go APIs (No Subscription, Commercial Rights Included)
+If you want watermark-free 720p/1080p MP4s with full YouTube monetization rights and zero monthly lock-in, call these models via fal.ai or Replicate directly from a Python script:
+- MiniMax H3 Max Turbo (via fal.ai): Starts around $0.015–$0.04/sec at 768p ($0.08/sec at 1080p) with sub-5-second generation speed—currently the cheapest hosted option.
+- LTX-2.5 Fast / LTX-2.3 (via fal.ai): Runs $0.04–$0.09/sec at 720p–1080p ($0.13/sec on LTX-2.5 Fast 1080p).
+- Wan 2.6 / Wan 3.0 (Alibaba, via Replicate / fal.ai): Costs $0.05–$0.10/sec at 720p ($0.20/sec at 1080p) and handles stylized 3D toy/clay aesthetics well.
+- Kling 2.5 Turbo Pro (via fal.ai): Costs ~$0.07/sec ($0.14/sec for Kling v3 Pro), offering strong multi-character reference consistency.
+- Veo 3.1 Fast (via Gemini API / fal.ai): Costs $0.10/sec (without audio) to $0.15/sec (with audio) at 720p/1080p—ideal when you only need 5–10 extra clips to finish a song in the exact Google Flow style.
+
+Cost for a 5-Minute Video (300 Seconds = ~38 Clips of 8s)
+The table below estimates the raw generation cost for 300 seconds (5 full minutes) of footage (prices vary slightly by host and resolution; converted at ~₹86/USD):
+
+| Model & Platform | Resolution | Rate / Sec | 5-Min Raw Cost (300s) | Approx. Cost in INR (incl. ~15% re-rolls) |
+|---|---|---|---|---|
+| MiniMax H3 Max Turbo (fal.ai I2V) | 768p | ~$0.015–$0.04 | $4.50 – $12.00 | ~₹450 – ₹1,190 |
+| LTX-2.3 Fast (fal.ai) | 1080p | ~$0.04 | $12.00 | ~₹1,190 |
+| Wan 3.0 (Replicate / fal.ai) | 720p | ~$0.05–$0.10 | $15.00 – $30.00 | ~₹1,480 – ₹2,970 |
+| Kling 2.5 Turbo Pro (fal.ai) | 720p/1080p | ~$0.07 | $21.00 | ~₹2,080 |
+| Veo 3.1 Fast (Gemini API / fal.ai) | 720p/1080p | ~$0.10 | $30.00 | ~₹2,970 |
+
+Best Way to Keep Your Cost Near ₹0–₹500 per Video
+- Batch Daily Free Credits: Generate 5 free Veo 3.1 Lite clips per day on Google Flow (or across 2 Google accounts = 10 clips/day); in 3–4 days you get all 38 clips for ₹0.
+- Image-to-Video Workflow: Generate your character scene images first using free Google Whisk / Imagen credits, then animate them via MiniMax H3 Max Turbo ($0.015/sec) on fal.ai—that cuts re-rolls dramatically and keeps a full 5-minute video under ~₹500.

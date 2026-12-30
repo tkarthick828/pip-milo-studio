@@ -1,0 +1,154 @@
+{
+  "project_id": "07_Rolly_Polly",
+  "title": "Rolly Polly! Fun Action Song for Kids | Pip & Milo",
+  "audio_file": "07_rolly_polly_song.mp3",
+  "subtitle_file": "07_rolly_polly.srt",
+  "resolution": "1920x1080",
+  "fps": 30,
+  "outro": "Outro_01_Milo_Clean.mp4",
+  "unique_clips_count": 11,
+  "total_slots": 18,
+  "total_duration_sec": 96.0,
+  "clips": [
+    {
+      "filename": "clip_01_intro_wave.mp4",
+      "slot_sec": 0.0,
+      "duration_sec": 8.0,
+      "punch_in": false,
+      "ingredients": [
+        "Teacher.png",
+        "Magi.png",
+        "Ini.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft individual animal fur and downy feathers, warm natural golden-hour daylight with soft shadows, shot on 35mm cinema lens with shallow depth of field and soft background bokeh, rich organic color palette, subtle film grain, expressive eyes with natural catchlights, wide shot inside a bright sunny daycare classroom with pastel mint-green walls, wooden toy shelves, colorful bunting, and a large rainbow circle rug, with a few diverse background toddlers happily mimicking the hand-rolling and waving actions. Smiling young female Teacher with warm brown eyes, parted bangs, and a neat high brown ponytail tied back, wearing a solid coral-pink crew-neck cotton t-shirt, medium-wash blue denim jeans, and white sneakers stands beside 5-year-old boy Magi (tallest kid, reaching Teacher's shoulder) with warm brown eyes, short wavy black hair with a front curl, wearing a royal-blue t-shirt with a yellow sun emblem, bright yellow shorts, and blue sneakers, and tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with two high curly puffs tied with coral-pink bows, wearing a coral-pink pinafore dress over a white puff-sleeve t-shirt and pink strap shoes; at 4 seconds, medium push-in as they roll their hands together and wave warmly at the camera. Maintain exact facial features, hairstyles, and outfits from the reference images. No text, no labels, no watermarks."
+    },
+    {
+      "filename": "clip_02_up.mp4",
+      "slot_sec": 4.0,
+      "duration_sec": 8.0,
+      "punch_in": false,
+      "ingredients": [
+        "Teacher.png",
+        "Magi.png",
+        "Ini.png",
+        "Pip.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft individual animal fur and downy feathers, warm natural golden-hour daylight with soft shadows, shot on 35mm cinema lens with shallow depth of field and soft background bokeh, rich organic color palette, subtle film grain, expressive eyes with natural catchlights, wide shot inside the bright sunny daycare classroom with pastel mint-green walls, wooden toy shelves, and rainbow circle rug, with a few diverse background toddlers reaching their arms high up in the air. Smiling young female Teacher with parted bangs, high brown ponytail, coral-pink t-shirt, and blue denim jeans, 5-year-old boy Magi (tallest kid, reaching Teacher's shoulder) with short wavy black hair, royal-blue t-shirt with yellow sun emblem, and bright yellow shorts, tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with two high curly puffs tied with coral-pink bows and coral-pink pinafore dress, and little knee-high yellow duckling Pip (smaller than Magi's knees) with a sky-blue sailor scarf roll their hands and reach both arms straight up high toward the ceiling; at 4 seconds, medium push-in as Pip flaps his little wings upward and all beam at the camera. Maintain exact facial features, hairstyles, and outfits from the reference images. No text, no labels, no watermarks."
+    },
+    {
+      "filename": "clip_03_down.mp4",
+      "slot_sec": 9.0,
+      "duration_sec": 8.0,
+      "punch_in": false,
+      "ingredients": [
+        "Teacher.png",
+        "Aarav.png",
+        "Zoe.png",
+        "Milo.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft individual animal fur and downy feathers, warm natural golden-hour daylight with soft shadows, shot on 35mm cinema lens with shallow depth of field and soft background bokeh, rich organic color palette, subtle film grain, expressive eyes with natural catchlights, wide shot inside the bright sunny daycare classroom with pastel mint-green walls, wooden toy shelves, and rainbow circle rug, with a few diverse background toddlers crouching down low and touching the rug. Smiling young female Teacher with parted bangs, high brown ponytail, coral-pink t-shirt, and blue denim jeans, 4-year-old boy Aarav (slightly shorter than Magi) with spiky black hair, round oversized blue glasses, sky-blue and white striped hoodie, and dark blue pants, 4-year-old girl Zoe with a neat brown bob haircut, mint-green headband, and mint-green shortalls over a white t-shirt, and small knee-high cream puppy Milo with caramel spots and a purple bell collar roll their hands and bend down low to tap the rainbow rug; at 4 seconds, medium-low push-in as Milo playfully bows his front paws down and wags his tail. Maintain exact facial features, hairstyles, and outfits from the reference images. No text, no labels, no watermarks."
+    },
+    {
+      "filename": "clip_04_out.mp4",
+      "slot_sec": 14.0,
+      "duration_sec": 8.0,
+      "punch_in": false,
+      "ingredients": [
+        "Teacher.png",
+        "Zoe.png",
+        "Tilly.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft individual animal fur and downy feathers, warm natural golden-hour daylight with soft shadows, shot on 35mm cinema lens with shallow depth of field and soft background bokeh, rich organic color palette, subtle film grain, expressive eyes with natural catchlights, wide shot inside the bright sunny daycare classroom with pastel mint-green walls, wooden toy shelves, and rainbow circle rug, with a few diverse background toddlers stretching their arms wide out to the sides. Smiling young female Teacher with parted bangs, high brown ponytail, coral-pink t-shirt, and blue denim jeans, 4-year-old girl Zoe with a neat brown bob haircut, mint-green headband, and mint-green shortalls, and small knee-high white-and-pink plush bunny Tilly in a pastel lavender knitted vest roll their hands and stretch both arms wide out; at 4 seconds, medium push-in as Tilly stretches her long floppy ears out wide with a joyful giggle. Maintain exact facial features, hairstyles, and outfits from the reference images. No text, no labels, no watermarks."
+    },
+    {
+      "filename": "clip_05_in.mp4",
+      "slot_sec": 19.0,
+      "duration_sec": 8.0,
+      "punch_in": false,
+      "ingredients": [
+        "Teacher.png",
+        "Ini.png",
+        "Barnaby.png",
+        "Pip.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft individual animal fur and downy feathers, warm natural golden-hour daylight with soft shadows, shot on 35mm cinema lens with shallow depth of field and soft background bokeh, rich organic color palette, subtle film grain, expressive eyes with natural catchlights, wide shot inside the bright sunny daycare classroom with pastel mint-green walls, wooden toy shelves, and rainbow circle rug, with a few diverse background toddlers pulling their hands in close for a cozy self-hug. Smiling young female Teacher with parted bangs, high brown ponytail, coral-pink t-shirt, and blue denim jeans, tiny 2-year-old toddler girl Ini with two high curly puffs tied with coral-pink bows and coral-pink pinafore dress, waist-high honey-brown plush teddy bear Barnaby with a tiny red bow tie, and little knee-high yellow duckling Pip with a sky-blue sailor scarf roll their hands and pull their arms inward to give themselves a big cozy hug; at 4 seconds, close-up push-in as they smile sweetly at the camera. Maintain exact facial features, hairstyles, and outfits from the reference images. No text, no labels, no watermarks."
+    },
+    {
+      "filename": "clip_06_left.mp4",
+      "slot_sec": 24.0,
+      "duration_sec": 8.0,
+      "punch_in": false,
+      "ingredients": [
+        "Teacher.png",
+        "Magi.png",
+        "Aarav.png",
+        "Milo.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft individual animal fur and downy feathers, warm natural golden-hour daylight with soft shadows, shot on 35mm cinema lens with shallow depth of field and soft background bokeh, rich organic color palette, subtle film grain, expressive eyes with natural catchlights, wide shot inside the bright sunny daycare classroom with pastel mint-green walls, wooden toy shelves, and rainbow circle rug, with a few diverse background toddlers leaning and pointing to the left. Smiling young female Teacher with parted bangs, high brown ponytail, coral-pink t-shirt, and blue denim jeans, 5-year-old boy Magi (tallest kid, reaching Teacher's shoulder) in a royal-blue sun-emblem t-shirt and yellow shorts, 4-year-old boy Aarav (slightly shorter than Magi) in round blue glasses and a sky-blue striped hoodie, and small knee-high spotted puppy Milo with a purple bell collar roll their hands and lean playfully to the left; at 4 seconds, medium push-in as Milo tilts his head left and barks happily. Maintain exact facial features, hairstyles, and outfits from the reference images. No text, no labels, no watermarks."
+    },
+    {
+      "filename": "clip_07_right.mp4",
+      "slot_sec": 29.0,
+      "duration_sec": 8.0,
+      "punch_in": false,
+      "ingredients": [
+        "Teacher.png",
+        "Ini.png",
+        "Zoe.png",
+        "Tilly.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft individual animal fur and downy feathers, warm natural golden-hour daylight with soft shadows, shot on 35mm cinema lens with shallow depth of field and soft background bokeh, rich organic color palette, subtle film grain, expressive eyes with natural catchlights, wide shot inside the bright sunny daycare classroom with pastel mint-green walls, wooden toy shelves, and rainbow circle rug, with a few diverse background toddlers leaning and pointing to the right. Smiling young female Teacher with parted bangs, high brown ponytail, coral-pink t-shirt, and blue denim jeans, 4-year-old girl Zoe with a neat brown bob haircut, mint-green headband, and mint-green shortalls, tiny 2-year-old toddler girl Ini (reaching only up to Zoe's shoulder) with two high curly puffs tied with coral-pink bows and coral-pink pinafore dress, and small knee-high bunny Tilly in a lavender knitted vest roll their hands and lean playfully to the right; at 4 seconds, medium push-in as all grin toward the camera. Maintain exact facial features, hairstyles, and outfits from the reference images. No text, no labels, no watermarks."
+    },
+    {
+      "filename": "clip_08_turn_around.mp4",
+      "slot_sec": 34.0,
+      "duration_sec": 8.0,
+      "punch_in": false,
+      "ingredients": [
+        "Teacher.png",
+        "Magi.png",
+        "Barnaby.png",
+        "Pip.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft individual animal fur and downy feathers, warm natural golden-hour daylight with soft shadows, shot on 35mm cinema lens with shallow depth of field and soft background bokeh, rich organic color palette, subtle film grain, expressive eyes with natural catchlights, wide shot inside the bright sunny daycare classroom with pastel mint-green walls, wooden toy shelves, and rainbow circle rug, with a few diverse background toddlers spinning around in joyful circles. Smiling young female Teacher with parted bangs, high brown ponytail, coral-pink t-shirt, and blue denim jeans, 5-year-old boy Magi (tallest kid, reaching Teacher's shoulder) in a royal-blue sun-emblem t-shirt and yellow shorts, waist-high honey-brown teddy bear Barnaby with a red bow tie, and little knee-high yellow duckling Pip with a sky-blue sailor scarf roll their hands and spin around in a happy full circle; at 4 seconds, medium push-in as they finish their spin facing the camera with big laughs. Maintain exact facial features, hairstyles, and outfits from the reference images. No text, no labels, no watermarks."
+    },
+    {
+      "filename": "clip_09_fast.mp4",
+      "slot_sec": 39.0,
+      "duration_sec": 8.0,
+      "punch_in": false,
+      "ingredients": [
+        "Teacher.png",
+        "Aarav.png",
+        "Pip.png",
+        "Milo.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft individual animal fur and downy feathers, warm natural golden-hour daylight with soft shadows, shot on 35mm cinema lens with shallow depth of field and soft background bokeh, rich organic color palette, subtle film grain, expressive eyes with natural catchlights, wide shot inside the bright sunny daycare classroom with pastel mint-green walls, wooden toy shelves, and rainbow circle rug, with a few diverse background toddlers rolling their hands super fast with excited giggles. Smiling young female Teacher with parted bangs, high brown ponytail, coral-pink t-shirt, and blue denim jeans, 4-year-old boy Aarav in round blue glasses and a sky-blue striped hoodie, small knee-high spotted puppy Milo with a purple bell collar, and little knee-high yellow duckling Pip (smaller than Milo) with a sky-blue sailor scarf roll their hands super fast in front of their chests; at 4 seconds, energetic close-up push-in as Pip hops rapidly and Aarav laughs with wide eyes. Maintain exact facial features, hairstyles, and outfits from the reference images. No text, no labels, no watermarks."
+    },
+    {
+      "filename": "clip_10_slow.mp4",
+      "slot_sec": 49.0,
+      "duration_sec": 8.0,
+      "punch_in": false,
+      "ingredients": [
+        "Teacher.png",
+        "Barnaby.png",
+        "Tilly.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft individual animal fur and downy feathers, warm natural golden-hour daylight with soft shadows, shot on 35mm cinema lens with shallow depth of field and soft background bokeh, rich organic color palette, subtle film grain, expressive eyes with natural catchlights, wide shot inside the bright sunny daycare classroom with pastel mint-green walls, wooden toy shelves, and rainbow circle rug, with a few diverse background toddlers rolling their hands in exaggerated slow motion. Smiling young female Teacher with parted bangs, high brown ponytail, coral-pink t-shirt, and blue denim jeans, waist-high honey-brown teddy bear Barnaby with a red bow tie, and small knee-high plush bunny Tilly in a lavender knitted vest roll their hands very slowly and gently; at 4 seconds, soft medium push-in as they nod calmly with warm smiles. Maintain exact facial features, hairstyles, and outfits from the reference images. No text, no labels, no watermarks."
+    },
+    {
+      "filename": "clip_11_clap.mp4",
+      "slot_sec": 54.0,
+      "duration_sec": 8.0,
+      "punch_in": false,
+      "ingredients": [
+        "Teacher.png",
+        "Magi.png",
+        "Ini.png",
+        "Milo.png"
+      ],
+      "prompt": "Feature-film 3D animation with realistic tactile materials, woven fabric clothing textures, soft individual animal fur and downy feathers, warm natural golden-hour daylight with soft shadows, shot on 35mm cinema lens with shallow depth of field and soft background bokeh, rich organic color palette, subtle film grain, expressive eyes with natural catchlights, wide shot inside the bright sunny daycare classroom with pastel mint-green walls, wooden toy shelves, and rainbow circle rug, with a few diverse background toddlers clapping their hands to the beat. Smiling young female Teacher with parted bangs, high brown ponytail, coral-pink t-shirt, and blue denim jeans, 5-year-old boy Magi (tallest kid, reaching Teacher's shoulder) in a royal-blue sun-emblem t-shirt and yellow shorts, tiny 2-year-old toddler girl Ini (reaching only up to Magi's chest) with two high curly puffs tied with coral-pink bows and coral-pink pinafore dress, and small knee-high spotted puppy Milo with a purple bell collar clap their hands together joyfully to the rhythm; at 4 seconds, close-up push-in as Milo claps his front paws and all beam at the camera. Maintain exact facial features, hairstyles, and outfits from the reference images. No text, no labels, no watermarks."
+    }
+  ]
+}

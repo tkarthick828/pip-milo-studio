@@ -1,0 +1,67 @@
+1
+00:00:00,000 --> 00:00:04,200
+Let's roll our hands together! Ready?
+
+2
+00:00:04,200 --> 00:00:09,600
+Rolly polly, rolly polly, up, up, up!
+
+3
+00:00:09,600 --> 00:00:15,000
+Rolly polly, rolly polly, down, down, down!
+
+4
+00:00:15,000 --> 00:00:20,400
+Rolly polly, rolly polly, out, out, out!
+
+5
+00:00:20,400 --> 00:00:25,600
+Rolly polly, rolly polly, in, in, in!
+
+6
+00:00:25,600 --> 00:00:30,200
+Rolly polly, rolly polly, left, left, left!
+
+7
+00:00:30,200 --> 00:00:34,800
+Rolly polly, rolly polly, right, right, right!
+
+8
+00:00:34,800 --> 00:00:39,200
+Rolly polly, rolly polly, turn around, turn around!
+
+9
+00:00:39,200 --> 00:00:48,000
+Rolly polly, rolly polly, fast, fast, fast!
+
+10
+00:00:48,000 --> 00:00:52,200
+Rolly polly, rolly polly, slow, slow, slow!
+
+11
+00:00:52,200 --> 00:00:56,400
+Rolly polly, rolly polly, clap, clap, clap!
+
+12
+00:00:56,400 --> 00:00:59,600
+Yay! Let's do it one more time!
+
+13
+00:00:59,600 --> 00:01:04,200
+Rolly polly, rolly polly, up, up, up!
+
+14
+00:01:04,200 --> 00:01:08,800
+Rolly polly, rolly polly, down, down, down!
+
+15
+00:01:08,800 --> 00:01:13,400
+Rolly polly, rolly polly, turn around, turn around!
+
+16
+00:01:13,400 --> 00:01:17,600
+Rolly polly, rolly polly, clap, clap, clap!
+
+17
+00:01:17,600 --> 00:01:20,400
+Rolly polly, rolly polly, wave bye-bye!

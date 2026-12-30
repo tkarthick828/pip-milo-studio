@@ -1,0 +1,11 @@
+=== SUNO CUSTOM MODE PROMPT (INSTRUMENTAL BED) ===
+Project: 10_Egg_Surprise_Vehicles
+Target File: Audio_Tracks/10_Egg_Surprise_Vehicles/egg_surprise_vehicles_bed.mp3
+Mode: Custom Mode ON | Instrumental: ON (NO vocals!)
+Target Duration: 3:20 - 3:30 (200 - 210 seconds, slightly longer than 196.8s timeline so fade-out fits cleanly)
+
+--- STYLE OF MUSIC (Paste into Suno Style field) ---
+Upbeat playful toddler nursery rhyme background music, 108 BPM, instrumental only, no vocals, bright bouncy xylophone, cheerful ukulele, light marimba, soft acoustic guitar strums, gentle handclaps, playful wooden block taps, warm happy preschool classroom vibe, clean sparkling production, gentle looping energy, light dynamics that sit comfortably underneath spoken kids storytelling narration
+
+--- OPTIONAL GEMINI MUSIC PROMPT (If generating on gemini.google.com -> Create music) ---
+Create a joyful, playful 3 minute 25 second instrumental kids nursery rhyme background music track at 108 BPM with NO vocals or singing. Feature bright bouncy xylophone melodies, cheerful ukulele strums, soft marimba, gentle handclaps, and playful wooden block percussion taps. Keep the arrangement light, warm, steady, and happy so a friendly preschool teacher's talking voiceover can sit cleanly on top.

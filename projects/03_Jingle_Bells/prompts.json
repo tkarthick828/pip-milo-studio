@@ -1,0 +1,138 @@
+﻿{
+  "project_name": "03_Jingle_Bells",
+  "audio_file": "03_jingle_bells.mp3",
+  "subtitle_file": "03_jingle_bells.srt",
+  "character_anchor": "Consistent Pixar-style 3D animated characters with expressive big eyes: jolly Santa Claus (rosy cheeks, fluffy white beard, red Santa hat and velvet coat) riding a friendly brown horse with silver ribbon bells; four 4-year-old kids in winter outfits: Magi (boy with dark hair in royal blue winter coat and yellow scarf), Ini (girl with twin dark curly puffs in pink winter coat and white earmuffs), Aarav (boy with round blue glasses in light-blue striped winter parka), and Zoe (girl with brown hair and headband in mint-green winter coat); plus four adorable animal friends: Pip (cute yellow duck wearing a light-blue neck bandana and tiny winter cap), Milo (cute cream-spotted puppy with floppy brown ears, purple collar with gold bell, red winter sweater, and plush reindeer antlers), Barnaby (brown teddy bear with red bowtie), and Tilly (fluffy pastel-pink bunny in purple knit vest), joined by cheerful neighborhood friends.",
+  "clips": [
+    {
+      "filename": "01_000s_c1_santa_horse_arrival.mp4",
+      "lyric": "Jingle bells! Jingle bells! Ring them all the way!",
+      "prompt": "Bright Pixar-style 3D animation, lively wide shot: jolly Santa Claus rides a friendly brown horse into a colorful Candy-Cane and Gingerbread village square while Pip the yellow duck (blue bandana), Milo the cream-spotted puppy (purple collar, reindeer antlers), Magi (royal blue coat), Ini (twin curly puffs, pink coat), Aarav (blue glasses), Zoe (mint coat), Barnaby the teddy bear, and Tilly the pink bunny raise their arms shouting Oh in excitement with floating musical notes."
+    },
+    {
+      "filename": "02_008s_c1_santa_leads_sleigh.mp4",
+      "lyric": "Hop into the open sleigh with Santa today!",
+      "prompt": "Bright Pixar-style 3D animation, side tracking shot: Santa Claus on the brown horse pulls a big red open sleigh leaving a magical golden sparkle trail in the snow, packed with Pip the yellow duck, Milo the cream-spotted puppy, Magi, Ini, Aarav, Zoe, Barnaby the teddy bear, and Tilly the bunny waving happily."
+    },
+    {
+      "filename": "03_016s_v1_dashing_snow_fields.mp4",
+      "lyric": "Dashing through the sparkling snow, laughing all the way!",
+      "prompt": "Bright Pixar-style 3D animation, wide scenic tracking shot: Santa Claus on the trotting brown horse pulls the sleigh across sunny white fields spraying sparkling snow crystals as Pip the yellow duck, Milo the puppy, Magi, Ini, Aarav, Zoe, Barnaby, Tilly, and neighborhood kids sledding nearby laugh together."
+    },
+    {
+      "filename": "04_024s_v1_bells_bobtail_sing.mp4",
+      "lyric": "Silver bells are ringing bright, let us sing and play!",
+      "prompt": "Bright Pixar-style 3D animation, medium close-up: shiny silver bells on the brown horse's braided bobtail jingle with glowing colorful musical notes floating in the air while Santa Claus sings joyfully with Pip the yellow duck, Milo the cream-spotted puppy, Magi, and Ini."
+    },
+    {
+      "filename": "05_032s_c2_jingle_bells_ride.mp4",
+      "lyric": "Jingle bells! Jingle bells! Wave and cheer hooray!",
+      "prompt": "Bright Pixar-style 3D animation, front three-quarter tracking shot: Santa Claus guides the brown horse along a pine trail lined with cheering village children and candy-cane lampposts while Pip the yellow duck, Milo the puppy, Magi, Ini, Aarav, Zoe, Barnaby, and Tilly ring silver hand bells high."
+    },
+    {
+      "filename": "06_040s_inst1_woodland_animals.mp4",
+      "lyric": "Bunnies hop and ducklings dance to the jingle beat!",
+      "prompt": "Bright Pixar-style 3D animation, cute medium shot: beside the snowy trail, Pip the yellow duck waddles and flaps his wings while Tilly the pink bunny and Milo the cream-spotted puppy hop and dance in rhythm with woodland critters as Santa Claus tips his hat and Magi, Ini, Aarav, and Zoe clap from the sleigh."
+    },
+    {
+      "filename": "07_048s_inst1_wooden_bridge.mp4",
+      "lyric": "Gliding past the candy-cane bridge and snowy street!",
+      "prompt": "Bright Pixar-style 3D animation, wide panoramic shot: Santa Claus on the brown horse and the golden-sparkling red sleigh carrying Pip, Milo, Magi, Ini, Aarav, Zoe, Barnaby, and Tilly cross a candy-cane decorated wooden bridge above a frozen stream while crowds wave below."
+    },
+    {
+      "filename": "08_056s_v2_forest_dashing.mp4",
+      "lyric": "Golden sunbeams through the pines, giggling as we go!",
+      "prompt": "Bright Pixar-style 3D animation, low-angle tracking shot: warm sunbeams shine through snow-laden pine trees as Santa Claus rides the brown horse down a forest path pulling the sleigh full of giggling Pip the yellow duck, Milo the puppy, Magi, Ini, Aarav, Zoe, Barnaby, and Tilly."
+    },
+    {
+      "filename": "09_064s_v2_snowman_carrot_gag.mp4",
+      "lyric": "Boing! Goes the snowman's carrot nose in the snow!",
+      "prompt": "Bright Pixar-style 3D animation, playful comedy close-up: a tiny snowball gently bounces off a cheerful snowman's carrot nose making it spin like a propeller with a silly boing before snapping straight, while Santa, Pip the yellow duck, Milo the puppy, Magi, Ini, Aarav, and Zoe burst out laughing."
+    },
+    {
+      "filename": "10_072s_c3_hillock_dip.mp4",
+      "lyric": "Jingle bells! Jingle bells! Up and down we glide!",
+      "prompt": "Bright Pixar-style 3D animation, side tracking shot: Santa Claus on the brown horse guides the red sleigh over a gentle snowy hillock, giving Pip the yellow duck (wings fluttering), Milo the puppy (floppy ears bouncing), Magi, Ini, Aarav, Zoe, Barnaby, and Tilly a fun ride as everyone cheers."
+    },
+    {
+      "filename": "11_080s_inst2_frozen_pond_skaters.mp4",
+      "lyric": "Skating on the frozen pond, friends on every side!",
+      "prompt": "Bright Pixar-style 3D animation, scenic wide shot: Santa Claus rides the brown horse past a bustling blue frozen pond where Pip the yellow duck glides happily on the ice alongside ice-skating Aarav, Zoe, Barnaby, and Tilly while Milo, Magi, and Ini ring bells from the sleigh."
+    },
+    {
+      "filename": "12_088s_inst2_golden_sunset_trail.mp4",
+      "lyric": "Golden sparkles trail behind in the sunset glow!",
+      "prompt": "Bright Pixar-style 3D animation, warm golden-hour wide shot: the winter sky glows peach and gold over gingerbread cottages as Santa Claus leads the sleigh with Pip, Milo, Magi, Ini, Aarav, Zoe, Barnaby, and Tilly leaving a shimmering trail of golden star dust."
+    },
+    {
+      "filename": "13_096s_c4_jingle_claps.mp4",
+      "lyric": "Clap your mittens one-two-three, watch the snowflakes blow!",
+      "prompt": "Bright Pixar-style 3D animation, medium group close-up: jolly Santa Claus claps his white-gloved hands in rhythm surrounded by Magi (royal blue coat), Ini (twin curly puffs, pink coat), Aarav (blue glasses), Zoe (mint coat), Pip the yellow duck, Milo the puppy, Barnaby, and Tilly clapping with floating musical notes."
+    },
+    {
+      "filename": "14_104s_c4_wheee_snow_slide.mp4",
+      "lyric": "Wheee! Down the snowy slide! Jingle all the way!",
+      "prompt": "Bright Pixar-style 3D animation, exciting dynamic shot: Santa Claus on the brown horse and the red sleigh swoop smoothly down a gentle sparkling snow slide while Pip the yellow duck, Milo the puppy, Magi, Ini, Aarav, Zoe, Barnaby, and Tilly throw their arms and wings up shouting Wheee."
+    },
+    {
+      "filename": "15_112s_v3_horse_cute_sneeze.mp4",
+      "lyric": "Clop-clop goes the horse... Achoo! Snowflake on his nose!",
+      "prompt": "Bright Pixar-style 3D animation, adorable close-up: the brown horse walks slowly down a lantern-lit lane as a fluffy snowflake lands on his nose, making him blink cross-eyed and let out a cute tiny Achoo puff of glittering snow while Santa, Pip the yellow duck, Milo the puppy, Magi, and Ini giggle."
+    },
+    {
+      "filename": "16_120s_v3_twinkling_stars.mp4",
+      "lyric": "Twinkling stars are shining bright as the evening glows!",
+      "prompt": "Bright Pixar-style 3D animation, upward-tilted twilight shot: under an indigo winter sky filled with bright twinkling golden stars, Santa Claus, Pip, Milo, Magi, Ini, Aarav, Zoe, Barnaby, Tilly, and village children hold warm lanterns and sing together."
+    },
+    {
+      "filename": "17_128s_c5_lantern_village_bells.mp4",
+      "lyric": "Jingle bells! Jingle bells! Glowing lanterns shine!",
+      "prompt": "Bright Pixar-style 3D animation, lively medium tracking shot: candy-cane street lanterns glow along a festive village avenue as Santa Claus on the brown horse and Pip, Milo, Magi, Ini, Aarav, Zoe, Barnaby, and Tilly shake silver bells with cheering townsfolk."
+    },
+    {
+      "filename": "18_136s_c5_gingerbread_cottages.mp4",
+      "lyric": "Gingerbread cottages all lined up in a line!",
+      "prompt": "Bright Pixar-style 3D animation, wide scenic shot: Santa Claus riding the brown horse pulls the sleigh full of Pip the yellow duck, Milo the puppy, Magi, Ini, Aarav, Zoe, Barnaby, and Tilly past colorful icing-roofed gingerbread cottages with glowing warm windows."
+    },
+    {
+      "filename": "19_144s_v4_christmas_tree_turn.mp4",
+      "lyric": "One more happy turn around the giant Christmas tree!",
+      "prompt": "Bright Pixar-style 3D animation, sweeping arc shot: Santa Claus guides the brown horse in a gentle circle around a towering glowing Christmas tree in the bustling town square filled with caroling children, Pip, Milo, Magi, Ini, Aarav, Zoe, Barnaby, and Tilly."
+    },
+    {
+      "filename": "20_152s_v4_snuggle_lullaby.mp4",
+      "lyric": "Snuggle warm beneath the blanket, sleepy as can be...",
+      "prompt": "Bright Pixar-style 3D animation, warm cozy close-up: Santa Claus softly tucks a plush knitted blanket over Pip the yellow duck, Milo the cream-spotted puppy, Barnaby the teddy bear, Tilly the pink bunny, Magi, Ini, Aarav, and Zoe nestled together inside the sleigh under golden lantern light."
+    },
+    {
+      "filename": "21_160s_c6_soft_jingle_sway.mp4",
+      "lyric": "Softly sway and jingle-jingle under starry skies!",
+      "prompt": "Bright Pixar-style 3D animation, gentle medium shot: Pip the yellow duck, Milo the puppy, Magi, Ini, Aarav, Zoe, Barnaby, and Tilly wake up with warm sleepy smiles, swaying softly side to side inside the gliding sleigh as Santa Claus rides the brown horse ahead."
+    },
+    {
+      "filename": "22_168s_c6_pov_inside_sleigh.mp4",
+      "lyric": "Look inside our magic sleigh — sparkles in our eyes!",
+      "prompt": "Bright Pixar-style 3D animation, immersive first-person POV shot from inside the sleigh looking forward: Santa Claus rides the brown horse ahead with golden sparkles floating back while Pip the yellow duck, Milo the cream-spotted puppy, Magi, Ini, Aarav, and Zoe turn around smiling directly at the viewer."
+    },
+    {
+      "filename": "23_176s_c7_home_square_arrival.mp4",
+      "lyric": "Jingle bells! Jingle bells! Arriving at the square!",
+      "prompt": "Bright Pixar-style 3D animation, festive wide shot: Santa Claus brings the brown horse and sleigh to a gentle stop at a decorated winter festival square where parents, neighborhood kids, Pip, Milo, Magi, Ini, Aarav, Zoe, Barnaby, and Tilly ring their jingle bells cheerfully."
+    },
+    {
+      "filename": "24_184s_c7_puppy_peekaboo_sack.mp4",
+      "lyric": "Peek-a-boo! A puppy pops from Santa's sack right there!",
+      "prompt": "Bright Pixar-style 3D animation, funny close-up group shot: beside the brown horse, Santa's red gift sack wiggles and Milo the cream-spotted puppy wearing a tiny red Santa hat pops his head out playfully next to Pip the yellow duck, Barnaby the bear, and Tilly the bunny, making Magi, Ini, Aarav, and Zoe clap and laugh."
+    },
+    {
+      "filename": "25_192s_c7_final_santa_wave.mp4",
+      "lyric": "Wave both hands to Santa Claus and all our friends hooray!",
+      "prompt": "Bright Pixar-style 3D animation, warm medium-wide shot: Santa Claus sits proudly on the friendly brown horse tipping his red hat while Pip the yellow duck, Milo the puppy, Magi, Ini, Aarav, Zoe, Barnaby, Tilly, and a big crowd of happy friends wave toward the camera."
+    },
+    {
+      "filename": "26_200s_outro_starry_farewell.mp4",
+      "lyric": "Merry Christmas everyone! Goodnight and sweet dreams!",
+      "prompt": "Bright Pixar-style 3D animation, slow camera pull-back: jolly Santa Claus on the brown horse waves goodbye in the glowing candy-cane village square surrounded by Pip the yellow duck, Milo the puppy, Magi, Ini, Aarav, Zoe, Barnaby, Tilly, and all their cheering friends under a twinkling starry sky."
+    }
+  ]
+}

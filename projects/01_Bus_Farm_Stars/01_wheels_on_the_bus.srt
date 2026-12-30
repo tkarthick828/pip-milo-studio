@@ -1,0 +1,39 @@
+﻿1
+00:00:09,000 --> 00:00:15,500
+Here we go on the bright yellow bus!
+
+2
+00:00:16,000 --> 00:00:22,000
+The wheels on the bus go round and round,
+
+3
+00:00:22,200 --> 00:00:30,500
+All through the town they spin and play!
+
+4
+00:00:31,000 --> 00:00:41,500
+Magi and Ini are sitting up front,
+
+5
+00:00:42,000 --> 00:00:49,500
+Pip and Milo are in the back row!
+
+6
+00:00:50,000 --> 00:01:13,500
+The wheels on the bus go round and round!
+
+7
+00:01:14,000 --> 00:01:35,500
+The wipers on the bus go swish, swish, swish!
+
+8
+00:01:36,000 --> 00:02:10,500
+The wheels on the bus go round and round!
+
+9
+00:02:11,000 --> 00:02:27,500
+The horn on the bus goes beep, beep, beep!
+
+10
+00:02:28,000 --> 00:02:39,500
+The bright yellow bus is driving away!

@@ -1,12 +1,27 @@
-# Media & generated binaries
+# Video files (never commit)
 *.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wmv
+*.flv
+*.m4v
+*.mpg
+*.mpeg
+*.3gp
+*.ts
+
+# Audio files (never commit)
 *.mp3
 *.wav
-
-# Per-project generated media folders
-projects/*/raw_clips/
-projects/*/clips/
-projects/*/output/
+*.m4a
+*.aac
+*.ogg
+*.flac
+*.wma
+*.opus
+*.aiff
 
 # Python environments & caches
 __pycache__/

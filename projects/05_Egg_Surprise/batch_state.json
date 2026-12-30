@@ -1,0 +1,24 @@
+{
+  "project_id": "05_Egg_Surprise",
+  "current_batch": 1,
+  "batch_size": 4,
+  "completed_clips": [],
+  "pending_clips": [
+    "01_school_arrival.mp4",
+    "02_teacher_intro.mp4",
+    "03_egg_01_lion.mp4",
+    "04_egg_02_elephant.mp4",
+    "05_egg_03_monkey.mp4",
+    "06_egg_04_giraffe.mp4",
+    "07_egg_05_penguin.mp4",
+    "08_egg_06_tiger.mp4",
+    "09_egg_07_zebra.mp4",
+    "10_egg_08_hippo.mp4",
+    "11_egg_09_crocodile.mp4",
+    "12_egg_10_python.mp4",
+    "13_egg_11_deer.mp4",
+    "14_egg_12_bear.mp4",
+    "15_egg_13_chimpanzee.mp4",
+    "16_classroom_finale.mp4"
+  ]
+}

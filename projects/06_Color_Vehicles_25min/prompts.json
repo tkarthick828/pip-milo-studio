@@ -1,0 +1,96 @@
+{
+  "project": "06_Color_Vehicles_25min",
+  "pipeline": "Hybrid 3D Color-Shift (5 Imagen Keyframes + 5 Veo Base Clips -> 25 Colored Clips)",
+  "style_token": "3D Pixar-style tactile toy world animation, glossy tactile plastic and die-cast metal textures, soft studio sunlight, bright green grass, clear blue sky with fluffy white clouds, zero human characters, shot on 35mm cinema lens with shallow depth of field. No text, no labels, no watermarks.",
+  "keyframes": [
+    {
+      "id": "keyframe_ch1_pools",
+      "chapter": 1,
+      "title": "Chapter 1: Chroma-Green Paint Pool",
+      "aspect_ratio": "16:9",
+      "filename": "keyframe_ch1_pools.png",
+      "prompt": "3D Pixar-style tactile toy world animation, glossy tactile plastic and die-cast metal textures, soft studio sunlight, bright green grass, clear blue sky with fluffy white clouds, zero human characters, shot on 35mm cinema lens with shallow depth of field. Wide 16:9 shot of a large circular pool filled with glossy bright pure chroma-green (#00FF00) paint beside a clean light-gray toy road on a sunny lawn. No text, no labels, no watermarks."
+    },
+    {
+      "id": "keyframe_ch2_slides",
+      "chapter": 2,
+      "title": "Chapter 2: Chroma-Green Curved Slide",
+      "aspect_ratio": "16:9",
+      "filename": "keyframe_ch2_slides.png",
+      "prompt": "3D Pixar-style tactile toy world animation, glossy tactile plastic and die-cast metal textures, soft studio sunlight, bright green grass, clear blue sky with fluffy white clouds, zero human characters, shot on 35mm cinema lens with shallow depth of field. Wide 16:9 shot of a tall glossy bright pure chroma-green (#00FF00) curved water slide landing into a splash pool on a sunny green lawn. No text, no labels, no watermarks."
+    },
+    {
+      "id": "keyframe_ch3_carwash",
+      "chapter": 3,
+      "title": "Chapter 3: Chroma-Green Bubble Car Wash",
+      "aspect_ratio": "16:9",
+      "filename": "keyframe_ch3_carwash.png",
+      "prompt": "3D Pixar-style tactile toy world animation, glossy tactile plastic and die-cast metal textures, soft studio sunlight, bright green grass, clear blue sky with fluffy white clouds, zero human characters, shot on 35mm cinema lens with shallow depth of field. Wide 16:9 shot of a cute toy tunnel car wash glowing bright pure chroma-green (#00FF00) with foamy green bubbles along a clean toy road. No text, no labels, no watermarks."
+    },
+    {
+      "id": "keyframe_ch4_fountains",
+      "chapter": 4,
+      "title": "Chapter 4: Chroma-Green Paint Fountain",
+      "aspect_ratio": "16:9",
+      "filename": "keyframe_ch4_fountains.png",
+      "prompt": "3D Pixar-style tactile toy world animation, glossy tactile plastic and die-cast metal textures, soft studio sunlight, bright green grass, clear blue sky with fluffy white clouds, zero human characters, shot on 35mm cinema lens with shallow depth of field. Wide 16:9 shot of a playful stone fountain spraying bright pure chroma-green (#00FF00) paint streams over a toy bridge. No text, no labels, no watermarks."
+    },
+    {
+      "id": "keyframe_ch5_eggs",
+      "chapter": 5,
+      "title": "Chapter 5: Chroma-Green Surprise Egg + Mallet",
+      "aspect_ratio": "16:9",
+      "filename": "keyframe_ch5_eggs.png",
+      "prompt": "3D Pixar-style tactile toy world animation, glossy tactile plastic and die-cast metal textures, soft studio sunlight, bright green grass, clear blue sky with fluffy white clouds, zero human characters, shot on 35mm cinema lens with shallow depth of field. Wide 16:9 shot of a giant glossy bright pure chroma-green (#00FF00) surprise egg standing on a green lawn with a cute wooden toy mallet beside it. No text, no labels, no watermarks."
+    }
+  ],
+  "base_clips": [
+    {
+      "id": "ch1_base_firetruck",
+      "chapter": 1,
+      "vehicle": "Firetruck",
+      "keyframe": "keyframe_ch1_pools.png",
+      "filename": "ch1_base_firetruck.mp4",
+      "prompt": "3D Pixar-style tactile toy world animation, glossy tactile plastic and die-cast metal textures, soft studio sunlight, zero human characters. From 0.0s-4.0s, a plain matte-white 3D toy firetruck drives into the bright chroma-green paint pool with a big glossy green liquid splash. From 4.0s-8.0s, the firetruck emerges completely painted glossy bright green, bouncing happily on its suspension, flashing its roof siren, and driving forward toward the camera. Continuous motion throughout all 8 seconds. No text, no labels, no watermarks."
+    },
+    {
+      "id": "ch2_base_schoolbus",
+      "chapter": 2,
+      "vehicle": "School Bus",
+      "keyframe": "keyframe_ch2_slides.png",
+      "filename": "ch2_base_schoolbus.mp4",
+      "prompt": "3D Pixar-style tactile toy world animation, glossy tactile plastic and die-cast metal textures, soft studio sunlight, zero human characters. From 0.0s-4.0s, a plain matte-white 3D toy school bus slides down the bright chroma-green slide into a big green splash. From 4.0s-8.0s, it drives out glossy bright green, wiggling happily with headlights blinking. Continuous motion throughout all 8 seconds. No text, no labels, no watermarks."
+    },
+    {
+      "id": "ch3_base_tractor",
+      "chapter": 3,
+      "vehicle": "Tractor",
+      "keyframe": "keyframe_ch3_carwash.png",
+      "filename": "ch3_base_tractor.mp4",
+      "prompt": "3D Pixar-style tactile toy world animation, glossy tactile plastic and die-cast metal textures, soft studio sunlight, zero human characters. From 0.0s-4.0s, a plain matte-white 3D toy farm tractor drives into the chroma-green bubble car wash tunnel. From 4.0s-8.0s, it rolls out glossy bright green with spinning big rear wheels and bouncy joy. Continuous motion throughout all 8 seconds. No text, no labels, no watermarks."
+    },
+    {
+      "id": "ch4_base_policecar",
+      "chapter": 4,
+      "vehicle": "Police Car",
+      "keyframe": "keyframe_ch4_fountains.png",
+      "filename": "ch4_base_policecar.mp4",
+      "prompt": "3D Pixar-style tactile toy world animation, glossy tactile plastic and die-cast metal textures, soft studio sunlight, zero human characters. From 0.0s-4.0s, a plain matte-white 3D toy police car drives under the bright chroma-green paint fountain in a sparkling shower. From 4.0s-8.0s, it speeds forward glossy bright green with flashing lights. Continuous motion throughout all 8 seconds. No text, no labels, no watermarks."
+    },
+    {
+      "id": "ch5_base_dumptruck",
+      "chapter": 5,
+      "vehicle": "Dump Truck",
+      "keyframe": "keyframe_ch5_eggs.png",
+      "filename": "ch5_base_dumptruck.mp4",
+      "prompt": "3D Pixar-style tactile toy world animation, glossy tactile plastic and die-cast metal textures, soft studio sunlight, zero human characters. From 0.0s-4.0s, a wooden toy mallet swings down and shatters the giant bright chroma-green surprise egg in a burst of sparkles. From 4.0s-8.0s, a glossy bright green 3D toy dump truck drives out of the broken shell, raising and lowering its dump bed happily. Continuous motion throughout all 8 seconds. No text, no labels, no watermarks."
+    }
+  ],
+  "colors": [
+    {"name": "RED", "hex": "#FF2A2A", "hue_shift": -120},
+    {"name": "YELLOW", "hex": "#FFD600", "hue_shift": -60},
+    {"name": "GREEN", "hex": "#18C93E", "hue_shift": 0},
+    {"name": "BLUE", "hex": "#1E88FF", "hue_shift": 100},
+    {"name": "PURPLE", "hex": "#9C27B0", "hue_shift": 160}
+  ]
+}

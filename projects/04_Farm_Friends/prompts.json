@@ -1,0 +1,409 @@
+{
+  "project": "04_Farm_Friends",
+  "title": "Playing on the Sunny Farm - Pip & Milo",
+  "audio_file": "D:/PipAndMilo_Factory/Audio_Tracks/Farm Friends/farm_friends_prepped.mp3",
+  "audio_duration_sec": 257.08,
+  "crossfade_sec": 0.0,
+  "clip_duration_sec": 8.0,
+  "total_clips": 32,
+  "clips": [
+    {
+      "index": 1,
+      "filename": "01_000s_intro_farm_sunrise.mp4",
+      "start_sec": 0.0,
+      "end_sec": 8.0,
+      "section": "Intro Instrumental",
+      "ingredients": [
+        "Magi.png",
+        "Ini.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Setting: sunny outdoor farmyard with a big red barn, green rolling meadow, wooden fence, and bright blue sky with fluffy white clouds. Wide sunny morning shot of a colorful red barn and green meadow with butterflies, 5-year-old Magi (tallest kid, blue sun shirt, yellow shorts) and tiny 2-year-old toddler Ini (reaching only up to Magi's chest, coral-pink bows, coral-pink dress) skip happily toward a wooden farm gate."
+    },
+    {
+      "index": 2,
+      "filename": "02_008s_intro_pip_milo_peek.mp4",
+      "start_sec": 8.0,
+      "end_sec": 16.0,
+      "section": "Intro Instrumental",
+      "ingredients": [
+        "Pip.png",
+        "Milo.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Setting: sunny outdoor farmyard with a big red barn, green rolling meadow, wooden fence, and bright blue sky with fluffy white clouds. Funny close-up at the wooden farm gate, small spotted puppy Milo peeks over the fence with floppy ears bouncing while little knee-high yellow duckling Pip (smaller than Milo) pops out of a colorful flower pot wearing a tiny straw hat sideways and wiggling."
+    },
+    {
+      "index": 3,
+      "filename": "03_016s_v1_sun_sky_blue.mp4",
+      "start_sec": 16.0,
+      "end_sec": 24.0,
+      "section": "Verse 1: The sun is up, the sky is blue",
+      "ingredients": [
+        "Magi.png",
+        "Ini.png",
+        "Pip.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Setting: sunny outdoor farmyard with a big red barn, green rolling meadow, wooden fence, and bright blue sky with fluffy white clouds. Bright sunny farmyard, 5-year-old Magi points up at the smiling sun in the blue sky while tiny 2-year-old toddler Ini claps her hands joyfully, and little knee-high yellow duckling Pip (smaller than Magi's knees) does a silly spin on one foot."
+    },
+    {
+      "index": 4,
+      "filename": "04_024s_v1_ducks_puppies_jump.mp4",
+      "start_sec": 24.0,
+      "end_sec": 32.0,
+      "section": "Verse 1: Little yellow ducks go quack, puppies jump",
+      "ingredients": [
+        "Pip.png",
+        "Milo.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Setting: sunny outdoor farmyard with a big red barn, green rolling meadow, wooden fence, and bright blue sky with fluffy white clouds. On a lush green farm lawn, little knee-high yellow duckling Pip (smaller than Milo) flaps his wings and quacks with goofy wide-open beak while small spotted puppy Milo bounces like a rubber ball, chasing a floating dandelion."
+    },
+    {
+      "index": 5,
+      "filename": "05_032s_v1_open_the_gate.mp4",
+      "start_sec": 32.0,
+      "end_sec": 40.0,
+      "section": "Verse 1: One, two, three, let's open the gate",
+      "ingredients": [
+        "Magi.png",
+        "Ini.png",
+        "Milo.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Setting: sunny outdoor farmyard with a big red barn, green rolling meadow, wooden fence, and bright blue sky with fluffy white clouds. 5-year-old Magi counts 'one, two, three' on his fingers and swings open the colorful wooden farm gate, tiny 2-year-old toddler Ini marches through cheering, and small knee-high puppy Milo tumbles playfully in a somersault."
+    },
+    {
+      "index": 6,
+      "filename": "06_040s_c1_clap_stomp_dance.mp4",
+      "start_sec": 40.0,
+      "end_sec": 48.0,
+      "section": "Chorus 1: Clap your hands and stomp your feet",
+      "ingredients": [
+        "Magi.png",
+        "Ini.png",
+        "Pip.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Setting: sunny outdoor farmyard with a big red barn, green rolling meadow, wooden fence, and bright blue sky with fluffy white clouds. Energetic farmyard dance, 5-year-old Magi and tiny 2-year-old toddler Ini clap their hands high and stomp their feet to the beat, while little knee-high yellow duckling Pip (below Magi's knees) marches with exaggerated high-stepping webbed feet."
+    },
+    {
+      "index": 7,
+      "filename": "07_048s_c1_animal_sounds_dance.mp4",
+      "start_sec": 48.0,
+      "end_sec": 56.0,
+      "section": "Chorus 1: Moo, oink, baa, cock-a-doodle-doo",
+      "ingredients": [
+        "Aarav.png",
+        "Zoe.png",
+        "Milo.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Setting: sunny outdoor farmyard with a big red barn, green rolling meadow, wooden fence, and bright blue sky with fluffy white clouds. 4-year-old Aarav (round blue glasses, sky-blue striped hoodie) and 4-year-old Zoe (mint headband and shortalls) dance side by side in front of a red barn as a cartoon rooster crows on a fence post and small knee-high puppy Milo howls happily to the music."
+    },
+    {
+      "index": 8,
+      "filename": "08_056s_c1_laugh_and_play.mp4",
+      "start_sec": 56.0,
+      "end_sec": 64.0,
+      "section": "Chorus 1: Hey! Hey! Laugh and play",
+      "ingredients": [
+        "Magi.png",
+        "Ini.png",
+        "Barnaby.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Setting: sunny outdoor farmyard with a big red barn, green rolling meadow, wooden fence, and bright blue sky with fluffy white clouds. 5-year-old Magi and tiny 2-year-old toddler Ini hold hands and spin in a happy circle with waist-high honey-brown teddy bear Barnaby (red bow tie), who does a goofy tummy-wiggle dance."
+    },
+    {
+      "index": 9,
+      "filename": "09_064s_v2_spotted_cow_barn.mp4",
+      "start_sec": 64.0,
+      "end_sec": 72.0,
+      "section": "Verse 2: Look over there by the big red barn, spotted cow",
+      "ingredients": [
+        "Magi.png",
+        "Ini.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Setting: sunny outdoor farmyard with a big red barn, green rolling meadow, wooden fence, and bright blue sky with fluffy white clouds. Next to a big bright red barn, a cute chubby black-and-white spotted 3D toy cow with big expressive eyes smiles warmly and winks, while 5-year-old Magi and tiny 2-year-old toddler Ini wave hello."
+    },
+    {
+      "index": 10,
+      "filename": "10_072s_v2_cow_bow_grass.mp4",
+      "start_sec": 72.0,
+      "end_sec": 80.0,
+      "section": "Verse 2: Take a little bow, share sweet green grass",
+      "ingredients": [
+        "Magi.png",
+        "Ini.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Setting: sunny outdoor farmyard with a big red barn, green rolling meadow, wooden fence, and bright blue sky with fluffy white clouds. Tiny 2-year-old toddler Ini (reaching Magi's chest) does a cute little curtsy bow to the friendly spotted cow, while 5-year-old Magi kindly holds out a bright yellow bucket of sweet green grass."
+    },
+    {
+      "index": 11,
+      "filename": "11_080s_v2_cow_wiggles_ears.mp4",
+      "start_sec": 80.0,
+      "end_sec": 88.0,
+      "section": "Verse 2: She wiggles her ears as clouds float past",
+      "ingredients": [
+        "Pip.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Setting: sunny outdoor farmyard with a big red barn, green rolling meadow, wooden fence, and bright blue sky with fluffy white clouds. Funny close-up of the happy spotted cow munching grass and wiggling both ears like propellers while little knee-high yellow duckling Pip sits perched on top of the cow's head, flapping his wings."
+    },
+    {
+      "index": 12,
+      "filename": "12_088s_c2_clap_stomp_beat.mp4",
+      "start_sec": 88.0,
+      "end_sec": 96.0,
+      "section": "Chorus 2: Clap your hands and stomp your feet",
+      "ingredients": [
+        "Zoe.png",
+        "Aarav.png",
+        "Pip.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Setting: sunny outdoor farmyard with a big red barn, green rolling meadow, wooden fence, and bright blue sky with fluffy white clouds. 4-year-old Zoe and 4-year-old Aarav clap and jump in rhythm on a sunny cobblestone farm path, while little knee-high yellow duckling Pip (below their knees) slides in wearing oversized sunglasses."
+    },
+    {
+      "index": 13,
+      "filename": "13_096s_c2_farm_band_dance.mp4",
+      "start_sec": 96.0,
+      "end_sec": 104.0,
+      "section": "Chorus 2: Moo, oink, baa, playing on the farm",
+      "ingredients": [
+        "Milo.png",
+        "Barnaby.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Setting: sunny outdoor farmyard with a big red barn, green rolling meadow, wooden fence, and bright blue sky with fluffy white clouds. Waist-high honey-brown teddy bear Barnaby plays a tiny colorful toy ukulele while small knee-high spotted puppy Milo bangs on a wooden bucket like a drum with his paws."
+    },
+    {
+      "index": 14,
+      "filename": "14_104s_c2_hey_laugh_play.mp4",
+      "start_sec": 104.0,
+      "end_sec": 112.0,
+      "section": "Chorus 2: Hey! Hey! Laugh and play",
+      "ingredients": [
+        "Magi.png",
+        "Ini.png",
+        "Milo.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Setting: sunny outdoor farmyard with a big red barn, green rolling meadow, wooden fence, and bright blue sky with fluffy white clouds. 5-year-old Magi and tiny 2-year-old toddler Ini jump up with arms raised cheering 'Hey! Hey!', while small knee-high puppy Milo leaps into the air doing a happy tail-wag spin."
+    },
+    {
+      "index": 15,
+      "filename": "15_112s_v3_three_pigs_mud.mp4",
+      "start_sec": 112.0,
+      "end_sec": 120.0,
+      "section": "Verse 3: One, two, three little pigs in the mud",
+      "ingredients": [
+        "Aarav.png",
+        "Zoe.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Setting: sunny outdoor farmyard with a big red barn, green rolling meadow, wooden fence, and bright blue sky with fluffy white clouds. Three chubby pink 3D toy piglets splash and roll playfully in a shiny chocolate-brown mud puddle, sending tiny harmless mud bubbles popping into the air while 4-year-old Aarav and 4-year-old Zoe laugh and count 'one, two, three'."
+    },
+    {
+      "index": 16,
+      "filename": "16_120s_v3_pigs_slide_hill.mp4",
+      "start_sec": 120.0,
+      "end_sec": 128.0,
+      "section": "Verse 3: Oink, oink, wiggle tails, sliding down the hill",
+      "ingredients": [
+        "Milo.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Setting: sunny outdoor farmyard with a big red barn, green rolling meadow, wooden fence, and bright blue sky with fluffy white clouds. Funny action shot of the three pink piglets wiggling their curly tails and sliding on their tummies down a grassy green farm hill, while small spotted puppy Milo slides right behind them with ears flapping."
+    },
+    {
+      "index": 17,
+      "filename": "17_128s_v3_duckling_puddle_jump.mp4",
+      "start_sec": 128.0,
+      "end_sec": 136.0,
+      "section": "Verse 3: Quack, quack, duckling jumping in puddle",
+      "ingredients": [
+        "Pip.png",
+        "Ini.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Setting: sunny outdoor farmyard with a big red barn, green rolling meadow, wooden fence, and bright blue sky with fluffy white clouds. Little knee-high yellow duckling Pip leaps high out of a sparkling blue water puddle with a big comical splash, while tiny 2-year-old toddler Ini giggles and claps."
+    },
+    {
+      "index": 18,
+      "filename": "18_136s_v4_fluffy_sheep_hill.mp4",
+      "start_sec": 136.0,
+      "end_sec": 144.0,
+      "section": "Verse 4: Up on the hill, fluffy little sheep bounce",
+      "ingredients": [
+        "Zoe.png",
+        "Tilly.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Setting: sunny outdoor farmyard with a big red barn, green rolling meadow, wooden fence, and bright blue sky with fluffy white clouds. On a sunlit grassy hill, three round fluffy white 3D toy sheep bounce like cotton balls, while 4-year-old Zoe and knee-high plush bunny Tilly (lavender vest) hop along beside them."
+    },
+    {
+      "index": 19,
+      "filename": "19_144s_v4_bunnies_jump_hug.mp4",
+      "start_sec": 144.0,
+      "end_sec": 152.0,
+      "section": "Verse 4: Baa, baa, bunnies jump, give a little hug",
+      "ingredients": [
+        "Ini.png",
+        "Tilly.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Setting: sunny outdoor farmyard with a big red barn, green rolling meadow, wooden fence, and bright blue sky with fluffy white clouds. Tiny 2-year-old toddler Ini gives a big warm hug to a fluffy white lamb while knee-high plush bunny Tilly hops around them, wiggling her long floppy ears."
+    },
+    {
+      "index": 20,
+      "filename": "20_152s_v4_count_one_two_three.mp4",
+      "start_sec": 152.0,
+      "end_sec": 160.0,
+      "section": "Verse 4: Count them all together: one, two, three",
+      "ingredients": [
+        "Magi.png",
+        "Pip.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Setting: sunny outdoor farmyard with a big red barn, green rolling meadow, wooden fence, and bright blue sky with fluffy white clouds. 5-year-old Magi points and counts 'one, two, three' as three fluffy sheep line up in a neat row, and little knee-high yellow duckling Pip tries to stand tall at the end of the line pretending to be a sheep."
+    },
+    {
+      "index": 21,
+      "filename": "21_160s_bridge_play_a_game.mp4",
+      "start_sec": 160.0,
+      "end_sec": 168.0,
+      "section": "Interactive Bridge: Let's play a game, jump like a duck",
+      "ingredients": [
+        "Magi.png",
+        "Ini.png",
+        "Pip.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Setting: sunny outdoor farmyard with a big red barn, green rolling meadow, wooden fence, and bright blue sky with fluffy white clouds. Interactive front-facing shot, 5-year-old Magi and tiny 2-year-old toddler Ini face the camera smiling and beckon kids to play, while little knee-high yellow duckling Pip waddles front and center."
+    },
+    {
+      "index": 22,
+      "filename": "22_168s_bridge_jump_one_two_three.mp4",
+      "start_sec": 168.0,
+      "end_sec": 176.0,
+      "section": "Interactive Bridge: One, two, three, jump up high!",
+      "ingredients": [
+        "Magi.png",
+        "Ini.png",
+        "Pip.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Setting: sunny outdoor farmyard with a big red barn, green rolling meadow, wooden fence, and bright blue sky with fluffy white clouds. 5-year-old Magi, tiny 2-year-old toddler Ini, and little knee-high yellow duckling Pip all bend their knees and jump high into the air together, flapping their arms like wings."
+    },
+    {
+      "index": 23,
+      "filename": "23_176s_bridge_freeze_dance.mp4",
+      "start_sec": 176.0,
+      "end_sec": 184.0,
+      "section": "Interactive Bridge: Now FREEZE! Don't move a toe!",
+      "ingredients": [
+        "Magi.png",
+        "Ini.png",
+        "Milo.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Setting: sunny outdoor farmyard with a big red barn, green rolling meadow, wooden fence, and bright blue sky with fluffy white clouds. Funny Freeze Dance moment: 5-year-old Magi freezes in a silly star pose, tiny 2-year-old toddler Ini freezes on one tiptoe, and small knee-high puppy Milo freezes mid-hop with one paw up, eyes blinking."
+    },
+    {
+      "index": 24,
+      "filename": "24_184s_inst_yay_here_we_go.mp4",
+      "start_sec": 184.0,
+      "end_sec": 192.0,
+      "section": "Instrumental / Verse 5 Lead-in: Yay! Good job!",
+      "ingredients": [
+        "Magi.png",
+        "Ini.png",
+        "Pip.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Setting: sunny outdoor farmyard with a big red barn, green rolling meadow, wooden fence, and bright blue sky with fluffy white clouds. Everyone unfreezes cheering! 5-year-old Magi gives tiny 2-year-old toddler Ini a gentle high-five while little knee-high yellow duckling Pip does a happy victory wiggle."
+    },
+    {
+      "index": 25,
+      "filename": "25_192s_v5_hens_and_cats.mp4",
+      "start_sec": 192.0,
+      "end_sec": 200.0,
+      "section": "Verse 5: Hens cluck, barn cats meow",
+      "ingredients": [
+        "Zoe.png",
+        "Milo.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Setting: sunny outdoor farmyard with a big red barn, green rolling meadow, wooden fence, and bright blue sky with fluffy white clouds. Colorful hens peck and bob their heads in a neat row while two cute playful 3D barn kittens (orange tabby and white) leap and chase floating butterflies as 4-year-old Zoe and small puppy Milo watch happily."
+    },
+    {
+      "index": 26,
+      "filename": "26_200s_v5_ponies_trot_sharing.mp4",
+      "start_sec": 200.0,
+      "end_sec": 208.0,
+      "section": "Verse 5: Ponies trot by, sharing the fun",
+      "ingredients": [
+        "Aarav.png",
+        "Barnaby.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Setting: sunny outdoor farmyard with a big red barn, green rolling meadow, wooden fence, and bright blue sky with fluffy white clouds. Two cute chubby 3D toy ponies trot happily around a sunny paddock, while 4-year-old Aarav shares a shiny red apple with waist-high honey-brown teddy bear Barnaby."
+    },
+    {
+      "index": 27,
+      "filename": "27_208s_c3_final_chorus_clap.mp4",
+      "start_sec": 208.0,
+      "end_sec": 216.0,
+      "section": "Final Chorus: Clap your hands and stomp your feet",
+      "ingredients": [
+        "Magi.png",
+        "Ini.png",
+        "Pip.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Setting: sunny outdoor farmyard with a big red barn, green rolling meadow, wooden fence, and bright blue sky with fluffy white clouds. Big joyful finale dance in the golden afternoon sun, 5-year-old Magi and tiny 2-year-old toddler Ini clap and spin while little knee-high yellow duckling Pip juggles two shiny apples."
+    },
+    {
+      "index": 28,
+      "filename": "28_216s_c3_final_chorus_animals.mp4",
+      "start_sec": 216.0,
+      "end_sec": 224.0,
+      "section": "Final Chorus: Moo, oink, baa, playing on the farm",
+      "ingredients": [
+        "Milo.png",
+        "Tilly.png",
+        "Barnaby.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Setting: sunny outdoor farmyard with a big red barn, green rolling meadow, wooden fence, and bright blue sky with fluffy white clouds. Waist-high teddy bear Barnaby, small knee-high puppy Milo, and knee-high bunny Tilly dance in a conga line across the green meadow with colorful musical notes floating around them."
+    },
+    {
+      "index": 29,
+      "filename": "29_224s_c3_final_chorus_hey.mp4",
+      "start_sec": 224.0,
+      "end_sec": 232.0,
+      "section": "Final Chorus: Hey! Hey! Laugh and play",
+      "ingredients": [
+        "Magi.png",
+        "Ini.png",
+        "Zoe.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Setting: sunny outdoor farmyard with a big red barn, green rolling meadow, wooden fence, and bright blue sky with fluffy white clouds. 5-year-old Magi, tiny 2-year-old toddler Ini, and 4-year-old Zoe jump and wave colorful ribbons in the air as pastel confetti-like flower petals drift gently in the breeze."
+    },
+    {
+      "index": 30,
+      "filename": "30_232s_outro_bye_cow_sheep.mp4",
+      "start_sec": 232.0,
+      "end_sec": 240.0,
+      "section": "Outro: Bye-bye cow, and bye-bye sheep",
+      "ingredients": [
+        "Magi.png",
+        "Ini.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Setting: sunny outdoor farmyard with a big red barn, green rolling meadow, wooden fence, and bright blue sky with fluffy white clouds. Warm golden-hour sunset on the farm, 5-year-old Magi and tiny 2-year-old toddler Ini wave gently goodbye to the spotted cow and fluffy white sheep by the red barn."
+    },
+    {
+      "index": 31,
+      "filename": "31_240s_outro_wave_sunny_sky.mp4",
+      "start_sec": 240.0,
+      "end_sec": 248.0,
+      "section": "Outro: Wave goodbye to the sunny sky, see you next time",
+      "ingredients": [
+        "Magi.png",
+        "Ini.png",
+        "Milo.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Setting: sunny outdoor farmyard with a big red barn, green rolling meadow, wooden fence, and bright blue sky with fluffy white clouds. 5-year-old Magi, tiny 2-year-old toddler Ini, and small knee-high spotted puppy Milo stand by the wooden farm gate waving warmly at the camera with big gentle smiles."
+    },
+    {
+      "index": 32,
+      "filename": "32_248s_outro_quack_woof_soon.mp4",
+      "start_sec": 248.0,
+      "end_sec": 256.0,
+      "section": "Outro: Quack, quack, woof! See you soon!",
+      "ingredients": [
+        "Pip.png",
+        "Milo.png",
+        "Ini.png"
+      ],
+      "prompt": "3D Pixar-style clay and vinyl toy animation, soft studio lighting, smooth rounded textures, bright toddler-friendly colors, expressive big eyes, child-safe aesthetic. Setting: sunny outdoor farmyard with a big red barn, green rolling meadow, wooden fence, and bright blue sky with fluffy white clouds. Cozy close-up as little knee-high yellow duckling Pip gives a cute final quack, small puppy Milo wags his tail with a happy woof, and tiny 2-year-old toddler Ini blows a sweet goodbye kiss."
+    }
+  ]
+}

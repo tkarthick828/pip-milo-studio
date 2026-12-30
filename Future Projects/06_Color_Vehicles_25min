@@ -1,0 +1,18 @@
+Create a new 25-minute decoupled sensory compilation project `Projects\06_Color_Vehicles_25min` in D:\PipAndMilo_Factory modeled on the SquareWheels TV format (zero human characters, white vehicles transforming into Red/Yellow/Green/Blue/Purple across 5 distinct visual mechanisms, bold color-matched top-screen titles, heavy cartoon SFX, and classic nursery rhyme background music):
+
+1. Create 5 Chapter Concepts (5 Colors Each = 25 Unique 8.0s Clips + 5 Master Keyframe Image Prompts):
+   - Use a clean, minimalist Tactile 3D Toy World style (bright green grass, clear blue sky, fluffy white clouds, zero human characters, high-contrast glossy toy vehicles).
+   - For each chapter, generate 1 Master 16:9 Keyframe Image prompt (`keyframe_ch1_pools.png` through `keyframe_ch5_eggs.png`) to lock the environment, followed by 5 Image-to-Video prompts (Red, Yellow, Green, Blue, Purple):
+     * Chapter 1 (Paint Pools): White Firetruck -> Red Pool, White School Bus -> Yellow Pool, White Tractor -> Green Pool, White Police Car -> Blue Pool, White Dump Truck -> Purple Pool.
+     * Chapter 2 (Rainbow Slides): White Ambulance -> Red Slide, White Excavator -> Yellow Slide, White Garbage Truck -> Green Slide, White Racing Car -> Blue Slide, White Monster Truck -> Purple Slide.
+     * Chapter 3 (Bubble Car Wash Tunnels): White Cement Mixer -> Red Tunnel, White Taxi -> Yellow Tunnel, White Jeep -> Green Tunnel, White Helicopter -> Blue Tunnel, White Train -> Purple Tunnel.
+     * Chapter 4 (Colored Paint Fountains): White Pickup Truck -> Red Fountain, White Bulldozer -> Yellow Fountain, White Van -> Green Fountain, White Airplane -> Blue Fountain, White Submarine -> Purple Fountain.
+     * Chapter 5 (Giant Surprise Eggs + Wooden Mallet): Red Egg -> Red Monster Firetruck, Yellow Egg -> Yellow Mega Bus, Green Egg -> Green Dino Truck, Blue Egg -> Blue Rocket Car, Purple Egg -> Purple Super Train.
+
+2. Build the 25-Minute Compilation Timeline & Overlay Pipeline:
+   - Apply a `1.6x` post-transformation slowdown (`4.0s` drive-in/splash at `1.0x` + `6.4s` painted reveal at `1.6x` = `10.4s` per clip) and sequence all 5 chapters plus a shuffled "All Colors Mix" bonus round to reach ~25 minutes (`1,500s`).
+   - Overlay giant bold uppercase color-matched top-center titles (`RED FIRETRUCK` in bright red with thick white/black stroke, etc.) during each painted reveal (`+4.0s` to `+9.8s`).
+   - Synthesize calm, clear 2-word `edge-tts` callouts (`"Red firetruck!"`, `"Yellow school bus!"`) + occasional kid cheers (`"Yay!"`, `"Woohoo!"`), layer prominent vehicle/splash/boing SFX, and mix over a 25-minute instrumental nursery rhyme medley (`Wheels on the Bus`, `Ten in the Bed`, `Bingo`, `Old MacDonald`) with auto-ducking.
+
+3. Generate `prompt_launcher.html` for `06_Color_Vehicles_25min`:
+   - Export `Projects\06_Color_Vehicles_25min\prompts.json` and `prompt_launcher.html` with Copy Prompt buttons for the 5 master keyframe images first, followed by the 25 Image-to-Video clips.
